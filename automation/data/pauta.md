@@ -1,52 +1,24 @@
 # Pauta de notícias
 
-Gerada em 2026-11-27T21:39:18.469Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-01T03:11:58.371Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## Japan’s SBI, SMFG launch Solana venture for stablecoins, tokenization
+## Bitcoin on course to close worst month since June 2022
 
-- Categoria sugerida: altcoins | Confiança: media | Pontos: 69
-- [Cointelegraph] Japan’s SBI, SMFG launch Solana venture for stablecoins, tokenization — https://cointelegraph.com/news/sbi-smfg-solana-global-stablecoin-tokenization (2026-11-25T11:49:54.000Z)
-- [The Block] Japan’s SBI, SMFG launch Solana joint venture for stablecoin payments and tokenization — https://theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131 (2026-11-25T10:23:10.000Z)
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 66
+- [CoinDesk] Bitcoin on course to close worst month since June 2022 — https://coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts (2026-11-30T11:30:00.000Z)
+- [Decrypt] Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November — https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes (2026-11-30T20:26:02.000Z)
 
-## French Senate Rejects Plan to Make Crypto Holders Declare Self-Custody Wallets
+## Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide
 
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 59
-- [Decrypt] French Senate Rejects Plan to Make Crypto Holders Declare Self-Custody Wallets — https://decrypt.co/383944/french-senate-rejects-plan-to-make-crypto-holders-declare-self-custody-wallets (2026-11-25T13:15:24.000Z)
-- [Bitcoin Magazine] France's Senate Rejects Rule Forcing Bitcoin Holders to Declare Self-Custody Wallets — https://bitcoinmagazine.com/news/france-senate-rejects-self-custody (2026-11-25T14:51:04.000Z)
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 61
+- [The Block] Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide — https://theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153 (2026-11-30T22:02:28.000Z)
+- [Bitcoin Magazine] Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan — https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan (2026-12-01T02:30:00.000Z)
 
-## Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack
+## Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum
 
-- Categoria sugerida: seguranca | Confiança: media | Pontos: 59
-- [Decrypt] Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack — https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack (2026-11-27T13:24:17.000Z)
-- [Bitcoin Magazine] Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack — https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack (2026-11-27T18:00:00.000Z)
-
-## Solo bitcoin miner beats the odds to win $191,000 block reward
-
-- Categoria sugerida: mineracao | Confiança: media | Pontos: 58
-- [The Block] Solo bitcoin miner beats the odds to win $191,000 block reward — https://theblock.co/news/ecosystems/2026-11-23-solo-bitcoin-miner-beats-odds-wins-191000-block-reward-444919 (2026-11-23T13:37:02.000Z)
-- [Bitcoin Magazine] Solo Bitcoin Miner Wins $191,000 Block Reward With Just 11 TH/s — https://bitcoinmagazine.com/news/solo-bitcoin-miner-191000-block-reward (2026-11-23T17:25:00.000Z)
-
-## Devcon 8 India Recap: Four Days in Mumbai, and What's Next
-
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 58
-- [Ethereum Foundation Blog] Devcon 8 India Recap: Four Days in Mumbai, and What's Next — https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap (2026-11-25T00:00:00.000Z)
-
-## Cross River Bank launches first bitcoin-backed loans with LendingUSA, offering up to $250,000
-
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 57
-- [The Block] Cross River Bank launches first bitcoin-backed loans with LendingUSA, offering up to $250,000 — https://theblock.co/news/deals/2026-11-23-lendingusa-cross-river-bitcoin-backed-loans-444842 (2026-11-23T12:05:02.000Z)
-- [Bitcoin Magazine] Cross River Bank Launches Its First Bitcoin-Backed Loans With LendingUSA — https://bitcoinmagazine.com/news/cross-river-bank-bitcoin-backed-loans (2026-11-23T15:45:00.000Z)
-
-## Ethereum Foundation doubles protocol security team ahead of overhaul
-
-- Categoria sugerida: ethereum | Confiança: media | Pontos: 53
-- [Cointelegraph] Ethereum Foundation doubles protocol security team ahead of overhaul — https://cointelegraph.com/news/ethereum-foundation-doubles-protocol-security-team-amid-ai-quantum-overhaul (2026-11-24T00:36:26.000Z)
-- [The Block] Ethereum Foundation doubles protocol security team, calls AI a ‘more urgent risk’ than quantum — https://theblock.co/news/ecosystems/2026-11-24-ethereum-foundation-doubles-protocol-security-team-calls-ai-a-more-urgent-risk-than-quantum-445497 (2026-11-24T11:53:31.000Z)
-
-## PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era
-
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 50
-- [Ethereum Foundation Blog] PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era — https://blog.ethereum.org/en/2026/11/24/pqai-1 (2026-11-24T00:00:00.000Z)
+- Categoria sugerida: ethereum | Confiança: media | Pontos: 56
+- [The Block] Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum — https://theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079 (2026-11-30T14:18:05.000Z)
+- [Bitcoin Magazine] Cryptographer Says Anthropic Result Does Not Affect Bitcoin — https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result (2026-11-30T16:55:00.000Z)
 
 ## Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
 
@@ -63,31 +35,6 @@ Gerada em 2026-11-27T21:39:18.469Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: tecnologia | Confiança: media | Pontos: 41
 - [Livecoins] Empresa de custódia de criptomoedas do Standard Chartered confirma vazamento de dados de clientes — https://livecoins.com.br/empresa-de-custodia-de-criptomoedas-do-standard-chartered-confirma-vazamento-de-dados-de-clientes (2026-11-26T15:37:48.000Z)
 - [Portal do Bitcoin] Empresa de custódia cripto do Standard Chartered sofre ataque hacker e expõe dados de clientes — https://portaldobitcoin.uol.com.br/empresa-de-custodia-cripto-do-standard-chartered-sofre-ataque-hacker-e-expoe-dados-de-clientes (2026-11-26T13:48:00.000Z)
-
-## Chainflip’s losses climb to $12 million after protocol discloses 122.9 BTC theft, offers hacker bounty
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
-- [The Block] Chainflip’s losses climb to $12 million after protocol discloses 122.9 BTC theft, offers hacker bounty — https://theblock.co/news/defi/2026-11-22-chainflips-losses-climb-to-12-million-after-protocol-discloses-122-9-btc-theft-offers-hacker-bounty-444829 (2026-11-22T18:58:57.000Z)
-
-## Crypto thieves are using online ads to infect iPhones with a single tap, research finds
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [CoinDesk] Crypto thieves are using online ads to infect iPhones with a single tap, research finds — https://coindesk.com/tech/2026/11/23/moldyroost-malvertizing-campaign-uses-one-tap-iphone-hacks-to-hunt-crypto-wallet-keys-research-shows (2026-11-23T07:45:30.000Z)
-
-## This Swedish bitcoin treasury firm lost 30 BTC trading part of its own stack
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] This Swedish bitcoin treasury firm lost 30 BTC trading part of its own stack — https://coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack (2026-11-23T07:18:45.000Z)
-
-## Ark buys $146 million in Anthropic shares last week, trims Ethereum and Solana Staking ETF holdings
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
-- [The Block] Ark buys $146 million in Anthropic shares last week, trims Ethereum and Solana Staking ETF holdings — https://theblock.co/news/business/2026-11-23-ark-buys-146-million-worth-anthropic-since-debut-444866 (2026-11-23T07:12:52.000Z)
-
-## CFTC staff say exchanges can count Bitcoin toward operating reserves
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] CFTC staff say exchanges can count Bitcoin toward operating reserves — https://cointelegraph.com/news/cftc-staff-say-exchanges-can-count-bitcoin-toward-operating-reserves (2026-11-23T23:43:34.000Z)
 
 ## EU seeks up to $55B for AI and quantum computing fund: Report
 
@@ -144,17 +91,67 @@ Gerada em 2026-11-27T21:39:18.469Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Decrypt] Could AI Break Bitcoin? Not Yet, Research Firm K33 Says — https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says (2026-11-27T20:46:02.000Z)
 
-## Bitcoin sold for $17,000 on Kraken's Canadian dollar market, and the trades stand
+## Crypto traders can now hedge Nvidia, Anthropic and oil bets on Derive
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [CoinDesk] Bitcoin sold for $17,000 on Kraken's Canadian dollar market, and the trades stand — https://coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand (2026-11-23T05:42:22.000Z)
+- [CoinDesk] Crypto traders can now hedge Nvidia, Anthropic and oil bets on Derive — https://coindesk.com/markets/2026/11/25/crypto-traders-can-now-hedge-nvidia-and-oil-bets-on-derive (2026-11-25T04:57:22.000Z)
 
-## Spot bitcoin ETFs shed $1.8 billion in past week as outflows become ‘structural’: analysts
+## A year after buying bitcoin, Czech central bank won't say what it's worth
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] A year after buying bitcoin, Czech central bank won't say what it's worth — https://coindesk.com/markets/2026/11/23/a-year-after-buying-bitcoin-czech-central-bank-won-t-say-what-it-s-worth (2026-11-25T04:50:08.000Z)
+
+## South Korea’s crypto bill could move stablecoin race beyond token issuance
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] South Korea’s crypto bill could move stablecoin race beyond token issuance — https://cointelegraph.com/news/south-korea-crypto-bill-stablecoin-race-beyond-issuance (2026-11-25T06:54:59.000Z)
+
+## Bitcoin, ether get CFTC staff nod for expense requirements, Ethereum Foundation doubles security team, and more
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] Bitcoin, ether get CFTC staff nod for expense requirements, Ethereum Foundation doubles security team, and more — https://theblock.co/newsletters/the-daily/2026-11-25-bitcoin-ether-cftc-staff-nod-ethereum-foundation-doubles-security-team-more-crypto-news-446074 (2026-11-25T05:15:00.000Z)
+
+## French Senate blocks new crypto tax and wallet list critics called a kidnapping risk
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] French Senate blocks new crypto tax and wallet list critics called a kidnapping risk — https://coindesk.com/business/2026/11/25/french-senate-blocks-new-crypto-tax-and-wallet-list-critics-called-a-kidnapping-risk (2026-11-25T18:24:47.000Z)
+
+## 'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] 'This time actually seems different': Crypto veterans brace for more pain as bitcoin tumbles — https://coindesk.com/markets/2026/11/25/this-time-actually-seems-different-crypto-veterans-brace-for-more-pain-as-bitcoin-tumbles (2026-11-25T17:38:33.000Z)
+
+## Ethereum Foundation backs Keccak-256 to counter quantum, AI threats
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Ethereum Foundation backs Keccak-256 to counter quantum, AI threats — https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats (2026-11-25T18:54:51.000Z)
+
+## US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [The Block] Spot bitcoin ETFs shed $1.8 billion in past week as outflows become ‘structural’: analysts — https://theblock.co/news/markets/2026-11-23-spot-bitcoin-etfs-shed-1-79-billion-in-past-week-444857 (2026-11-23T05:47:21.000Z)
+- [Cointelegraph] US inflation rises to 3.8% ahead of December Fed meeting, clouding crypto outlook — https://cointelegraph.com/news/us-inflation-rises-december-fed-meeting-clouding-crypto-outlook (2026-11-25T17:53:10.000Z)
 
-## US seeks to recover $1.1B in crypto stolen in North Korea-linked Binance hack
+## Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit
 
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
-- [Cointelegraph] US seeks to recover $1.1B in crypto stolen in North Korea-linked Binance hack — https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack (2026-11-23T21:04:03.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Decrypt] Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit — https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit (2026-11-25T19:28:54.000Z)
+
+## Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 38
+- [The Block] Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections — https://theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723 (2026-11-25T19:37:10.000Z)
+
+## Justice Department takes aim at billions in crypto fraud proceeds in historic ‘largest ever crackdown’
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] Justice Department takes aim at billions in crypto fraud proceeds in historic ‘largest ever crackdown’ — https://theblock.co/news/regulation/2026-11-25-justice-department-takes-aim-billions-crypto-fraud-proceeds-largest-ever-crackdown-446711 (2026-11-25T18:05:18.000Z)
+
+## Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route — https://coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes (2026-11-26T06:19:09.000Z)
+
+## Bill to lock up U.S. government bitcoin for 20 years advances to full House
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Bill to lock up U.S. government bitcoin for 20 years advances to full House — https://coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house (2026-11-26T04:46:01.000Z)
