@@ -1,35 +1,31 @@
 {
-  "at": "2026-12-01T03:18:59.237Z",
+  "at": "2026-12-02T03:42:38.372Z",
   "auto": [],
   "review": [
     {
-      "slug": "bitcoin-fecha-novembro-de-2026-com-queda-de-25-pior-mes-desde-junho-de-2022",
-      "title": "Bitcoin fecha novembro de 2026 com queda de 25%, pior mês desde junho de 2022",
+      "slug": "uphold-conclui-aquisicao-da-alema-dlt-finance-para-expandir-titulos-tokenizados",
+      "title": "Uphold conclui aquisição da alemã DLT Finance para expandir títulos tokenizados na Europa",
+      "confidence": "media",
+      "sources": [
+        "CoinDesk",
+        "The Block"
+      ]
+    },
+    {
+      "slug": "homem-e-condenado-a-12-anos-de-prisao-nos-eua-por-golpe-de-mineracao-com-ia-de",
+      "title": "Homem é condenado a 12 anos de prisão nos EUA por golpe de mineração com IA de US$ 24 milhões",
       "confidence": "media",
       "sources": [
         "CoinDesk",
         "Decrypt"
       ]
-    },
-    {
-      "slug": "trump-media-quita-divida-de-us-883-5-milhoes-com-emprestimo-garantido-por",
-      "title": "Trump Media quita dívida de US$ 883,5 milhões com empréstimo garantido por Bitcoin",
-      "confidence": "media",
-      "sources": [
-        "The Block",
-        "Bitcoin Magazine"
-      ]
-    },
-    {
-      "slug": "anthropic-descoberta-de-criptanalise-por-ia-nao-afeta-bitcoin-e-ethereum-afirma",
-      "title": "Anthropic: descoberta de criptanálise por IA não afeta Bitcoin e Ethereum, afirma especialista",
-      "confidence": "media",
-      "sources": [
-        "The Block",
-        "Bitcoin Magazine"
-      ]
     }
   ],
   "skipped": [],
-  "errors": []
+  "errors": [
+    {
+      "headline": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
 }
