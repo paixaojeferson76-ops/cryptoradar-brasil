@@ -1,23 +1,15 @@
 {
-  "at": "2026-12-02T03:42:38.372Z",
+  "at": "2026-12-03T08:27:02.063Z",
   "auto": [],
   "review": [
     {
-      "slug": "uphold-conclui-aquisicao-da-alema-dlt-finance-para-expandir-titulos-tokenizados",
-      "title": "Uphold conclui aquisição da alemã DLT Finance para expandir títulos tokenizados na Europa",
-      "confidence": "media",
+      "slug": "fbi-alerta-startups-sobre-golpistas-se-passando-por-investidores-europeus-para",
+      "title": "FBI alerta startups sobre golpistas se passando por investidores europeus para roubar criptomoedas",
+      "confidence": "alta",
       "sources": [
-        "CoinDesk",
-        "The Block"
-      ]
-    },
-    {
-      "slug": "homem-e-condenado-a-12-anos-de-prisao-nos-eua-por-golpe-de-mineracao-com-ia-de",
-      "title": "Homem é condenado a 12 anos de prisão nos EUA por golpe de mineração com IA de US$ 24 milhões",
-      "confidence": "media",
-      "sources": [
-        "CoinDesk",
-        "Decrypt"
+        "Decrypt",
+        "The Block",
+        "Bitcoin Magazine"
       ]
     }
   ],
@@ -25,6 +17,10 @@
   "errors": [
     {
       "headline": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "error": "Gemini indisponível. gemini-3.8-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-3.7-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-3.6-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later | gemini-3.5-flash: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later"
+    },
+    {
+      "headline": "Glamsterdam Hoodi Testnet Reschedule",
       "error": "The operation was aborted due to timeout"
     }
   ]
