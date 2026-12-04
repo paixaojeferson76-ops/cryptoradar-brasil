@@ -1,23 +1,24 @@
 # Pauta de notícias
 
-Gerada em 2026-12-04T08:10:27.749Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-04T21:12:52.139Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks
+
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 74
+- [Decrypt] Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks — https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks (2026-12-04T15:45:42.000Z)
+- [The Block] Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks — https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663 (2026-12-04T18:22:11.000Z)
+
+## Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount
+
+- Categoria sugerida: regulacao | Confiança: media | Pontos: 72
+- [Decrypt] Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount — https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears (2026-12-04T18:15:47.000Z)
+- [The Block] Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI — https://theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156 (2026-12-04T12:39:57.000Z)
 
 ## Bitcoin ETFs post worst month on record with $6.2B in outflows
 
 - Categoria sugerida: mercado | Confiança: media | Pontos: 61
 - [Cointelegraph] Bitcoin ETFs post worst month on record with $6.2B in outflows — https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow (2026-12-01T08:49:40.000Z)
 - [The Block] Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows — https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656 (2026-12-01T05:08:21.000Z)
-
-## 'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections
-
-- Categoria sugerida: regulacao | Confiança: media | Pontos: 56
-- [Decrypt] 'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections — https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum (2026-12-03T21:16:02.000Z)
-- [Bitcoin Magazine] Coinbase CEO Brian Armstrong Declares ‘Code Red' on Post-Quantum Protections — https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum (2026-12-03T19:09:51.000Z)
-
-## Glamsterdam Hoodi Testnet Reschedule
-
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 54
-- [Ethereum Foundation Blog] Glamsterdam Hoodi Testnet Reschedule — https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule (2026-12-01T00:00:00.000Z)
 
 ## Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life
 
@@ -69,6 +70,46 @@ Gerada em 2026-12-04T08:10:27.749Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [The Block] Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target — https://theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130 (2026-12-04T07:25:25.000Z)
 
+## Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan — https://coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan (2026-12-04T20:22:40.000Z)
+
+## ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
+
+- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
+- [Cointelegraph] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec — https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec (2026-12-04T20:39:45.000Z)
+
+## Bitcoin exchange inflows reach highest level since FTX collapse
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Bitcoin exchange inflows reach highest level since FTX collapse — https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses (2026-12-04T20:15:03.000Z)
+
+## Token Terminal to acquire Artemis’ crypto data business
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Token Terminal to acquire Artemis’ crypto data business — https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business (2026-12-04T19:52:10.000Z)
+
+## Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Decrypt] Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes — https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf (2026-12-04T20:06:06.000Z)
+
+## Democrats push to block World Liberty Financial bank charter after crypto turmoil
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [The Block] Democrats push to block World Liberty Financial bank charter after crypto turmoil — https://theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714 (2026-12-04T20:37:43.000Z)
+
+## AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [The Block] AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says — https://theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668 (2026-12-04T19:40:40.000Z)
+
+## CVM admite redes de teste da ABToken em piloto de tokenização
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Portal do Bitcoin] CVM admite redes de teste da ABToken em piloto de tokenização — https://portaldobitcoin.uol.com.br/cvm-admite-redes-de-teste-da-abtoken-em-piloto-de-tokenizacao (2026-12-04T19:35:39.000Z)
+
 ## Cosmos Hub validators halt blockchain to patch security flaw
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -113,43 +154,3 @@ Gerada em 2026-12-04T08:10:27.749Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: altcoins | Confiança: baixa | Pontos: 38
 - [CoinDesk] Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning — https://coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning (2026-12-04T04:53:55.000Z)
-
-## Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target — https://coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target (2026-12-04T04:16:22.000Z)
-
-## Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ — https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode (2026-12-04T04:52:59.000Z)
-
-## JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more — https://theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758 (2026-12-04T06:00:00.000Z)
-
-## Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 37
-- [CoinDesk] Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe — https://coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe (2026-11-30T20:38:01.000Z)
-
-## Mercado Bitcoin restores more trading services after $49M hack
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 37
-- [Cointelegraph] Mercado Bitcoin restores more trading services after $49M hack — https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack (2026-11-30T22:37:43.000Z)
-
-## Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch
-
-- Categoria sugerida: defi | Confiança: baixa | Pontos: 37
-- [Cointelegraph] Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch — https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt (2026-11-30T22:16:24.000Z)
-
-## Anthropic plans announcement on post-quantum encryption security: Reuters
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 37
-- [Cointelegraph] Anthropic plans announcement on post-quantum encryption security: Reuters — https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters (2026-11-30T21:08:37.000Z)
-
-## Como a Coinbase protege criptoativos em carteiras e busca autorização do Banco Central no Brasil
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 37
-- [Livecoins] Como a Coinbase protege criptoativos em carteiras e busca autorização do Banco Central no Brasil — https://livecoins.com.br/como-a-coinbase-protege-criptoativos-em-carteiras-e-busca-autorizacao-do-banco-central-no-brasil (2026-11-30T20:49:16.000Z)
