@@ -1,158 +1,6 @@
 {
-  "updatedAt": "2026-12-05T08:27:48.041Z",
+  "updatedAt": "2026-12-05T20:56:10.982Z",
   "stories": [
-    {
-      "id": "trump-media-reportedly-hit-by-margin-call-on-bitcoin-backed-200",
-      "headline": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T23:51:40.000Z",
-      "publishers": [
-        "CoinDesk",
-        "Cointelegraph",
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-          "url": "https://coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-          "date": "2026-12-04T23:51:40.000Z",
-          "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported."
-        },
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
-          "date": "2026-12-05T07:46:00.000Z",
-          "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
-        },
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-          "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-          "date": "2026-12-05T01:50:00.000Z",
-          "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "alta",
-        "reasons": []
-      },
-      "score": 95,
-      "status": "gerada",
-      "slug": "trump-media-transfere-us-25-milhoes-apos-chamada-de-margem-em-emprestimo-com"
-    },
-    {
-      "id": "standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum",
-      "headline": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T15:45:42.000Z",
-      "publishers": [
-        "Decrypt",
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-          "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-          "date": "2026-12-04T15:45:42.000Z",
-          "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\""
-        },
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-          "url": "https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-          "date": "2026-12-04T18:22:11.000Z",
-          "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "media",
-        "reasons": []
-      },
-      "score": 74,
-      "status": "gerada",
-      "slug": "standard-chartered-corta-projecoes-do-bitcoin-pela-metade-e-cita-riscos-de-ia-e"
-    },
-    {
-      "id": "bitcoin-etfs-post-worst-month-on-record-with-6-2b-in-outflows",
-      "headline": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "ETFs"
-      ],
-      "firstSeen": "2026-12-01T05:08:21.000Z",
-      "publishers": [
-        "Cointelegraph",
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-          "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
-          "date": "2026-12-01T08:49:40.000Z",
-          "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end."
-        },
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-          "url": "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-          "date": "2026-12-01T05:08:21.000Z",
-          "summary": "Analysts cited macroeconomic conditions and expectations of a December Fed rate hike as key reasons."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "media",
-        "reasons": []
-      },
-      "score": 61,
-      "status": "gerada",
-      "slug": "etfs-de-bitcoin-a-vista-registram-saidas-recordes-de-us-6-2-bilhoes-em-novembro"
-    },
     {
       "id": "anthropic-s-cryptography-breakthrough-turns-out-to-be-more-theory",
       "headline": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
@@ -749,6 +597,40 @@
       "status": "pendente"
     },
     {
+      "id": "414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the",
+      "headline": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin",
+        "mineração"
+      ],
+      "firstSeen": "2026-12-05T19:26:21.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+          "url": "https://theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "date": "2026-12-05T19:26:21.000Z",
+          "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
       "id": "cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
       "headline": "Cosmos Hub validators halt blockchain to patch security flaw",
       "category": "regulacao",
@@ -1266,6 +1148,39 @@
           "url": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
           "date": "2026-12-04T19:15:59.000Z",
           "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-rebounds-to-44-600-as-openai-anthropic-downplay-encryption",
+      "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T17:56:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+          "url": "https://coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "date": "2026-12-05T17:56:00.000Z",
+          "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
         }
       ],
       "validation": {
@@ -1832,6 +1747,132 @@
           "url": "https://theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
           "date": "2026-12-05T01:48:30.000Z",
           "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens",
+      "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-05T16:10:48.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+          "url": "https://coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+          "date": "2026-12-05T16:10:48.000Z",
+          "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money",
+      "headline": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "category": "regulacao",
+      "tags": [],
+      "firstSeen": "2026-12-05T14:28:51.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+          "url": "https://coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+          "date": "2026-12-05T14:28:51.000Z",
+          "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "binance-announces-post-quantum-upgrade-for-blockchain-security",
+      "headline": "Binance announces post-quantum upgrade for blockchain security",
+      "category": "regulacao",
+      "tags": [],
+      "firstSeen": "2026-12-05T14:23:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Binance announces post-quantum upgrade for blockchain security",
+          "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+          "date": "2026-12-05T14:23:00.000Z",
+          "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum",
+      "headline": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T14:01:04.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+          "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+          "date": "2026-12-05T14:01:04.000Z",
+          "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection."
         }
       ],
       "validation": {
@@ -2461,6 +2502,74 @@
           "url": "https://coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
           "date": "2026-12-04T23:08:22.000Z",
           "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis",
+      "headline": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "category": "regulacao",
+      "tags": [
+        "stablecoins"
+      ],
+      "firstSeen": "2026-12-05T13:00:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+          "url": "https://coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+          "date": "2026-12-05T13:00:00.000Z",
+          "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "hacks-na-binance-e-no-mercado-bitcoin-levam-deputado-a-cobrar",
+      "headline": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado",
+      "category": "seguranca",
+      "tags": [
+        "Bitcoin",
+        "Banco Central",
+        "segurança"
+      ],
+      "firstSeen": "2026-12-05T11:47:09.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado",
+          "url": "https://livecoins.com.br/hacks-na-binance-e-no-mercado-bitcoin-levam-deputado-a-cobrar-explicacoes-do-banco-central-para-avaliar-criacao-de-mais-regras-ao-mercado",
+          "date": "2026-12-05T11:47:09.000Z",
+          "summary": "Requerimento de Aureo Ribeiro cita roubos de US$ 6,3 bilhões e R$ 266 milhões e cobra revisão nas regras do Banco Central sobre custódia Fonte: Hacks na Binance e no Mercado Bitcoin levam deputado a cobrar explicações do Banco Central para avaliar criação de mais regras ao mercado Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -3642,6 +3751,72 @@
           "url": "https://theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
           "date": "2026-12-04T22:13:31.000Z",
           "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "lottura-unveils-blockchain-based-transparent-global-lottery-powered",
+      "headline": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "category": "blockchain",
+      "tags": [
+        "Brasil"
+      ],
+      "firstSeen": "2026-12-05T09:00:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+          "url": "https://coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+          "date": "2026-12-05T09:00:00.000Z",
+          "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF)."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+      "headline": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "category": "seguranca",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-05T10:23:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+          "date": "2026-12-05T10:23:00.000Z",
+          "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said."
         }
       ],
       "validation": {
@@ -8025,71 +8200,6 @@
       "status": "pendente"
     },
     {
-      "id": "leading-cryptography-researchers-launch-group-for-disclosing",
-      "headline": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-11-29T19:53:07.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-          "url": "https://theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-          "date": "2026-11-29T19:53:07.000Z",
-          "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 27,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-etfs-shatter-monthly-outflow-record-with-5-5-billion-exit-in",
-      "headline": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "ETFs"
-      ],
-      "firstSeen": "2026-11-29T17:01:02.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-          "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-          "date": "2026-11-29T17:01:02.000Z",
-          "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 26,
-      "status": "pendente"
-    },
-    {
       "id": "binance-swaps-safu-fund-s-last-7-500-bitcoin-for-500-million-usdc",
       "headline": "Binance Swaps SAFU Fund's Last 7,500 Bitcoin for $500 Million USDC",
       "category": "regulacao",
@@ -8290,28 +8400,29 @@
       "status": "pendente"
     },
     {
-      "id": "binance-founder-cz-blasts-outrageously-false-netflix-ftx-show-the",
-      "headline": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-      "category": "mercado",
+      "id": "anthropic-openai-say-ai-found-encryption-flaws-pose-no-immediate",
+      "headline": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+      "category": "regulacao",
       "tags": [
-        "ETFs"
+        "Bitcoin",
+        "regulação"
       ],
-      "firstSeen": "2026-11-29T12:43:57.000Z",
+      "firstSeen": "2026-12-05T19:48:22.000Z",
       "publishers": [
-        "CoinDesk"
+        "Bitcoin Magazine"
       ],
       "official": false,
       "items": [
         {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
           "type": "media",
-          "weight": 2,
+          "weight": 1,
           "lang": "en",
-          "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-          "url": "https://coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
-          "date": "2026-11-29T12:43:57.000Z",
-          "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X."
+          "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+          "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+          "date": "2026-12-05T19:48:22.000Z",
+          "summary": "Bitcoin Magazine Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat Anthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000. This post Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
         }
       ],
       "validation": {
@@ -8319,32 +8430,32 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 24,
+      "score": 25,
       "status": "pendente"
     },
     {
-      "id": "crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
-      "headline": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-      "category": "seguranca",
+      "id": "binance-manteve-executivo-no-cargo-mesmo-apos-identificar-transacoes",
+      "headline": "Binance manteve executivo no cargo mesmo após identificar transações ligadas ao narcotráfico, diz jornal",
+      "category": "bitcoin",
       "tags": [
-        "segurança"
+        "Bitcoin"
       ],
-      "firstSeen": "2026-11-29T13:18:00.000Z",
+      "firstSeen": "2026-12-05T18:17:20.000Z",
       "publishers": [
-        "Cointelegraph"
+        "Portal do Bitcoin"
       ],
       "official": false,
       "items": [
         {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
           "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
-          "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
-          "date": "2026-11-29T13:18:00.000Z",
-          "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers."
+          "weight": 1,
+          "lang": "pt",
+          "title": "Binance manteve executivo no cargo mesmo após identificar transações ligadas ao narcotráfico, diz jornal",
+          "url": "https://portaldobitcoin.uol.com.br/binance-manteve-executivo-no-cargo-mesmo-apos-identificar-transacoes-ligadas-ao-narcotrafico-diz-jornal",
+          "date": "2026-12-05T18:17:20.000Z",
+          "summary": "Movimentações suspeitas ocorreram após a Binance firmar acordo de US$ 4,3 bilhões com autoridades dos EUA O post Binance manteve executivo no cargo mesmo após identificar transações ligadas ao narcotráfico, diz jornal apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -8352,7 +8463,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 24,
+      "score": 25,
       "status": "pendente"
     },
     {
@@ -9178,6 +9289,141 @@
           "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
           "date": "2026-12-05T02:00:00.000Z",
           "summary": "Bitcoin Magazine Adam Back Says Bitcoin's Quantum Response Is ‘Under Control' After Selloff Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin's Quantum Response Is ‘Under Control' After Selloff first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoins-de-satoshi-nakamoto-foram-movidos-entenda-a-polemica",
+      "headline": "Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin",
+        "mineração"
+      ],
+      "firstSeen": "2026-12-05T18:06:31.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica",
+          "url": "https://livecoins.com.br/bitcoins-de-satoshi-nakamoto-foram-movidos-entenda-a-polemica",
+          "date": "2026-12-05T18:06:31.000Z",
+          "summary": "Moedas estavam marcadas pelo Padrão Satoshi (Patoshi), mas agora analistas apontam que elas percentem a outro minerador que moveu milhares de bitcoins na outra semana Fonte: Bitcoins de Satoshi Nakamoto foram movidos? Entenda a polêmica Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
+      "id": "mercado-de-criptomoedas-registra-a-quarta-maior-liquidacao-da",
+      "headline": "Mercado de criptomoedas registra a quarta maior liquidação da história, com US$ 4,4 bilhões liquidados",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin",
+        "Ethereum",
+        "stablecoins"
+      ],
+      "firstSeen": "2026-12-05T15:17:10.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Mercado de criptomoedas registra a quarta maior liquidação da história, com US$ 4,4 bilhões liquidados",
+          "url": "https://livecoins.com.br/mercado-de-criptomoedas-registra-a-quarta-maior-liquidacao-da-historia-com-us-44-bilhoes-liquidados",
+          "date": "2026-12-05T15:17:10.000Z",
+          "summary": "USDT se tornou a segunda maior criptomoeda do mercado após Ethereum desabar junto com o Bitcoin Fonte: Mercado de criptomoedas registra a quarta maior liquidação da história, com US$ 4,4 bilhões liquidados Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
+      "id": "caso-onilx-investidores-relatam-saques-travados-desde-maio-antes-de",
+      "headline": "Caso OnilX: investidores relatam saques travados desde maio, antes de bloqueio judicial em junho",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T15:11:56.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Caso OnilX: investidores relatam saques travados desde maio, antes de bloqueio judicial em junho",
+          "url": "https://livecoins.com.br/caso-onilx-investidores-relatam-saques-travados-desde-maio-antes-de-bloqueio-judicial-em-junho",
+          "date": "2026-12-05T15:11:56.000Z",
+          "summary": "Advogado afirma ter reunido comprovantes de aportes, pedidos de resgate e comunicações da empresa. Na audiência de custódia, a defesa do fundador disse que o bloqueio de contas impediu a devolução dos valores. Fonte: Caso OnilX: investidores relatam saques travados desde maio, antes de bloqueio judicial em junho Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
+      "id": "binance-anuncia-investimento-de-us-10-milhoes-para-avancar-a",
+      "headline": "Binance anuncia investimento de US$10 Milhões para avançar a segurança pós-quântica na indústria blockchain",
+      "category": "blockchain",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T14:10:07.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Binance anuncia investimento de US$10 Milhões para avançar a segurança pós-quântica na indústria blockchain",
+          "url": "https://livecoins.com.br/binance-anuncia-investimento-de-us10-milhoes-para-avancar-a-seguranca-pos-quantica-na-industria-blockchain",
+          "date": "2026-12-05T14:10:07.000Z",
+          "summary": "Binance apresenta uma abordagem em três frentes para reforçar a segurança da plataforma, apoiar projetos blockchain e financiar iniciativas de pesquisa e migração pós-quântica em toda a indústria Fonte: Binance anuncia investimento de US$10 Milhões para avançar a segurança pós-quântica na indústria blockchain Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -10246,6 +10492,39 @@
           "url": "https://portaldobitcoin.uol.com.br/bitcoin-desaba-para-us-42-mil-em-dia-de-queda-de-mais-de-18-entenda",
           "date": "2026-12-04T23:29:52.000Z",
           "summary": "Liquidação em cascata de traders alavancados acelera a queda da criptomoeda, que vai à mínima desde 2024 em meio ao temor quântico O post Bitcoin desaba para US$ 42 mil e perde mais de 18% em 24h; entenda apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
+      "id": "openai-quer-limitar-o-quanto-a-ia-pode-se-tornar-mais-inteligente-que",
+      "headline": "OpenAI quer limitar o quanto a IA pode se tornar mais inteligente que os humanos",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T12:01:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "OpenAI quer limitar o quanto a IA pode se tornar mais inteligente que os humanos",
+          "url": "https://portaldobitcoin.uol.com.br/openai-quer-limitar-o-quanto-a-ia-pode-se-tornar-mais-inteligente-que-os-humanos",
+          "date": "2026-12-05T12:01:00.000Z",
+          "summary": "Criadora do ChatGPT quer que laboratórios de IA entrem em um acordo sobre até que ponto as máquinas podem superar a inteligência humana O post OpenAI quer limitar o quanto a IA pode se tornar mais inteligente que os humanos apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -12194,128 +12473,64 @@
       "status": "pendente"
     },
     {
-      "id": "ia-esta-sugando-o-dinheiro-das-criptomoedas-especialistas-explicam",
-      "headline": "IA está sugando o dinheiro das criptomoedas? Especialistas explicam fuga bilionária",
-      "category": "mercado",
+      "id": "ripple-ceo-says-2028-no-longer-soon-enough-for-quantum-safe-xrp",
+      "headline": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "category": "altcoins",
       "tags": [
-        "Bitcoin",
-        "ETFs",
-        "segurança"
+        "XRP"
       ],
-      "firstSeen": "2026-11-29T18:18:00.000Z",
+      "firstSeen": "2026-12-05T17:01:02.000Z",
       "publishers": [
-        "Portal do Bitcoin"
+        "Decrypt"
       ],
       "official": false,
       "items": [
         {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
+          "feed": "decrypt",
+          "publisher": "Decrypt",
           "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "IA está sugando o dinheiro das criptomoedas? Especialistas explicam fuga bilionária",
-          "url": "https://portaldobitcoin.uol.com.br/ia-esta-sugando-o-dinheiro-das-criptomoedas-especialistas-explicam-fuga-bilionaria",
-          "date": "2026-11-29T18:18:00.000Z",
-          "summary": "Com Bitcoin em queda e ETFs com saídas recordes, investidores buscam ações de tecnologia e proteção em dólares e títulos americanos O post IA está sugando o dinheiro das criptomoedas? Especialistas explicam fuga bilionária apareceu primeiro em Portal do Bitcoin ."
+          "weight": 2,
+          "lang": "en",
+          "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+          "date": "2026-12-05T17:01:02.000Z",
+          "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
         }
       ],
       "validation": {
-        "ok": true,
+        "ok": false,
         "confidence": "baixa",
-        "reasons": []
+        "reasons": [
+          "fora do tema cripto"
+        ]
       },
-      "score": 17,
-      "status": "pendente"
+      "score": 0,
+      "status": "descartada"
     },
     {
-      "id": "funcionarios-da-openai-e-anthropic-temem-que-proximas-ias-sejam",
-      "headline": "Funcionários da OpenAI e Anthropic temem que próximas IAs sejam perigosas demais para o público",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-11-29T15:15:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Funcionários da OpenAI e Anthropic temem que próximas IAs sejam perigosas demais para o público",
-          "url": "https://portaldobitcoin.uol.com.br/funcionarios-da-openai-e-anthropic-temem-que-proximas-ias-sejam-perigosas-demais-para-o-publico",
-          "date": "2026-11-29T15:15:00.000Z",
-          "summary": "Funcionários de ambos os laboratórios de inteligência artificial questionam se seus modelos mais robustos deveriam chegar ao público O post Funcionários da OpenAI e Anthropic temem que próximas IAs sejam perigosas demais para o público apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 16,
-      "status": "pendente"
-    },
-    {
-      "id": "o-que-e-artex-a-ferramenta-de-ia-ligada-ao-hack-de-agencias-de",
-      "headline": "O que é Artex? A ferramenta de IA ligada ao hack de agências de espionagem dos EUA",
+      "id": "if-an-ai-helps-hack-your-company-who-pays-big-companies-don-t-really",
+      "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
       "category": "seguranca",
       "tags": [
-        "Bitcoin",
+        "Ethereum",
         "segurança"
       ],
-      "firstSeen": "2026-11-29T12:03:00.000Z",
+      "firstSeen": "2026-12-05T16:01:02.000Z",
       "publishers": [
-        "Portal do Bitcoin"
+        "Decrypt"
       ],
       "official": false,
       "items": [
         {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "O que é Artex? A ferramenta de IA ligada ao hack de agências de espionagem dos EUA",
-          "url": "https://portaldobitcoin.uol.com.br/o-que-e-artex-a-ferramenta-de-ia-ligada-ao-hack-de-agencias-de-espionagem-dos-eua",
-          "date": "2026-11-29T12:03:00.000Z",
-          "summary": "A Microsoft afirma que hackers apoiados por estados e criminosos cibernéticos estão usando o Artex para automatizar ataques com IA O post O que é Artex? A ferramenta de IA ligada ao hack de agências de espionagem dos EUA apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 15,
-      "status": "pendente"
-    },
-    {
-      "id": "fincen-delays-mexc-transfer-ban-by-30-days-as-exchange-seeks",
-      "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-04T21:48:33.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
+          "feed": "decrypt",
+          "publisher": "Decrypt",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
-          "date": "2026-12-04T21:48:33.000Z",
-          "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
+          "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+          "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+          "date": "2026-12-05T16:01:02.000Z",
+          "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
         }
       ],
       "validation": {
@@ -12329,48 +12544,11 @@
       "status": "descartada"
     },
     {
-      "id": "binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-      "headline": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-      "category": "regulacao",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2026-12-04T21:18:52.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-          "date": "2026-12-04T21:18:52.000Z",
-          "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "stanchart-slashes-bitcoin-price-targets-metaplanet-could-sell-320",
-      "headline": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "id": "kraken-parent-payward-wins-conditional-occ-approval-for-national",
+      "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
       "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-05T04:31:00.000Z",
+      "tags": [],
+      "firstSeen": "2026-12-05T16:46:36.000Z",
       "publishers": [
         "The Block"
       ],
@@ -12382,47 +12560,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-          "url": "https://theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-          "date": "2026-12-05T04:31:00.000Z",
-          "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "previsão de preço"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs",
-      "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-      "category": "mercado",
-      "tags": [
-        "ETFs",
-        "regulação",
-        "SEC"
-      ],
-      "firstSeen": "2026-12-04T21:46:45.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-          "url": "https://theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-          "date": "2026-12-04T21:46:45.000Z",
-          "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid."
+          "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+          "url": "https://theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+          "date": "2026-12-05T16:46:36.000Z",
+          "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter."
         }
       ],
       "validation": {

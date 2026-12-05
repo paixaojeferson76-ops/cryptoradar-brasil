@@ -1,25 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-05T08:27:48.041Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan
-
-- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 95
-- [CoinDesk] Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan — https://coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan (2026-12-04T23:51:40.000Z)
-- [Cointelegraph] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report — https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report (2026-12-05T07:46:00.000Z)
-- [Bitcoin Magazine] Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call — https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan (2026-12-05T01:50:00.000Z)
-
-## Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks
-
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 74
-- [Decrypt] Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks — https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks (2026-12-04T15:45:42.000Z)
-- [The Block] Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks — https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663 (2026-12-04T18:22:11.000Z)
-
-## Bitcoin ETFs post worst month on record with $6.2B in outflows
-
-- Categoria sugerida: mercado | Confiança: media | Pontos: 61
-- [Cointelegraph] Bitcoin ETFs post worst month on record with $6.2B in outflows — https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow (2026-12-01T08:49:40.000Z)
-- [The Block] Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows — https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656 (2026-12-01T05:08:21.000Z)
+Gerada em 2026-12-05T20:56:10.982Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life
 
@@ -111,6 +92,11 @@ Gerada em 2026-12-05T08:27:48.041Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [Portal do Bitcoin] CVM admite redes de teste da ABToken em piloto de tokenização — https://portaldobitcoin.uol.com.br/cvm-admite-redes-de-teste-da-abtoken-em-piloto-de-tokenizacao (2026-12-04T19:35:39.000Z)
 
+## $414 million of the earliest bitcoin ever mined started moving for the first time this week
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [The Block] $414 million of the earliest bitcoin ever mined started moving for the first time this week — https://theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781 (2026-12-05T19:26:21.000Z)
+
 ## Cosmos Hub validators halt blockchain to patch security flaw
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -155,3 +141,13 @@ Gerada em 2026-12-05T08:27:48.041Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: altcoins | Confiança: baixa | Pontos: 38
 - [CoinDesk] Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning — https://coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning (2026-12-04T04:53:55.000Z)
+
+## Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target — https://coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target (2026-12-04T04:16:22.000Z)
+
+## Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ — https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode (2026-12-04T04:52:59.000Z)
