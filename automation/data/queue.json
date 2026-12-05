@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-04T21:12:52.139Z",
+  "updatedAt": "2026-12-05T08:27:48.041Z",
   "stories": [
+    {
+      "id": "trump-media-reportedly-hit-by-margin-call-on-bitcoin-backed-200",
+      "headline": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T23:51:40.000Z",
+      "publishers": [
+        "CoinDesk",
+        "Cointelegraph",
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+          "url": "https://coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+          "date": "2026-12-04T23:51:40.000Z",
+          "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported."
+        },
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
+          "date": "2026-12-05T07:46:00.000Z",
+          "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later."
+        },
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+          "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+          "date": "2026-12-05T01:50:00.000Z",
+          "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "alta",
+        "reasons": []
+      },
+      "score": 95,
+      "status": "gerada",
+      "slug": "trump-media-transfere-us-25-milhoes-apos-chamada-de-margem-em-emprestimo-com"
+    },
     {
       "id": "standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum",
       "headline": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
@@ -24,8 +82,7 @@
           "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
           "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
           "date": "2026-12-04T15:45:42.000Z",
-          "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-          "fullText": "Standard Chartered has slashed its Bitcoin price forecasts, citing the risk that advances in AI and quantum computing pose to the cryptography protecting older Bitcoin wallets.\nThe bank now expects Bitcoin to end 2026 at $60,000, down from $100,000, and 2027 at $100,000, down from $200,000, Geoffrey Kendrick, its global head of digital assets research, wrote in a note on Friday. It halved its forecasts for each year from 2027 through 2030, when it now sees Bitcoin at $250,000, from $500,000 previously.\nYou can now act on the news you read: Go long or short BTC with perpetual futures, all from your Decrypt Money Account.\n\"The perceived risks posed by quantum computing and AI to Bitcoin have increased dramatically in recent weeks,\" Kendrick wrote, pointing to the NSA's call on Wednesday for an immediate move to post-quantum cryptography. \"While these risks are not new, the pace of AI advances has surprised many.\"\nBut he said fears that the network itself could be compromised were \"largely a misconception.\" Instead, around 2 million BTC, including coins believed to belong to Bitcoin's creator Satoshi Nakamoto, are held in self-custodied wallets with exposed public keys , putting them at risk of theft.\nThe AI-linked cryptographic discoveries behind this week's warnings did not break RSA-2048 encryption, the Financial Times reported on Thursday, citing two people familiar with the matter. Bitcoin does not use RSA, relying instead on ECDSA and Schnorr signatures, and there is no public evidence that anyone has derived Bitcoin private keys from public keys.\nKendrick argued that Bitcoin's decentralized governance makes the problem harder to fix than on other blockchains, leaving \"no way to coordinate their migration to newer, more quantum-proof wallets.\" He contrasted that with the Ethereum Foundation, which he said had reiterated its roadmap this week to make Ethereum quantum- and AI-proof by 2027-28.\n\"This is a Bitcoin problem, not a broader digital assets problem,\" Kendrick wrote in a message to clients accompanying the note. He said the ETH/BTC ratio had risen from 0.0280 to 0.0304 since Thursday morning, and that he expected it to double \"in the ensuing months.\"\nThe bank said it remained bullish on digital assets over the medium term, and expected at-risk coins to migrate to new wallets over time.\nThe downgrade follows a brutal week for Bitcoin, which crashed to its lowest level since August 2024 on Thursday.\nBitcoin holders realized $4 billion in losses that day, above the $3.2 billion peak of June 2022, in what on-chain analytics firm Glassnode called \"the largest capitulation day ever.\" \"Almost all of it came from coins bought in the last two years,\" it said.\nbitcoin:native holders realized $4B in losses on Thursday, above the $3.2B peak of June 2022.\nAlmost all of it came from coins bought in the last two years. pic.twitter.com/IZcASZxwc2\nShort-term holders are now underwater, with a cost basis near $69,000, the firm added . Bitcoin is trading just above the cost basis of long-term holders near $48,000, the only group still in profit. \"At the 2015, 2018 and 2022 bear market lows, price fell below both,\" Glassnode said.\nBitcoin is currently trading at around $51,000, down 6% over the past 24 hours, according to Decrypt data .\n\"Similar episodes in the AI trade this year have seen investors react first and reassess once the implications become clearer,\" Neil Steinhardt, head of Nexo U.S., said in a note on Friday."
+          "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\""
         },
         {
           "feed": "theblock",
@@ -36,8 +93,7 @@
           "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
           "url": "https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
           "date": "2026-12-04T18:22:11.000Z",
-          "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
-          "fullText": ""
+          "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing."
         }
       ],
       "validation": {
@@ -46,53 +102,8 @@
         "reasons": []
       },
       "score": 74,
-      "status": "pendente"
-    },
-    {
-      "id": "elon-musk-says-bitcoin-faces-no-immediate-risk-from-ai-as-crypto",
-      "headline": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T12:39:57.000Z",
-      "publishers": [
-        "Decrypt",
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-          "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-          "date": "2026-12-04T18:15:47.000Z",
-          "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years."
-        },
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-          "url": "https://theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-          "date": "2026-12-04T12:39:57.000Z",
-          "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\""
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "media",
-        "reasons": []
-      },
-      "score": 72,
       "status": "gerada",
-      "slug": "elon-musk-afirma-que-inteligencia-artificial-nao-traz-risco-imediato-a"
+      "slug": "standard-chartered-corta-projecoes-do-bitcoin-pela-metade-e-cita-riscos-de-ia-e"
     },
     {
       "id": "bitcoin-etfs-post-worst-month-on-record-with-6-2b-in-outflows",
@@ -119,8 +130,7 @@
           "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
           "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
           "date": "2026-12-01T08:49:40.000Z",
-          "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
-          "fullText": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.\nUS-listed spot Bitcoin exchange-traded funds (ETFs) closed their worst month on record in November, with analysts warning that investor demand could remain under pressure heading into year-end.\nThe funds recorded $423.5 million in net outflows on Monday, bringing November’s total to $6.2 billion, about 37.5% above the previous monthly record of $4.51 billion set in June, according to SoSoValue data.\nBitcoin ( BTC ) fell 23.1% in November, its steepest monthly decline since June 2022 and its worst month since US spot Bitcoin ETFs launched in January 2024, according to CoinGlass data.\nNovember’s withdrawals nearly offset the $6.34 billion in net inflows recorded during the third quarter, leaving the funds with $5.83 billion in net outflows for the year.\nSalman Parcy, managing partner at digital asset investment company Cequire Capital, told Cointelegraph that November’s sell-off was linked to inflation concerns, expectations of another Federal Reserve rate hike and weakness in AI stocks.\nParcy also attributed some of the selling to Anthropic’s initial public offering , pointing to a similar pattern during SpaceX’s $75 billion IPO in June.\nRelated: Worst November since 2018: Three things to know in Bitcoin this week\nBitcoin ETFs ended November with nine straight trading days of net outflows totaling $3.86 billion. Withdrawals exceeded that total only during a 13-day outflow streak in May and June 2026, when investors pulled $4.37 billion.\nBlackRock’s iShares Bitcoin Trust ETF (IBIT) accounted for about 83% of net withdrawals during the latest streak, with investors pulling nearly $3.2 billion from the fund, according to Farside Investors data.\nMonthly US spot Bitcoin ETF flows and total net assets. Source: SoSoValue\nTotal net assets held by US spot Bitcoin ETFs fell nearly 30% in November to around $69 billion, dropping below $70 billion for the first time since Nov. 5, 2024.\nMarkus Levin, co-founder of decentralized data network XYO, cautioned against expecting a strong recovery in December, citing potential damage to investor confidence and year-end selling for tax purposes.\n“Looking into 2027, I believe investors will likely become more selective,” Levin told Cointelegraph, pointing to growing competition between Bitcoin ETFs and AI companies for investment capital.\nUS spot Ether ( ETH ) ETFs also came under selling pressure in November, recording $1.5 billion in net outflows, second only to October’s record $1.61 billion in withdrawals.\nThe latest withdrawals brought year-to-date net outflows to $1.54 billion.\nThe funds ended November with 10 consecutive trading days of net outflows totaling $723 million, tying their third-longest outflow streak on record.\nMagazine: Bitcoin to $1M by 2030? ‘Almost certainly not,’ says Dragonfly’s Qureshi"
+          "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end."
         },
         {
           "feed": "theblock",
@@ -131,8 +141,7 @@
           "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
           "url": "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
           "date": "2026-12-01T05:08:21.000Z",
-          "summary": "Analysts cited macroeconomic conditions and expectations of a December Fed rate hike as key reasons.",
-          "fullText": ""
+          "summary": "Analysts cited macroeconomic conditions and expectations of a December Fed rate hike as key reasons."
         }
       ],
       "validation": {
@@ -141,7 +150,8 @@
         "reasons": []
       },
       "score": 61,
-      "status": "pendente"
+      "status": "gerada",
+      "slug": "etfs-de-bitcoin-a-vista-registram-saidas-recordes-de-us-6-2-bilhoes-em-novembro"
     },
     {
       "id": "anthropic-s-cryptography-breakthrough-turns-out-to-be-more-theory",
@@ -1734,6 +1744,105 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-falls-below-42-000-leaving-leveraged-traders-and-bitcoin",
+      "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T02:11:09.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+          "url": "https://coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+          "date": "2026-12-05T02:11:09.000Z",
+          "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives",
+      "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T01:33:03.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+          "url": "https://coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+          "date": "2026-12-05T01:33:03.000Z",
+          "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-s-drop-forces-trump-media-to-send-25m-to-cover-blockchain-com",
+      "headline": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T01:48:30.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+          "url": "https://theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+          "date": "2026-12-05T01:48:30.000Z",
+          "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
       "id": "ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled",
       "headline": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
       "category": "blockchain",
@@ -2284,6 +2393,74 @@
           "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
           "date": "2026-12-04T13:45:00.000Z",
           "summary": "Bitcoin Magazine TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken TD Cowen analyst Lance Vitanza said there is no public evidence bitcoin's cryptography has been broken, calling quantum risk an urgent migration and governance challenge rather than a binary failure. This post TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin",
+      "headline": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin",
+        "regulação",
+        "SEC"
+      ],
+      "firstSeen": "2026-12-04T23:59:34.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+          "url": "https://coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+          "date": "2026-12-04T23:59:34.000Z",
+          "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust",
+      "headline": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "category": "mercado",
+      "tags": [
+        "regulação"
+      ],
+      "firstSeen": "2026-12-04T23:08:22.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+          "url": "https://coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+          "date": "2026-12-04T23:08:22.000Z",
+          "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
         }
       ],
       "validation": {
@@ -3333,6 +3510,138 @@
           "url": "https://theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
           "date": "2026-12-04T10:52:21.000Z",
           "summary": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+      "headline": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T22:46:06.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+          "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+          "date": "2026-12-04T22:46:06.000Z",
+          "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "trump-media-could-get-rekt-as-bitcoin-breaches-estimated-loan",
+      "headline": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T22:06:02.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+          "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+          "date": "2026-12-04T22:06:02.000Z",
+          "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "twenty-one-capital-leapfrogs-metaplanet-as-second-largest-bitcoin",
+      "headline": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T22:50:41.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+          "url": "https://theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+          "date": "2026-12-04T22:50:41.000Z",
+          "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "strategy-s-mstr-stock-continues-fall-as-unrealized-bitcoin-losses",
+      "headline": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T22:13:31.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+          "url": "https://theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+          "date": "2026-12-04T22:13:31.000Z",
+          "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000."
         }
       ],
       "validation": {
@@ -8814,6 +9123,72 @@
       "status": "pendente"
     },
     {
+      "id": "twenty-one-capital-xxi-passes-metaplanet-as-second-largest-public",
+      "headline": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T02:30:00.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+          "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+          "date": "2026-12-05T02:30:00.000Z",
+          "summary": "Bitcoin Magazine Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days, lifting its stack to about 44,035 BTC and past Metaplanet. This post Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
+      "id": "adam-back-says-bitcoin-s-quantum-response-is-under-control-after",
+      "headline": "Adam Back Says Bitcoin's Quantum Response Is ‘Under Control' After Selloff",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T02:00:00.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Adam Back Says Bitcoin's Quantum Response Is ‘Under Control' After Selloff",
+          "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+          "date": "2026-12-05T02:00:00.000Z",
+          "summary": "Bitcoin Magazine Adam Back Says Bitcoin's Quantum Response Is ‘Under Control' After Selloff Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track for January. This post Adam Back Says Bitcoin's Quantum Response Is ‘Under Control' After Selloff first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
       "id": "matt-dines-bitcoin-and-the-dollar-squeeze-bitcoin-s-2027-outlook",
       "headline": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
       "category": "mercado",
@@ -9783,6 +10158,105 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-price-flash-crash-sends-btc-toward-42-000-in-under-an-hour",
+      "headline": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-05T01:29:51.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+          "date": "2026-12-05T01:29:51.000Z",
+          "summary": "Bitcoin Magazine Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000 as a liquidation cascade hit a market already reeling from quantum fears. This post Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
+      "id": "utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+      "headline": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T22:00:06.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+          "url": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+          "date": "2026-12-04T22:00:06.000Z",
+          "summary": "▶ Bitcoin Magazine UTXO Management Just Locked Bitcoin in a Post-Quantum Vault UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out. This post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-desaba-para-us-42-mil-e-perde-mais-de-18-em-24h-entenda",
+      "headline": "Bitcoin desaba para US$ 42 mil e perde mais de 18% em 24h; entenda",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T23:29:52.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Bitcoin desaba para US$ 42 mil e perde mais de 18% em 24h; entenda",
+          "url": "https://portaldobitcoin.uol.com.br/bitcoin-desaba-para-us-42-mil-em-dia-de-queda-de-mais-de-18-entenda",
+          "date": "2026-12-04T23:29:52.000Z",
+          "summary": "Liquidação em cascata de traders alavancados acelera a queda da criptomoeda, que vai à mínima desde 2024 em meio ao temor quântico O post Bitcoin desaba para US$ 42 mil e perde mais de 18% em 24h; entenda apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
       "id": "corretora-focada-em-novo-fork-do-bitcoin-sofre-ataque-e-recomenda-que",
       "headline": "Corretora focada em novo fork do Bitcoin sofre ataque e recomenda que usuários saquem as suas moedas",
       "category": "seguranca",
@@ -10741,6 +11215,105 @@
           "url": "https://portaldobitcoin.uol.com.br/seguranca-do-bitcoin-esta-ameacada-especialistas-avaliam-se-panico-do-mercado-cripto-faz-sentido",
           "date": "2026-12-03T18:39:10.000Z",
           "summary": "Analistas reconhecem a necessidade de acelerar proteção contra ameaças quânticas, mas dizem que não há evidências de impacto no Bitcoin O post Segurança do Bitcoin está ameaçada? Especialistas avaliam se pânico do mercado cripto faz sentido apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 22,
+      "status": "pendente"
+    },
+    {
+      "id": "analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to",
+      "headline": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T20:50:33.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+          "url": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
+          "date": "2026-12-04T20:50:33.000Z",
+          "summary": "▶ Bitcoin Magazine Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K Bitcoin just hit its lowest level since August 2024. This post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 22,
+      "status": "pendente"
+    },
+    {
+      "id": "mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix",
+      "headline": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T20:27:22.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
+          "url": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
+          "date": "2026-12-04T20:27:22.000Z",
+          "summary": "▶ Bitcoin Magazine Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway Mark Moss, Founder of Market Disruptors, joins BMTV to separate perception from reality after the NSA's quantum warning sparked a massive leverage liquidation. This post Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 22,
+      "status": "pendente"
+    },
+    {
+      "id": "justica-mantem-farao-dos-bitcoins-em-presidio-federal-por-mais-um-ano",
+      "headline": "Justiça mantém Faraó dos bitcoins em presídio federal por mais um ano e cita tentativa de entrar com celulares na cadeia",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-04T21:28:43.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Justiça mantém Faraó dos bitcoins em presídio federal por mais um ano e cita tentativa de entrar com celulares na cadeia",
+          "url": "https://livecoins.com.br/justica-mantem-farao-dos-bitcoins-em-presidio-federal-por-mais-um-ano-e-cita-tentativa-de-entrar-com-celulares-na-cadeia",
+          "date": "2026-12-04T21:28:43.000Z",
+          "summary": "Advogado da família de Wesley Pessano elogiou a medida e destacou proteção à sociedade diante do histórico da organização criminosa Fonte: Justiça mantém Faraó dos bitcoins em presídio federal por mais um ano e cita tentativa de entrar com celulares na cadeia Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -11723,254 +12296,46 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-optech-newsletter-434",
-      "headline": "Bitcoin Optech Newsletter #434",
+      "id": "fincen-delays-mexc-transfer-ban-by-30-days-as-exchange-seeks",
+      "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "regulação"
-      ],
-      "firstSeen": "2026-12-04T00:00:00.000Z",
+      "tags": [],
+      "firstSeen": "2026-12-04T21:48:33.000Z",
       "publishers": [
-        "Bitcoin Optech"
+        "Cointelegraph"
       ],
-      "official": true,
+      "official": false,
       "items": [
         {
-          "feed": "bitcoin-optech",
-          "publisher": "Bitcoin Optech",
-          "type": "official",
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Bitcoin Optech Newsletter #434",
-          "url": "https://bitcoinops.org/en/newsletters/2026/12/04",
-          "date": "2026-12-04T00:00:00.000Z",
-          "summary": "This week’s newsletter relays a joint statement from nine developers prioritizing post-quantum signatures for Bitcoin, describes a STARK proof of the UTXO set, summarizes a census of outputs whose keys or scripts are already onchain, and examines an attack that links addresses to nodes through wallet rebroadcast. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software."
+          "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+          "date": "2026-12-04T21:48:33.000Z",
+          "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
-          "resumo/boletim, não é notícia"
+          "fora do tema cripto"
         ]
       },
       "score": 0,
       "status": "descartada"
     },
     {
-      "id": "u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in",
-      "headline": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "id": "binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+      "headline": "Binance warns Chrome flaw could expose Android users’ saved passwords",
       "category": "regulacao",
       "tags": [
         "regulação"
       ],
-      "firstSeen": "2026-12-04T17:11:04.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-          "url": "https://coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-          "date": "2026-12-04T17:11:04.000Z",
-          "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "u-s-unexpectedly-lost-6-000-jobs-in-november-even-as-unemployment",
-      "headline": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-04T13:32:32.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-          "url": "https://coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-          "date": "2026-12-04T13:32:32.000Z",
-          "summary": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls",
-      "headline": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-04T12:17:26.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-          "url": "https://coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-          "date": "2026-12-04T12:17:26.000Z",
-          "summary": "Your day-ahead look for Dec. 4, 2026"
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "live-updates-no-bottom-in-sight-as-bitcoin-falls-below-50-000-then-49",
-      "headline": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T11:00:12.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-          "url": "https://coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-          "date": "2026-12-04T11:00:12.000Z",
-          "summary": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "resumo/boletim, não é notícia"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after",
-      "headline": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-04T10:45:01.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-          "url": "https://coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-          "date": "2026-12-04T10:45:01.000Z",
-          "summary": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-      "headline": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-04T10:27:10.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-          "url": "https://coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-          "date": "2026-12-04T10:27:10.000Z",
-          "summary": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "cftc-sets-out-public-interest-test-for-prediction-markets",
-      "headline": "CFTC sets out public-interest test for prediction markets",
-      "category": "regulacao",
-      "tags": [
-        "regulação",
-        "SEC"
-      ],
-      "firstSeen": "2026-12-04T17:48:49.000Z",
+      "firstSeen": "2026-12-04T21:18:52.000Z",
       "publishers": [
         "Cointelegraph"
       ],
@@ -11982,10 +12347,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "CFTC sets out public-interest test for prediction markets",
-          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
-          "date": "2026-12-04T17:48:49.000Z",
-          "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC."
+          "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+          "date": "2026-12-04T21:18:52.000Z",
+          "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
         }
       ],
       "validation": {
@@ -11999,213 +12364,13 @@
       "status": "descartada"
     },
     {
-      "id": "us-economy-loses-6-000-jobs-in-november-ahead-of-fed-rate-decision",
-      "headline": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-04T17:18:57.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-          "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision",
-          "date": "2026-12-04T17:18:57.000Z",
-          "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "hardware-wallet-implants-may-share-a-source-mark-karpeles-says",
-      "headline": "Hardware wallet implants may share a source, Mark Karpelès says",
-      "category": "seguranca",
-      "tags": [],
-      "firstSeen": "2026-12-04T09:40:24.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-          "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles",
-          "date": "2026-12-04T09:40:24.000Z",
-          "summary": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "cftc-draws-the-line-on-sports-betting-contracts-in-new-prediction",
-      "headline": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-04T21:05:03.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-          "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-          "date": "2026-12-04T21:05:03.000Z",
-          "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "bitcoin-crashes-below-50k-as-crypto-fear-hits-record-low-what-s-next",
-      "headline": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "id": "stanchart-slashes-bitcoin-price-targets-metaplanet-could-sell-320",
+      "headline": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
       "category": "bitcoin",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-04T18:44:59.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-          "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-          "date": "2026-12-04T18:44:59.000Z",
-          "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "morning-minute-bitcoin-core-developers-promise-quantum-proposals-by",
-      "headline": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T13:17:47.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-          "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-          "date": "2026-12-04T13:17:47.000Z",
-          "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "resumo/boletim, não é notícia"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over",
-      "headline": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-04T10:36:15.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-          "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-          "date": "2026-12-04T10:36:15.000Z",
-          "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "cftc-moves-to-cement-sports-betting-oversight-with-public-interest",
-      "headline": "CFTC moves to cement sports betting oversight with public interest rule",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-04T16:49:11.000Z",
+      "firstSeen": "2026-12-05T04:31:00.000Z",
       "publishers": [
         "The Block"
       ],
@@ -12217,78 +12382,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "CFTC moves to cement sports betting oversight with public interest rule",
-          "url": "https://theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
-          "date": "2026-12-04T16:49:11.000Z",
-          "summary": "The CFTC said it approved the rule, first proposed in June, which will limit contracts related to terrorism, assassination, war, and gaming."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "hyperliquid-policy-center-files-second-brief-backing-cftc-in-cme",
-      "headline": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-04T15:41:36.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-          "url": "https://theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-          "date": "2026-12-04T15:41:36.000Z",
-          "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "standard-chartered-slashes-bitcoin-forecast-to-60-000-on-quantum-fears",
-      "headline": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T19:56:15.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-          "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-          "date": "2026-12-04T19:56:15.000Z",
-          "summary": "Bitcoin Magazine Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys. This post Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+          "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+          "url": "https://theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+          "date": "2026-12-05T04:31:00.000Z",
+          "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more."
         }
       ],
       "validation": {
@@ -12302,70 +12399,37 @@
       "status": "descartada"
     },
     {
-      "id": "bitcoin-atinge-us-48-mil-e-despenca-aos-precos-de-2024-oportunidade",
-      "headline": "Bitcoin atinge US$ 48 mil e despenca aos preços de 2024: oportunidade histórica ou sinal de alerta?",
+      "id": "wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs",
+      "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
       "category": "mercado",
       "tags": [
-        "Bitcoin"
+        "ETFs",
+        "regulação",
+        "SEC"
       ],
-      "firstSeen": "2026-12-04T20:34:44.000Z",
+      "firstSeen": "2026-12-04T21:46:45.000Z",
       "publishers": [
-        "Portal do Bitcoin"
+        "The Block"
       ],
       "official": false,
       "items": [
         {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
+          "feed": "theblock",
+          "publisher": "The Block",
           "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Bitcoin atinge US$ 48 mil e despenca aos preços de 2024: oportunidade histórica ou sinal de alerta?",
-          "url": "https://portaldobitcoin.uol.com.br/bitcoin-despenca-aos-precos-de-2024-oportunidade-historica-ou-sinal-de-alerta",
-          "date": "2026-12-04T20:34:44.000Z",
-          "summary": "Indicadores do Bitcoin atingem patamares da pandemia e do colapso da FTX, sugerindo uma possível oportunidade O post Bitcoin atinge US$ 48 mil e despenca aos preços de 2024: oportunidade histórica ou sinal de alerta? apareceu primeiro em Portal do Bitcoin ."
+          "weight": 2,
+          "lang": "en",
+          "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+          "url": "https://theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+          "date": "2026-12-04T21:46:45.000Z",
+          "summary": "Fidelity has filed for two new exchange-traded funds with the SEC — one tracking NEAR and the other tracking Hyperliquid."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "standard-chartered-corta-previsao-de-preco-do-bitcoin-pela-metade-por",
-      "headline": "Standard Chartered corta previsão de preço do Bitcoin pela metade por temor quântico",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-04T19:38:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Standard Chartered corta previsão de preço do Bitcoin pela metade por temor quântico",
-          "url": "https://portaldobitcoin.uol.com.br/standard-chartered-corta-previsao-do-bitcoin-pela-metade-por-temor-quantico-mas-ainda-projeta-us-250-mil",
-          "date": "2026-12-04T19:38:00.000Z",
-          "summary": "Banco projeta o Bitcoin a US$ 60 mil em 2026, enquanto investidores realizam o que a Glassnode chamou de \"a maior capitulação da história\" O post Standard Chartered corta previsão de preço do Bitcoin pela metade por temor quântico apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
+          "fora do tema cripto"
         ]
       },
       "score": 0,

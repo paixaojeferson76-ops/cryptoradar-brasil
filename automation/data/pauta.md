@@ -1,18 +1,19 @@
 # Pauta de notícias
 
-Gerada em 2026-12-04T21:12:52.139Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-05T08:27:48.041Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan
+
+- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 95
+- [CoinDesk] Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan — https://coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan (2026-12-04T23:51:40.000Z)
+- [Cointelegraph] Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report — https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report (2026-12-05T07:46:00.000Z)
+- [Bitcoin Magazine] Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call — https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan (2026-12-05T01:50:00.000Z)
 
 ## Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks
 
 - Categoria sugerida: bitcoin | Confiança: media | Pontos: 74
 - [Decrypt] Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks — https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks (2026-12-04T15:45:42.000Z)
 - [The Block] Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks — https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663 (2026-12-04T18:22:11.000Z)
-
-## Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount
-
-- Categoria sugerida: regulacao | Confiança: media | Pontos: 72
-- [Decrypt] Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount — https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears (2026-12-04T18:15:47.000Z)
-- [The Block] Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI — https://theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156 (2026-12-04T12:39:57.000Z)
 
 ## Bitcoin ETFs post worst month on record with $6.2B in outflows
 
