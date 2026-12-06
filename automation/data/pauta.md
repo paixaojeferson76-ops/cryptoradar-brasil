@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-05T20:56:10.982Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-06T08:12:22.799Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life
 
@@ -97,6 +97,11 @@ Gerada em 2026-12-05T20:56:10.982Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [The Block] $414 million of the earliest bitcoin ever mined started moving for the first time this week — https://theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781 (2026-12-05T19:26:21.000Z)
 
+## OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat — https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat (2026-12-06T07:40:00.000Z)
+
 ## Cosmos Hub validators halt blockchain to patch security flaw
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -146,8 +151,3 @@ Gerada em 2026-12-05T20:56:10.982Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [CoinDesk] Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target — https://coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target (2026-12-04T04:16:22.000Z)
-
-## Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’ — https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode (2026-12-04T04:52:59.000Z)

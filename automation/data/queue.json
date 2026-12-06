@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:56:10.982Z",
+  "updatedAt": "2026-12-06T08:12:22.799Z",
   "stories": [
     {
       "id": "anthropic-s-cryptography-breakthrough-turns-out-to-be-more-theory",
@@ -620,6 +620,37 @@
           "url": "https://theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
           "date": "2026-12-05T19:26:21.000Z",
           "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "openai-anthropic-say-cryptography-has-weaknesses-but-faces-no",
+      "headline": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-06T07:40:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+          "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+          "date": "2026-12-06T07:40:00.000Z",
+          "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
         }
       ],
       "validation": {
@@ -3828,6 +3859,71 @@
       "status": "pendente"
     },
     {
+      "id": "openai-anthropic-say-their-ai-models-found-weaknesses-in-internet",
+      "headline": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-05T21:31:28.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+          "url": "https://theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+          "date": "2026-12-05T21:31:28.000Z",
+          "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt",
+      "headline": "CVM admite redes de teste da ABToken no Programa Piloto DLT",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin",
+        "regulação"
+      ],
+      "firstSeen": "2026-12-05T22:15:17.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "CVM admite redes de teste da ABToken no Programa Piloto DLT",
+          "url": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt",
+          "date": "2026-12-05T22:15:17.000Z",
+          "summary": "Iniciativa prevê testes de liquidação de ativos digitais e mecanismos de supervisão de operações confidenciais, com envio de relatórios quinzenais à autarquia Fonte: CVM admite redes de teste da ABToken no Programa Piloto DLT Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
       "id": "binance-s-emergency-fund-is-out-of-bitcoin-months-after-buying-15-000",
       "headline": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
       "category": "bitcoin",
@@ -6789,40 +6885,6 @@
       "status": "pendente"
     },
     {
-      "id": "ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments",
-      "headline": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "category": "altcoins",
-      "tags": [
-        "stablecoins",
-        "XRP"
-      ],
-      "firstSeen": "2026-11-30T05:13:26.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-          "url": "https://coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-          "date": "2026-11-30T05:13:26.000Z",
-          "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 31,
-      "status": "pendente"
-    },
-    {
       "id": "bitcoin-reclaims-61-000-zcash-jumps-10-as-anthropic-s-encryption",
       "headline": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
       "category": "bitcoin",
@@ -7511,72 +7573,6 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-drops-to-59-000-as-ai-rebound-lifts-asian-stocks",
-      "headline": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-11-30T04:15:23.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-          "url": "https://coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-          "date": "2026-11-30T04:15:23.000Z",
-          "summary": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 30,
-      "status": "pendente"
-    },
-    {
-      "id": "buda-says-hacker-accessed-190k-customers-data-by-guessing-a-password",
-      "headline": "Buda says hacker accessed 190K customers’ data by guessing a password",
-      "category": "seguranca",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-11-30T04:44:54.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
-          "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
-          "date": "2026-11-30T04:44:54.000Z",
-          "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 30,
-      "status": "pendente"
-    },
-    {
       "id": "trump-media-borrows-450-million-against-its-bitcoin-to-pay-off-debt",
       "headline": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
       "category": "bitcoin",
@@ -8071,132 +8067,6 @@
         "reasons": []
       },
       "score": 29,
-      "status": "pendente"
-    },
-    {
-      "id": "russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve",
-      "headline": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-11-29T22:37:00.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-          "url": "https://coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-          "date": "2026-11-29T22:37:00.000Z",
-          "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "prediction-market-court-moves-will-take-some-time-state-of-crypto",
-      "headline": "Prediction market court moves will take some time: State of Crypto",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-11-29T22:22:44.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Prediction market court moves will take some time: State of Crypto",
-          "url": "https://coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-          "date": "2026-11-29T22:22:44.000Z",
-          "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "anthropic-lattice-breakthrough-report-k-shaped-crypto-recovery-hodler",
-      "headline": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-11-29T23:10:47.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
-          "date": "2026-11-29T23:10:47.000Z",
-          "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto",
-      "headline": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-      "category": "blockchain",
-      "tags": [],
-      "firstSeen": "2026-11-29T21:21:22.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-          "url": "https://theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-          "date": "2026-11-29T21:21:22.000Z",
-          "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
       "status": "pendente"
     },
     {
@@ -12471,110 +12341,6 @@
       },
       "score": 20,
       "status": "pendente"
-    },
-    {
-      "id": "ripple-ceo-says-2028-no-longer-soon-enough-for-quantum-safe-xrp",
-      "headline": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "category": "altcoins",
-      "tags": [
-        "XRP"
-      ],
-      "firstSeen": "2026-12-05T17:01:02.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-          "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-          "date": "2026-12-05T17:01:02.000Z",
-          "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "if-an-ai-helps-hack-your-company-who-pays-big-companies-don-t-really",
-      "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "category": "seguranca",
-      "tags": [
-        "Ethereum",
-        "segurança"
-      ],
-      "firstSeen": "2026-12-05T16:01:02.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-          "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-          "date": "2026-12-05T16:01:02.000Z",
-          "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "kraken-parent-payward-wins-conditional-occ-approval-for-national",
-      "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-05T16:46:36.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-          "url": "https://theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-          "date": "2026-12-05T16:46:36.000Z",
-          "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
     }
   ]
 }
