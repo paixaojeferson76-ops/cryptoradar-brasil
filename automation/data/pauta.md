@@ -1,6 +1,17 @@
 # Pauta de notícias
 
-Gerada em 2026-12-08T02:36:27.142Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-08T19:05:50.893Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs
+
+- Categoria sugerida: tecnologia | Confiança: media | Pontos: 73
+- [CoinDesk] UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs — https://coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps (2026-12-08T12:30:00.000Z)
+- [The Block] UBS taps Galaxy to help US wealth clients move crypto into spot ETPs — https://theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266 (2026-12-08T14:31:14.000Z)
+
+## SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets
+
+- Categoria sugerida: regulacao | Confiança: alta | Pontos: 71
+- [SEC (EUA)] SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets — https://sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets (2026-12-08T14:06:33.000Z)
 
 ## Strategy buys 500 Bitcoin despite $24B in unrealized losses
 
@@ -8,11 +19,10 @@ Gerada em 2026-12-08T02:36:27.142Z. Fontes servem só para descobrir o fato: esc
 - [Cointelegraph] Strategy buys 500 Bitcoin despite $24B in unrealized losses — https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses (2026-12-07T13:29:45.000Z)
 - [The Block] Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears — https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894 (2026-12-07T13:09:43.000Z)
 
-## BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push
+## PQAI #2: Cryptographic War Mode
 
-- Categoria sugerida: regulacao | Confiança: media | Pontos: 57
-- [The Block] BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push — https://theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113 (2026-12-07T16:17:54.000Z)
-- [Bitcoin Magazine] BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures — https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum (2026-12-07T15:23:36.000Z)
+- Categoria sugerida: ethereum | Confiança: alta | Pontos: 60
+- [Ethereum Foundation Blog] PQAI #2: Cryptographic War Mode — https://blog.ethereum.org/en/2026/12/08/pqai-2 (2026-12-08T00:00:00.000Z)
 
 ## NSA mulls restrictions on AI-powered cryptography research: Reuters
 
@@ -125,32 +135,22 @@ Gerada em 2026-12-08T02:36:27.142Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Tornado Cash bleeds $44M after Ethereum’s cryptography warning — https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning (2026-12-08T00:57:41.000Z)
 
-## Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk
+## Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027
 
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [CoinDesk] Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk — https://coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces (2026-12-03T05:45:09.000Z)
+- Categoria sugerida: defi | Confiança: baixa | Pontos: 39
+- [CoinDesk] Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027 — https://coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027 (2026-12-08T18:29:00.000Z)
 
-## Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan
+## Crypto in 401(k)s gets new ground rules from US Labor Department
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan — https://coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan (2026-12-03T05:14:43.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Crypto in 401(k)s gets new ground rules from US Labor Department — https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks (2026-12-08T18:14:25.000Z)
 
-## Ex-White House crypto adviser leaves door open to partial CLARITY revival
+## MetaMask lança serviço no Brasil que permite receber pagamentos via Pix e ganhar rendimentos em dólar digital
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Ex-White House crypto adviser leaves door open to partial CLARITY revival — https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival (2026-12-03T05:46:06.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Livecoins] MetaMask lança serviço no Brasil que permite receber pagamentos via Pix e ganhar rendimentos em dólar digital — https://livecoins.com.br/metamask-lanca-servico-no-brasil-que-permite-receber-pagamentos-via-pix-e-ganhar-rendimentos-em-dolar-digital (2026-12-08T18:53:31.000Z)
 
-## CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more
+## CVM admite redes de teste indicadas pela ABcripto no Programa Piloto DLT
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more — https://theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566 (2026-12-03T05:40:00.000Z)
-
-## Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean — https://coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning (2026-12-04T06:05:43.000Z)
-
-## Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning
-
-- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 38
-- [CoinDesk] Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning — https://coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning (2026-12-04T04:53:55.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Livecoins] CVM admite redes de teste indicadas pela ABcripto no Programa Piloto DLT — https://livecoins.com.br/cvm-admite-redes-de-teste-indicadas-pela-abcripto-no-programa-piloto-dlt (2026-12-08T18:15:50.000Z)
