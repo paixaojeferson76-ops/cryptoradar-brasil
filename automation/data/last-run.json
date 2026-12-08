@@ -1,7 +1,26 @@
 {
-  "at": "2026-12-06T08:12:43.050Z",
+  "at": "2026-12-08T02:42:54.520Z",
   "auto": [],
-  "review": [],
+  "review": [
+    {
+      "slug": "blackrock-coinbase-e-grandes-instituicoes-apoiam-projeto-de-seguranca-pos",
+      "title": "BlackRock, Coinbase e grandes instituições apoiam projeto de segurança pós-quântica no Bitcoin",
+      "confidence": "media",
+      "sources": [
+        "The Block",
+        "Bitcoin Magazine"
+      ]
+    }
+  ],
   "skipped": [],
-  "errors": []
+  "errors": [
+    {
+      "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "headline": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
 }

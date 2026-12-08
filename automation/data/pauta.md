@@ -1,11 +1,24 @@
 # Pauta de notícias
 
-Gerada em 2026-12-06T08:12:22.799Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-08T02:36:27.142Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life
+## Strategy buys 500 Bitcoin despite $24B in unrealized losses
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 48
-- [Decrypt] Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life — https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory (2026-12-01T17:00:54.000Z)
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 68
+- [Cointelegraph] Strategy buys 500 Bitcoin despite $24B in unrealized losses — https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses (2026-12-07T13:29:45.000Z)
+- [The Block] Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears — https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894 (2026-12-07T13:09:43.000Z)
+
+## BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push
+
+- Categoria sugerida: regulacao | Confiança: media | Pontos: 57
+- [The Block] BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push — https://theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113 (2026-12-07T16:17:54.000Z)
+- [Bitcoin Magazine] BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures — https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum (2026-12-07T15:23:36.000Z)
+
+## NSA mulls restrictions on AI-powered cryptography research: Reuters
+
+- Categoria sugerida: regulacao | Confiança: media | Pontos: 56
+- [Cointelegraph] NSA mulls restrictions on AI-powered cryptography research: Reuters — https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters (2026-12-07T00:57:00.000Z)
+- [The Block] NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters — https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823 (2026-12-06T21:53:21.000Z)
 
 ## Brazil probes former economy minister over alleged crypto Ponzi scheme: Report
 
@@ -102,20 +115,15 @@ Gerada em 2026-12-06T08:12:22.799Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Cointelegraph] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat — https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat (2026-12-06T07:40:00.000Z)
 
-## Cosmos Hub validators halt blockchain to patch security flaw
+## Bitcoin developers propose new security upgrade as cryptography fears rock markets
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Cosmos Hub validators halt blockchain to patch security flaw — https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw (2026-11-30T23:54:05.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin developers propose new security upgrade as cryptography fears rock markets — https://coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets (2026-12-08T01:27:08.000Z)
 
-## Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features
+## Tornado Cash bleeds $44M after Ethereum’s cryptography warning
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features — https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures (2026-11-30T23:26:02.000Z)
-
-## Justiça manda administradores da Brasil Bitcoin fazer prova de reservas e parar concorrência com Brasil 8
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Livecoins] Justiça manda administradores da Brasil Bitcoin fazer prova de reservas e parar concorrência com Brasil 8 — https://livecoins.com.br/justica-manda-administradores-da-brasil-bitcoin-fazer-prova-de-reservas-e-parar-concorrencia-com-brasil-8 (2026-12-02T00:20:49.000Z)
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Tornado Cash bleeds $44M after Ethereum’s cryptography warning — https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning (2026-12-08T00:57:41.000Z)
 
 ## Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk
 
@@ -146,8 +154,3 @@ Gerada em 2026-12-06T08:12:22.799Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: altcoins | Confiança: baixa | Pontos: 38
 - [CoinDesk] Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning — https://coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning (2026-12-04T04:53:55.000Z)
-
-## Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target — https://coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target (2026-12-04T04:16:22.000Z)
