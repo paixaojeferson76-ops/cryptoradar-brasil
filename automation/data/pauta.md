@@ -1,12 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-08T19:05:50.893Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs
-
-- Categoria sugerida: tecnologia | Confiança: media | Pontos: 73
-- [CoinDesk] UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs — https://coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps (2026-12-08T12:30:00.000Z)
-- [The Block] UBS taps Galaxy to help US wealth clients move crypto into spot ETPs — https://theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266 (2026-12-08T14:31:14.000Z)
+Gerada em 2026-12-09T12:00:22.927Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets
 
@@ -30,30 +24,15 @@ Gerada em 2026-12-08T19:05:50.893Z. Fontes servem só para descobrir o fato: esc
 - [Cointelegraph] NSA mulls restrictions on AI-powered cryptography research: Reuters — https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters (2026-12-07T00:57:00.000Z)
 - [The Block] NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters — https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823 (2026-12-06T21:53:21.000Z)
 
-## Brazil probes former economy minister over alleged crypto Ponzi scheme: Report
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 48
-- [Cointelegraph] Brazil probes former economy minister over alleged crypto Ponzi scheme: Report — https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report (2026-12-02T21:33:40.000Z)
-
 ## Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 44
 - [CoinDesk] Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027 — https://coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027 (2026-12-03T14:32:11.000Z)
 
-## The U.S. just issued an AI security warning that could put bitcoin’s math to the test
+## MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [CoinDesk] The U.S. just issued an AI security warning that could put bitcoin’s math to the test — https://coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk (2026-12-03T07:28:07.000Z)
-
-## Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work — https://coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work (2026-12-03T06:46:21.000Z)
-
-## Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
-- [The Block] Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing — https://theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605 (2026-12-03T06:54:20.000Z)
+- Categoria sugerida: defi | Confiança: baixa | Pontos: 42
+- [Decrypt] MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US — https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us (2026-12-08T14:01:02.000Z)
 
 ## Quantum scare makes bitcoin nearly 3 times more risky than gold
 
@@ -154,3 +133,23 @@ Gerada em 2026-12-08T19:05:50.893Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [Livecoins] CVM admite redes de teste indicadas pela ABcripto no Programa Piloto DLT — https://livecoins.com.br/cvm-admite-redes-de-teste-indicadas-pela-abcripto-no-programa-piloto-dlt (2026-12-08T18:15:50.000Z)
+
+## With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [CoinDesk] With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook — https://coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook (2026-12-09T11:54:09.000Z)
+
+## Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert — https://coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert (2026-12-09T11:09:22.000Z)
+
+## Bitcoin 'implied volatility' cools after a panic spike to 170%
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin 'implied volatility' cools after a panic spike to 170% — https://coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170 (2026-12-09T10:21:15.000Z)
+
+## Fed is about to make a big mistake, experts say. Bitcoin tops $48,000
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [CoinDesk] Fed is about to make a big mistake, experts say. Bitcoin tops $48,000 — https://coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000 (2026-12-09T10:19:09.000Z)
