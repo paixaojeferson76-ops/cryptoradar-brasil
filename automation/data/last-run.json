@@ -1,27 +1,31 @@
 {
-  "at": "2026-12-10T03:49:42.361Z",
+  "at": "2026-12-10T23:35:46.872Z",
   "auto": [],
   "review": [
     {
-      "slug": "fed-eleva-juros-nos-eua-para-ate-4-25-e-bitcoin-recua-para-abaixo-de-us-50-mil",
-      "title": "Fed eleva juros nos EUA para até 4,25% e Bitcoin recua para abaixo de US$ 50 mil",
+      "slug": "baleia-de-bitcoin-movimenta-us-28-milhoes-apos-mais-de-15-anos-de-inatividade",
+      "title": "Baleia de Bitcoin movimenta US$ 28 milhões após mais de 15 anos de inatividade",
+      "confidence": "media",
+      "sources": [
+        "CoinDesk",
+        "The Block"
+      ]
+    },
+    {
+      "slug": "strategy-adquire-500-bitcoins-por-us-24-milhoes-com-perdas-nao-realizadas-de-us",
+      "title": "Strategy adquire 500 Bitcoins por US$ 24 milhões com perdas não realizadas de US$ 24,4 bi",
       "confidence": "media",
       "sources": [
         "Cointelegraph",
-        "Bitcoin Magazine"
+        "The Block"
       ]
     }
   ],
   "skipped": [
     {
-      "headline": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "reason": "A fonte fornecida contém apenas um resumo incompleto e truncado de uma frase, sem detalhes suficientes sobre as regras propostas pela SEC para compor uma matéria factual de 300 a 600 palavras sem violar a regra de não inventar informações."
+      "headline": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
+      "reason": "As fontes são insuficientes: contêm apenas hashes criptográficos de tags de release candidate (rc1) no GitHub, sem notas de lançamento, changelog ou qualquer descrição sobre as mudanças implementadas."
     }
   ],
-  "errors": [
-    {
-      "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "error": "The operation was aborted due to timeout"
-    }
-  ]
+  "errors": []
 }

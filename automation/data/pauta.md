@@ -1,11 +1,19 @@
 # Pauta de notícias
 
-Gerada em 2026-12-10T03:41:21.008Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-10T23:33:51.339Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets
+## v32.2rc1: Bitcoin Core 32.2 release candidate 1
 
-- Categoria sugerida: regulacao | Confiança: alta | Pontos: 71
-- [SEC (EUA)] SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets — https://sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets (2026-12-08T14:06:33.000Z)
+- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 151
+- [Bitcoin Core (GitHub)] v32.2rc1: Bitcoin Core 32.2 release candidate 1 — https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1 (2026-12-10T19:10:42.000Z)
+- [Bitcoin Core (GitHub)] v31.4rc1: Bitcoin Core 31.4 release candidate 1 — https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1 (2026-12-10T18:59:44.000Z)
+- [Bitcoin Core (GitHub)] v30.6rc1: Bitcoin Core 30.6 release candidate 1 — https://github.com/bitcoin/bitcoin/releases/tag/v30.6rc1 (2026-12-10T18:46:34.000Z)
+
+## Dormant bitcoin address moves $28 million after 15 years
+
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 69
+- [CoinDesk] Dormant bitcoin address moves $28 million after 15 years — https://coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years (2026-12-10T11:48:21.000Z)
+- [The Block] Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years — https://theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214 (2026-12-10T12:31:57.000Z)
 
 ## Strategy buys 500 Bitcoin despite $24B in unrealized losses
 
@@ -13,11 +21,11 @@ Gerada em 2026-12-10T03:41:21.008Z. Fontes servem só para descobrir o fato: esc
 - [Cointelegraph] Strategy buys 500 Bitcoin despite $24B in unrealized losses — https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses (2026-12-07T13:29:45.000Z)
 - [The Block] Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears — https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894 (2026-12-07T13:09:43.000Z)
 
-## Fed raises rates by 25 basis points, projects further hikes in 2027
+## Bitcoin falls below $48,000 ahead of U.S. CPI inflation report
 
-- Categoria sugerida: mercado | Confiança: media | Pontos: 59
-- [Cointelegraph] Fed raises rates by 25 basis points, projects further hikes in 2027 — https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook (2026-12-09T19:05:45.000Z)
-- [Bitcoin Magazine] Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 — https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points (2026-12-09T19:36:01.000Z)
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 64
+- [CoinDesk] Bitcoin falls below $48,000 ahead of U.S. CPI inflation report — https://coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report (2026-12-10T04:48:57.000Z)
+- [Decrypt] Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets — https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation (2026-12-10T17:46:30.000Z)
 
 ## NSA mulls restrictions on AI-powered cryptography research: Reuters
 
@@ -34,66 +42,6 @@ Gerada em 2026-12-10T03:41:21.008Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: defi | Confiança: baixa | Pontos: 42
 - [Decrypt] MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US — https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us (2026-12-08T14:01:02.000Z)
-
-## Quantum scare makes bitcoin nearly 3 times more risky than gold
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Quantum scare makes bitcoin nearly 3 times more risky than gold — https://coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold (2026-12-04T06:48:07.000Z)
-
-## Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings — https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales (2026-12-04T07:52:32.000Z)
-
-## Ethereum’s next post-quantum test puts 65,536 validators on the clock
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Ethereum’s next post-quantum test puts 65,536 validators on the clock — https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock (2026-12-04T07:17:55.000Z)
-
-## Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [The Block] Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target — https://theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130 (2026-12-04T07:25:25.000Z)
-
-## Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan — https://coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan (2026-12-04T20:22:40.000Z)
-
-## ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
-
-- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
-- [Cointelegraph] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec — https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec (2026-12-04T20:39:45.000Z)
-
-## Bitcoin exchange inflows reach highest level since FTX collapse
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Bitcoin exchange inflows reach highest level since FTX collapse — https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses (2026-12-04T20:15:03.000Z)
-
-## Token Terminal to acquire Artemis’ crypto data business
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Token Terminal to acquire Artemis’ crypto data business — https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business (2026-12-04T19:52:10.000Z)
-
-## Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Decrypt] Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes — https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf (2026-12-04T20:06:06.000Z)
-
-## Democrats push to block World Liberty Financial bank charter after crypto turmoil
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [The Block] Democrats push to block World Liberty Financial bank charter after crypto turmoil — https://theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714 (2026-12-04T20:37:43.000Z)
-
-## AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [The Block] AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says — https://theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668 (2026-12-04T19:40:40.000Z)
-
-## CVM admite redes de teste da ABToken em piloto de tokenização
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Portal do Bitcoin] CVM admite redes de teste da ABToken em piloto de tokenização — https://portaldobitcoin.uol.com.br/cvm-admite-redes-de-teste-da-abtoken-em-piloto-de-tokenizacao (2026-12-04T19:35:39.000Z)
 
 ## $414 million of the earliest bitcoin ever mined started moving for the first time this week
 
@@ -154,3 +102,58 @@ Gerada em 2026-12-10T03:41:21.008Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
 - [CoinDesk] Fed is about to make a big mistake, experts say. Bitcoin tops $48,000 — https://coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000 (2026-12-09T10:19:09.000Z)
+
+## Bitcoin’s realized price fell for a month before crash to $40.8K
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Bitcoin’s realized price fell for a month before crash to $40.8K — https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash (2026-12-09T11:05:16.000Z)
+
+## Hyperliquid weekly fees hit record $39M as HYPE price falls
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Hyperliquid weekly fees hit record $39M as HYPE price falls — https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline (2026-12-09T10:51:03.000Z)
+
+## Broadridge tokenizes its own shares, claiming S&P 500 first
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
+- [The Block] Broadridge tokenizes its own shares, claiming S&P 500 first — https://theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597 (2026-12-09T11:01:37.000Z)
+
+## Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [The Block] Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets — https://theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589 (2026-12-09T10:45:27.000Z)
+
+## Operação de R$ 61 bilhões com criptomoedas coloca Brasil entre finalistas de prêmio do Gafilat
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Livecoins] Operação de R$ 61 bilhões com criptomoedas coloca Brasil entre finalistas de prêmio do Gafilat — https://livecoins.com.br/operacao-de-r-61-bilhoes-com-criptomoedas-coloca-brasil-entre-finalistas-de-premio-do-gafilat (2026-12-09T11:26:52.000Z)
+
+## UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [CoinDesk] UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower — https://coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower (2026-12-10T02:23:51.000Z)
+
+## Hong Kong passes crypto tax break, courting funds and family offices
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Hong Kong passes crypto tax break, courting funds and family offices — https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices (2026-12-10T03:03:46.000Z)
+
+## Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express — https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express (2026-12-10T23:16:48.000Z)
+
+## Justiça nomeia watchdog na Brasil Bitcoin, mas não compromete atuação de administradores
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Livecoins] Justiça nomeia watchdog na Brasil Bitcoin, mas não compromete atuação de administradores — https://livecoins.com.br/justica-nomeia-watchdog-na-brasil-bitcoin-mas-nao-compromete-atuacao-de-administradores (2026-12-10T22:40:16.000Z)
+
+## Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat — https://coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat (2026-12-05T17:56:00.000Z)
+
+## U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote — https://coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each (2026-12-07T23:21:40.000Z)
