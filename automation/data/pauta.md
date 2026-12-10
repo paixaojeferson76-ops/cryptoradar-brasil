@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-09T12:00:22.927Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-10T03:41:21.008Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets
 
@@ -13,10 +13,11 @@ Gerada em 2026-12-09T12:00:22.927Z. Fontes servem só para descobrir o fato: esc
 - [Cointelegraph] Strategy buys 500 Bitcoin despite $24B in unrealized losses — https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses (2026-12-07T13:29:45.000Z)
 - [The Block] Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears — https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894 (2026-12-07T13:09:43.000Z)
 
-## PQAI #2: Cryptographic War Mode
+## Fed raises rates by 25 basis points, projects further hikes in 2027
 
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 60
-- [Ethereum Foundation Blog] PQAI #2: Cryptographic War Mode — https://blog.ethereum.org/en/2026/12/08/pqai-2 (2026-12-08T00:00:00.000Z)
+- Categoria sugerida: mercado | Confiança: media | Pontos: 59
+- [Cointelegraph] Fed raises rates by 25 basis points, projects further hikes in 2027 — https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook (2026-12-09T19:05:45.000Z)
+- [Bitcoin Magazine] Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 — https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points (2026-12-09T19:36:01.000Z)
 
 ## NSA mulls restrictions on AI-powered cryptography research: Reuters
 
@@ -24,10 +25,10 @@ Gerada em 2026-12-09T12:00:22.927Z. Fontes servem só para descobrir o fato: esc
 - [Cointelegraph] NSA mulls restrictions on AI-powered cryptography research: Reuters — https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters (2026-12-07T00:57:00.000Z)
 - [The Block] NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters — https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823 (2026-12-06T21:53:21.000Z)
 
-## Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027
+## Introducing the Ethereum Kernel
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 44
-- [CoinDesk] Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027 — https://coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027 (2026-12-03T14:32:11.000Z)
+- Categoria sugerida: ethereum | Confiança: alta | Pontos: 54
+- [Ethereum Foundation Blog] Introducing the Ethereum Kernel — https://blog.ethereum.org/en/2026/12/09/introducing-kernel (2026-12-09T00:00:00.000Z)
 
 ## MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US
 

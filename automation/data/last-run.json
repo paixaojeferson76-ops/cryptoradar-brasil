@@ -1,22 +1,24 @@
 {
-  "at": "2026-12-09T12:10:17.431Z",
+  "at": "2026-12-10T03:49:42.361Z",
   "auto": [],
   "review": [
     {
-      "slug": "fundacao-ethereum-entra-em-modo-de-guerra-para-acelerar-seguranca-pos-quantica",
-      "title": "Fundação Ethereum entra em 'modo de guerra' para acelerar segurança pós-quântica até 2027",
-      "confidence": "alta",
+      "slug": "fed-eleva-juros-nos-eua-para-ate-4-25-e-bitcoin-recua-para-abaixo-de-us-50-mil",
+      "title": "Fed eleva juros nos EUA para até 4,25% e Bitcoin recua para abaixo de US$ 50 mil",
+      "confidence": "media",
       "sources": [
-        "Ethereum Foundation Blog"
+        "Cointelegraph",
+        "Bitcoin Magazine"
       ]
     }
   ],
-  "skipped": [],
-  "errors": [
+  "skipped": [
     {
       "headline": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "error": "The operation was aborted due to timeout"
-    },
+      "reason": "A fonte fornecida contém apenas um resumo incompleto e truncado de uma frase, sem detalhes suficientes sobre as regras propostas pela SEC para compor uma matéria factual de 300 a 600 palavras sem violar a regra de não inventar informações."
+    }
+  ],
+  "errors": [
     {
       "headline": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
       "error": "The operation was aborted due to timeout"
