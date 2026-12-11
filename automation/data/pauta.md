@@ -1,25 +1,12 @@
 # Pauta de notícias
 
-Gerada em 2026-12-10T23:33:51.339Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-11T15:49:08.957Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## v32.2rc1: Bitcoin Core 32.2 release candidate 1
+## Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today
 
-- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 151
-- [Bitcoin Core (GitHub)] v32.2rc1: Bitcoin Core 32.2 release candidate 1 — https://github.com/bitcoin/bitcoin/releases/tag/v32.2rc1 (2026-12-10T19:10:42.000Z)
-- [Bitcoin Core (GitHub)] v31.4rc1: Bitcoin Core 31.4 release candidate 1 — https://github.com/bitcoin/bitcoin/releases/tag/v31.4rc1 (2026-12-10T18:59:44.000Z)
-- [Bitcoin Core (GitHub)] v30.6rc1: Bitcoin Core 30.6 release candidate 1 — https://github.com/bitcoin/bitcoin/releases/tag/v30.6rc1 (2026-12-10T18:46:34.000Z)
-
-## Dormant bitcoin address moves $28 million after 15 years
-
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 69
-- [CoinDesk] Dormant bitcoin address moves $28 million after 15 years — https://coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years (2026-12-10T11:48:21.000Z)
-- [The Block] Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years — https://theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214 (2026-12-10T12:31:57.000Z)
-
-## Strategy buys 500 Bitcoin despite $24B in unrealized losses
-
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 68
-- [Cointelegraph] Strategy buys 500 Bitcoin despite $24B in unrealized losses — https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses (2026-12-07T13:29:45.000Z)
-- [The Block] Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears — https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894 (2026-12-07T13:09:43.000Z)
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 74
+- [Decrypt] Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today — https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw (2026-12-11T10:01:56.000Z)
+- [The Block] Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today — https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711 (2026-12-11T13:14:57.000Z)
 
 ## Bitcoin falls below $48,000 ahead of U.S. CPI inflation report
 
@@ -147,6 +134,16 @@ Gerada em 2026-12-10T23:33:51.339Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Livecoins] Justiça nomeia watchdog na Brasil Bitcoin, mas não compromete atuação de administradores — https://livecoins.com.br/justica-nomeia-watchdog-na-brasil-bitcoin-mas-nao-compromete-atuacao-de-administradores (2026-12-10T22:40:16.000Z)
+
+## Reports of bitcoin's death have always been greatly exaggerated
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Reports of bitcoin's death have always been greatly exaggerated — https://coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated (2026-12-11T14:45:41.000Z)
+
+## Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Decrypt] Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto — https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto (2026-12-11T15:03:37.000Z)
 
 ## Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
 

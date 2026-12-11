@@ -1,19 +1,28 @@
 {
-  "at": "2026-12-10T23:35:46.872Z",
+  "at": "2026-12-11T15:54:01.166Z",
   "auto": [],
   "review": [
     {
-      "slug": "baleia-de-bitcoin-movimenta-us-28-milhoes-apos-mais-de-15-anos-de-inatividade",
-      "title": "Baleia de Bitcoin movimenta US$ 28 milhões após mais de 15 anos de inatividade",
+      "slug": "ledger-confirma-falha-em-versoes-antigas-de-app-de-bitcoin-e-orienta-envio-de",
+      "title": "Ledger confirma falha em versões antigas de app de Bitcoin e orienta envio de fundos Taproot",
       "confidence": "media",
       "sources": [
-        "CoinDesk",
+        "Decrypt",
         "The Block"
       ]
     },
     {
-      "slug": "strategy-adquire-500-bitcoins-por-us-24-milhoes-com-perdas-nao-realizadas-de-us",
-      "title": "Strategy adquire 500 Bitcoins por US$ 24 milhões com perdas não realizadas de US$ 24,4 bi",
+      "slug": "bitcoin-cai-abaixo-de-us-48-mil-apos-divulgacao-de-dados-de-inflacao-nos-eua",
+      "title": "Bitcoin cai abaixo de US$ 48 mil após divulgação de dados de inflação nos EUA",
+      "confidence": "media",
+      "sources": [
+        "CoinDesk",
+        "Decrypt"
+      ]
+    },
+    {
+      "slug": "nsa-estuda-restringir-pesquisas-de-ia-sobre-criptografia-apos-empresas",
+      "title": "NSA estuda restringir pesquisas de IA sobre criptografia após empresas suspenderem projetos",
       "confidence": "media",
       "sources": [
         "Cointelegraph",
@@ -21,11 +30,6 @@
       ]
     }
   ],
-  "skipped": [
-    {
-      "headline": "v32.2rc1: Bitcoin Core 32.2 release candidate 1",
-      "reason": "As fontes são insuficientes: contêm apenas hashes criptográficos de tags de release candidate (rc1) no GitHub, sem notas de lançamento, changelog ou qualquer descrição sobre as mudanças implementadas."
-    }
-  ],
+  "skipped": [],
   "errors": []
 }
