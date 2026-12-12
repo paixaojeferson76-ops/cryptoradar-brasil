@@ -1,35 +1,30 @@
 {
-  "at": "2026-12-11T15:54:01.166Z",
+  "at": "2026-12-12T09:58:50.149Z",
   "auto": [],
   "review": [
     {
-      "slug": "ledger-confirma-falha-em-versoes-antigas-de-app-de-bitcoin-e-orienta-envio-de",
-      "title": "Ledger confirma falha em versões antigas de app de Bitcoin e orienta envio de fundos Taproot",
-      "confidence": "media",
+      "slug": "fundacao-ethereum-lanca-iniciativa-kernel-para-mapear-custos-e-priorizar",
+      "title": "Fundação Ethereum lança iniciativa Kernel para mapear custos e priorizar financiamento da rede",
+      "confidence": "alta",
       "sources": [
-        "Decrypt",
-        "The Block"
+        "Ethereum Foundation Blog"
       ]
     },
     {
-      "slug": "bitcoin-cai-abaixo-de-us-48-mil-apos-divulgacao-de-dados-de-inflacao-nos-eua",
-      "title": "Bitcoin cai abaixo de US$ 48 mil após divulgação de dados de inflação nos EUA",
+      "slug": "goldman-sachs-retira-registro-de-etf-de-renda-com-bitcoin-apos-adquirir-a-neos",
+      "title": "Goldman Sachs retira registro de ETF de renda com Bitcoin após adquirir a NEOS",
       "confidence": "media",
       "sources": [
-        "CoinDesk",
-        "Decrypt"
-      ]
-    },
-    {
-      "slug": "nsa-estuda-restringir-pesquisas-de-ia-sobre-criptografia-apos-empresas",
-      "title": "NSA estuda restringir pesquisas de IA sobre criptografia após empresas suspenderem projetos",
-      "confidence": "media",
-      "sources": [
-        "Cointelegraph",
-        "The Block"
+        "The Block",
+        "Bitcoin Magazine"
       ]
     }
   ],
-  "skipped": [],
+  "skipped": [
+    {
+      "headline": "Banco Central divulga página com informações sobre instituições que operam no mercado de ativos virtuais",
+      "reason": "trecho copiado da fonte (21 palavras seguidas)"
+    }
+  ],
   "errors": []
 }

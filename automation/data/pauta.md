@@ -1,44 +1,32 @@
 # Pauta de notícias
 
-Gerada em 2026-12-11T15:49:08.957Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-12T09:56:22.422Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today
+## Banco Central divulga página com informações sobre instituições que operam no mercado de ativos virtuais
 
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 74
-- [Decrypt] Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today — https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw (2026-12-11T10:01:56.000Z)
-- [The Block] Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today — https://theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711 (2026-12-11T13:14:57.000Z)
-
-## Bitcoin falls below $48,000 ahead of U.S. CPI inflation report
-
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 64
-- [CoinDesk] Bitcoin falls below $48,000 ahead of U.S. CPI inflation report — https://coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report (2026-12-10T04:48:57.000Z)
-- [Decrypt] Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets — https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation (2026-12-10T17:46:30.000Z)
-
-## NSA mulls restrictions on AI-powered cryptography research: Reuters
-
-- Categoria sugerida: regulacao | Confiança: media | Pontos: 56
-- [Cointelegraph] NSA mulls restrictions on AI-powered cryptography research: Reuters — https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters (2026-12-07T00:57:00.000Z)
-- [The Block] NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters — https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823 (2026-12-06T21:53:21.000Z)
+- Categoria sugerida: regulacao | Confiança: alta | Pontos: 73
+- [Banco Central do Brasil] Banco Central divulga página com informações sobre instituições que operam no mercado de ativos virtuais — https://bcb.gov.br//detalhenoticia/21358/noticia (2026-12-11T16:19:01.000Z)
 
 ## Introducing the Ethereum Kernel
 
 - Categoria sugerida: ethereum | Confiança: alta | Pontos: 54
 - [Ethereum Foundation Blog] Introducing the Ethereum Kernel — https://blog.ethereum.org/en/2026/12/09/introducing-kernel (2026-12-09T00:00:00.000Z)
 
+## Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition
+
+- Categoria sugerida: mercado | Confiança: media | Pontos: 54
+- [The Block] Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition — https://theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762 (2026-12-11T17:51:22.000Z)
+- [Bitcoin Magazine] Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch — https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin (2026-12-11T17:15:00.000Z)
+
+## Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 47
+- [Cointelegraph] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network — https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network (2026-12-11T21:32:38.000Z)
+
 ## MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US
 
 - Categoria sugerida: defi | Confiança: baixa | Pontos: 42
 - [Decrypt] MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US — https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us (2026-12-08T14:01:02.000Z)
-
-## $414 million of the earliest bitcoin ever mined started moving for the first time this week
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [The Block] $414 million of the earliest bitcoin ever mined started moving for the first time this week — https://theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781 (2026-12-05T19:26:21.000Z)
-
-## OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat — https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat (2026-12-06T07:40:00.000Z)
 
 ## Bitcoin developers propose new security upgrade as cryptography fears rock markets
 
@@ -145,12 +133,22 @@ Gerada em 2026-12-11T15:49:08.957Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
 - [Decrypt] Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto — https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto (2026-12-11T15:03:37.000Z)
 
-## Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat
+## Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat — https://coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat (2026-12-05T17:56:00.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report — https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report (2026-12-12T09:13:00.000Z)
 
 ## U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [CoinDesk] U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote — https://coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each (2026-12-07T23:21:40.000Z)
+
+## Bitcoin treasury firms split on strategy amid market downturn
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bitcoin treasury firms split on strategy amid market downturn — https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn (2026-12-07T22:18:21.000Z)
+
+## Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Decrypt] Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens — https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc (2026-12-07T22:31:03.000Z)
