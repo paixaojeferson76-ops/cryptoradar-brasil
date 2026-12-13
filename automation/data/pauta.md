@@ -1,22 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-12T09:56:22.422Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Banco Central divulga página com informações sobre instituições que operam no mercado de ativos virtuais
-
-- Categoria sugerida: regulacao | Confiança: alta | Pontos: 73
-- [Banco Central do Brasil] Banco Central divulga página com informações sobre instituições que operam no mercado de ativos virtuais — https://bcb.gov.br//detalhenoticia/21358/noticia (2026-12-11T16:19:01.000Z)
-
-## Introducing the Ethereum Kernel
-
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 54
-- [Ethereum Foundation Blog] Introducing the Ethereum Kernel — https://blog.ethereum.org/en/2026/12/09/introducing-kernel (2026-12-09T00:00:00.000Z)
-
-## Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition
-
-- Categoria sugerida: mercado | Confiança: media | Pontos: 54
-- [The Block] Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition — https://theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762 (2026-12-11T17:51:22.000Z)
-- [Bitcoin Magazine] Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch — https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin (2026-12-11T17:15:00.000Z)
+Gerada em 2026-12-13T04:55:01.240Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network
 
@@ -152,3 +136,18 @@ Gerada em 2026-12-12T09:56:22.422Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [Decrypt] Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens — https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc (2026-12-07T22:31:03.000Z)
+
+## U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [CoinDesk] U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides — https://coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides (2026-12-08T17:07:13.000Z)
+
+## Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws — https://coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws (2026-12-08T16:30:22.000Z)
+
+## U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [CoinDesk] U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto — https://coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets (2026-12-08T15:52:56.000Z)
