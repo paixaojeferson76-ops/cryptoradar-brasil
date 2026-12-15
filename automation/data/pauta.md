@@ -1,91 +1,16 @@
 # Pauta de notícias
 
-Gerada em 2026-12-13T22:17:45.215Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-15T14:26:38.669Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 53
+- [The Block] Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains — https://theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390 (2026-12-15T13:31:02.000Z)
 
 ## Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 47
 - [Cointelegraph] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network — https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network (2026-12-11T21:32:38.000Z)
-
-## MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US
-
-- Categoria sugerida: defi | Confiança: baixa | Pontos: 42
-- [Decrypt] MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US — https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us (2026-12-08T14:01:02.000Z)
-
-## Bitcoin developers propose new security upgrade as cryptography fears rock markets
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin developers propose new security upgrade as cryptography fears rock markets — https://coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets (2026-12-08T01:27:08.000Z)
-
-## Tornado Cash bleeds $44M after Ethereum’s cryptography warning
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Tornado Cash bleeds $44M after Ethereum’s cryptography warning — https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning (2026-12-08T00:57:41.000Z)
-
-## Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027
-
-- Categoria sugerida: defi | Confiança: baixa | Pontos: 39
-- [CoinDesk] Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027 — https://coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027 (2026-12-08T18:29:00.000Z)
-
-## Crypto in 401(k)s gets new ground rules from US Labor Department
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Crypto in 401(k)s gets new ground rules from US Labor Department — https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks (2026-12-08T18:14:25.000Z)
-
-## MetaMask lança serviço no Brasil que permite receber pagamentos via Pix e ganhar rendimentos em dólar digital
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Livecoins] MetaMask lança serviço no Brasil que permite receber pagamentos via Pix e ganhar rendimentos em dólar digital — https://livecoins.com.br/metamask-lanca-servico-no-brasil-que-permite-receber-pagamentos-via-pix-e-ganhar-rendimentos-em-dolar-digital (2026-12-08T18:53:31.000Z)
-
-## CVM admite redes de teste indicadas pela ABcripto no Programa Piloto DLT
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Livecoins] CVM admite redes de teste indicadas pela ABcripto no Programa Piloto DLT — https://livecoins.com.br/cvm-admite-redes-de-teste-indicadas-pela-abcripto-no-programa-piloto-dlt (2026-12-08T18:15:50.000Z)
-
-## With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [CoinDesk] With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook — https://coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook (2026-12-09T11:54:09.000Z)
-
-## Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert — https://coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert (2026-12-09T11:09:22.000Z)
-
-## Bitcoin 'implied volatility' cools after a panic spike to 170%
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin 'implied volatility' cools after a panic spike to 170% — https://coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170 (2026-12-09T10:21:15.000Z)
-
-## Fed is about to make a big mistake, experts say. Bitcoin tops $48,000
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [CoinDesk] Fed is about to make a big mistake, experts say. Bitcoin tops $48,000 — https://coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000 (2026-12-09T10:19:09.000Z)
-
-## Bitcoin’s realized price fell for a month before crash to $40.8K
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Bitcoin’s realized price fell for a month before crash to $40.8K — https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash (2026-12-09T11:05:16.000Z)
-
-## Hyperliquid weekly fees hit record $39M as HYPE price falls
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Hyperliquid weekly fees hit record $39M as HYPE price falls — https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline (2026-12-09T10:51:03.000Z)
-
-## Broadridge tokenizes its own shares, claiming S&P 500 first
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
-- [The Block] Broadridge tokenizes its own shares, claiming S&P 500 first — https://theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597 (2026-12-09T11:01:37.000Z)
-
-## Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [The Block] Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets — https://theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589 (2026-12-09T10:45:27.000Z)
-
-## Operação de R$ 61 bilhões com criptomoedas coloca Brasil entre finalistas de prêmio do Gafilat
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Livecoins] Operação de R$ 61 bilhões com criptomoedas coloca Brasil entre finalistas de prêmio do Gafilat — https://livecoins.com.br/operacao-de-r-61-bilhoes-com-criptomoedas-coloca-brasil-entre-finalistas-de-premio-do-gafilat (2026-12-09T11:26:52.000Z)
 
 ## UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower
 
@@ -122,32 +47,107 @@ Gerada em 2026-12-13T22:17:45.215Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report — https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report (2026-12-12T09:13:00.000Z)
 
-## U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote
+## Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections — https://coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections (2026-12-15T13:03:45.000Z)
+
+## AI listings could suck oxygen from crypto for 6 months: Bybit CEO
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] AI listings could suck oxygen from crypto for 6 months: Bybit CEO — https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo (2026-12-15T13:30:00.000Z)
+
+## Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
+- [Decrypt] Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK — https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik (2026-12-15T14:01:02.000Z)
+
+## Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [The Block] Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem — https://theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465 (2026-12-15T13:59:32.000Z)
+
+## RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
+- [The Block] RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum — https://theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426 (2026-12-15T13:35:02.000Z)
+
+## Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm
+
+- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
+- [The Block] Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm — https://theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362 (2026-12-15T13:00:00.000Z)
+
+## Some U.S. House Democrats think there’s still a place for next version of Clarity Act
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] Some U.S. House Democrats think there’s still a place for next version of Clarity Act — https://coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act (2026-12-09T23:37:07.000Z)
+
+## Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote — https://coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each (2026-12-07T23:21:40.000Z)
+- [Cointelegraph] Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ — https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions (2026-12-10T01:03:24.000Z)
 
-## Bitcoin treasury firms split on strategy amid market downturn
+## Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap — https://coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap (2026-12-10T20:05:47.000Z)
+
+## Crypto has more blockchains than it can pay for. 2027 might close more of them
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [CoinDesk] Crypto has more blockchains than it can pay for. 2027 might close more of them — https://coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them (2026-12-10T19:55:57.000Z)
+
+## Coinbase sets January deadline for Bitcoin quantum security upgrades
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Coinbase sets January deadline for Bitcoin quantum security upgrades — https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats (2026-12-10T21:29:16.000Z)
+
+## US regulators push ahead with crypto rules before Democrats take control
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] US regulators push ahead with crypto rules before Democrats take control — https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control (2026-12-10T21:14:54.000Z)
+
+## Ethereum weighs greater power for large validators to counter quantum threats
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Ethereum weighs greater power for large validators to counter quantum threats — https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats (2026-12-10T20:52:35.000Z)
+
+## Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Bitcoin treasury firms split on strategy amid market downturn — https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn (2026-12-07T22:18:21.000Z)
+- [Decrypt] Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January — https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january (2026-12-10T19:46:03.000Z)
 
-## Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens
+## Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [The Block] Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero — https://theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288 (2026-12-10T20:40:56.000Z)
+
+## Bitcoin trades at 33% below its long-term trend, other assets are faring worse
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens — https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc (2026-12-07T22:31:03.000Z)
+- [CoinDesk] Bitcoin trades at 33% below its long-term trend, other assets are faring worse — https://coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse (2026-12-11T12:15:38.000Z)
 
-## U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides
+## Robinhood event contracts increase 117% as crypto trading volume nearly halves
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [CoinDesk] U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides — https://coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides (2026-12-08T17:07:13.000Z)
+- [Cointelegraph] Robinhood event contracts increase 117% as crypto trading volume nearly halves — https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves (2026-12-11T13:15:00.000Z)
 
-## Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws
+## Ledger says Bitcoin Taproot flaw was patched in November
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws — https://coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws (2026-12-08T16:30:22.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Ledger says Bitcoin Taproot flaw was patched in November — https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november (2026-12-11T11:52:08.000Z)
 
-## U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto
+## Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads
 
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [CoinDesk] U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto — https://coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets (2026-12-08T15:52:56.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Decrypt] Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads — https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads (2026-12-11T11:35:15.000Z)
+
+## Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [The Block] Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years — https://theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704 (2026-12-11T11:45:59.000Z)
+
+## ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says — https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says (2026-12-12T06:44:00.000Z)
