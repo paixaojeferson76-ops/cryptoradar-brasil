@@ -1,6 +1,18 @@
 # Pauta de notícias
 
-Gerada em 2026-12-16T08:50:42.319Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-16T21:24:31.574Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax
+
+- Categoria sugerida: regulacao | Confiança: media | Pontos: 60
+- [Cointelegraph] Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax — https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax (2026-12-16T18:17:25.000Z)
+- [Bitcoin Magazine] Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 — https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029 (2026-12-16T14:16:01.000Z)
+
+## Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base
+
+- Categoria sugerida: mercado | Confiança: media | Pontos: 59
+- [The Block] Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base — https://theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714 (2026-12-16T13:00:00.000Z)
+- [Bitcoin Magazine] Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base — https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking (2026-12-16T14:58:00.000Z)
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -72,40 +84,15 @@ Gerada em 2026-12-16T08:50:42.319Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says — https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo (2026-12-16T08:43:09.000Z)
 
-## Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap
+## Drift Foundation says recovery efforts will continue despite Velocity closure
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap — https://coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap (2026-12-10T20:05:47.000Z)
-
-## Crypto has more blockchains than it can pay for. 2027 might close more of them
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [CoinDesk] Crypto has more blockchains than it can pay for. 2027 might close more of them — https://coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them (2026-12-10T19:55:57.000Z)
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Drift Foundation says recovery efforts will continue despite Velocity closure — https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity (2026-12-16T20:20:56.000Z)
 
 ## Coinbase sets January deadline for Bitcoin quantum security upgrades
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Coinbase sets January deadline for Bitcoin quantum security upgrades — https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats (2026-12-10T21:29:16.000Z)
-
-## US regulators push ahead with crypto rules before Democrats take control
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] US regulators push ahead with crypto rules before Democrats take control — https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control (2026-12-10T21:14:54.000Z)
-
-## Ethereum weighs greater power for large validators to counter quantum threats
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Ethereum weighs greater power for large validators to counter quantum threats — https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats (2026-12-10T20:52:35.000Z)
-
-## Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January — https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january (2026-12-10T19:46:03.000Z)
-
-## Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
-- [The Block] Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero — https://theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288 (2026-12-10T20:40:56.000Z)
 
 ## Bitcoin trades at 33% below its long-term trend, other assets are faring worse
 
@@ -151,3 +138,18 @@ Gerada em 2026-12-16T08:50:42.319Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
 - [CoinDesk] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — https://coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs (2026-12-13T17:56:09.000Z)
+
+## Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter — https://theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068 (2026-12-13T19:49:19.000Z)
+
+## Australia sold half its gold, and that makes bitcoin's future at central banks look shakier
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] Australia sold half its gold, and that makes bitcoin's future at central banks look shakier — https://coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier (2026-12-15T12:15:00.000Z)
+
+## Euroclear, French central bank launch tokenized debt in $322B market
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)
