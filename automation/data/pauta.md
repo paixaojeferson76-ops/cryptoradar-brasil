@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-15T14:26:38.669Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-16T08:50:42.319Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -11,16 +11,6 @@ Gerada em 2026-12-15T14:26:38.669Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 47
 - [Cointelegraph] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network — https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network (2026-12-11T21:32:38.000Z)
-
-## UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [CoinDesk] UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower — https://coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower (2026-12-10T02:23:51.000Z)
-
-## Hong Kong passes crypto tax break, courting funds and family offices
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Hong Kong passes crypto tax break, courting funds and family offices — https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices (2026-12-10T03:03:46.000Z)
 
 ## Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express
 
@@ -77,15 +67,10 @@ Gerada em 2026-12-15T14:26:38.669Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
 - [The Block] Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm — https://theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362 (2026-12-15T13:00:00.000Z)
 
-## Some U.S. House Democrats think there’s still a place for next version of Clarity Act
+## Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Some U.S. House Democrats think there’s still a place for next version of Clarity Act — https://coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act (2026-12-09T23:37:07.000Z)
-
-## Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’ — https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions (2026-12-10T01:03:24.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says — https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo (2026-12-16T08:43:09.000Z)
 
 ## Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap
 
@@ -151,3 +136,18 @@ Gerada em 2026-12-15T14:26:38.669Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [Cointelegraph] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says — https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says (2026-12-12T06:44:00.000Z)
+
+## Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [The Block] Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more — https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016 (2026-12-12T05:40:00.000Z)
+
+## Kalshi asks SCOTUS not to step in yet: State of Crypto
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Kalshi asks SCOTUS not to step in yet: State of Crypto — https://coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto (2026-12-13T19:30:00.000Z)
+
+## Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [CoinDesk] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — https://coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs (2026-12-13T17:56:09.000Z)
