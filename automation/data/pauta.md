@@ -1,6 +1,12 @@
 # Pauta de notícias
 
-Gerada em 2026-12-16T21:24:31.574Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-17T22:30:45.932Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
+
+- Categoria sugerida: ethereum | Confiança: media | Pontos: 71
+- [Decrypt] Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography — https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin (2026-12-17T16:26:58.000Z)
+- [The Block] Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says — https://theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926 (2026-12-17T13:31:40.000Z)
 
 ## Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax
 
@@ -8,41 +14,20 @@ Gerada em 2026-12-16T21:24:31.574Z. Fontes servem só para descobrir o fato: esc
 - [Cointelegraph] Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax — https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax (2026-12-16T18:17:25.000Z)
 - [Bitcoin Magazine] Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 — https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029 (2026-12-16T14:16:01.000Z)
 
-## Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base
-
-- Categoria sugerida: mercado | Confiança: media | Pontos: 59
-- [The Block] Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base — https://theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714 (2026-12-16T13:00:00.000Z)
-- [Bitcoin Magazine] Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base — https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking (2026-12-16T14:58:00.000Z)
-
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 53
 - [The Block] Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains — https://theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390 (2026-12-15T13:31:02.000Z)
 
-## Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network
+## Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 47
-- [Cointelegraph] Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network — https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network (2026-12-11T21:32:38.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 52
+- [Decrypt] Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack — https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack (2026-12-17T20:05:41.000Z)
 
-## Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express
+## Russia, Brazil move to close gaps in crypto regulation
 
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express — https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express (2026-12-10T23:16:48.000Z)
-
-## Justiça nomeia watchdog na Brasil Bitcoin, mas não compromete atuação de administradores
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Livecoins] Justiça nomeia watchdog na Brasil Bitcoin, mas não compromete atuação de administradores — https://livecoins.com.br/justica-nomeia-watchdog-na-brasil-bitcoin-mas-nao-compromete-atuacao-de-administradores (2026-12-10T22:40:16.000Z)
-
-## Reports of bitcoin's death have always been greatly exaggerated
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Reports of bitcoin's death have always been greatly exaggerated — https://coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated (2026-12-11T14:45:41.000Z)
-
-## Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Decrypt] Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto — https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto (2026-12-11T15:03:37.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 51
+- [Cointelegraph] Russia, Brazil move to close gaps in crypto regulation — https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation (2026-12-17T18:45:33.000Z)
 
 ## Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
 
@@ -89,35 +74,20 @@ Gerada em 2026-12-16T21:24:31.574Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Drift Foundation says recovery efforts will continue despite Velocity closure — https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity (2026-12-16T20:20:56.000Z)
 
-## Coinbase sets January deadline for Bitcoin quantum security upgrades
+## UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Coinbase sets January deadline for Bitcoin quantum security upgrades — https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats (2026-12-10T21:29:16.000Z)
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
+- [CoinDesk] UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027 — https://coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027 (2026-12-17T20:44:33.000Z)
 
-## Bitcoin trades at 33% below its long-term trend, other assets are faring worse
+## Base forms quantum security group with Coinbase, Ledger and Uniswap
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Bitcoin trades at 33% below its long-term trend, other assets are faring worse — https://coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse (2026-12-11T12:15:38.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Base forms quantum security group with Coinbase, Ledger and Uniswap — https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap (2026-12-17T21:44:08.000Z)
 
-## Robinhood event contracts increase 117% as crypto trading volume nearly halves
+## Japan’s megabanks near stablecoin trading approval: Report
 
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Robinhood event contracts increase 117% as crypto trading volume nearly halves — https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves (2026-12-11T13:15:00.000Z)
-
-## Ledger says Bitcoin Taproot flaw was patched in November
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Ledger says Bitcoin Taproot flaw was patched in November — https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november (2026-12-11T11:52:08.000Z)
-
-## Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads — https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads (2026-12-11T11:35:15.000Z)
-
-## Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [The Block] Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years — https://theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704 (2026-12-11T11:45:59.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Japan’s megabanks near stablecoin trading approval: Report — https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report (2026-12-17T20:55:43.000Z)
 
 ## ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says
 
@@ -153,3 +123,33 @@ Gerada em 2026-12-16T21:24:31.574Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)
+
+## Perpetuals targets perps trading losses with mandatory stop-loss contracts
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Perpetuals targets perps trading losses with mandatory stop-loss contracts — https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts (2026-12-15T11:30:00.000Z)
+
+## EU regulator urges crypto users to avoid unauthorized providers
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] EU regulator urges crypto users to avoid unauthorized providers — https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica (2026-12-15T10:57:55.000Z)
+
+## Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Decrypt] Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms — https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms (2026-12-15T11:50:46.000Z)
+
+## Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [Decrypt] Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims — https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims (2026-12-15T11:11:07.000Z)
+
+## Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Decrypt] Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto — https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto (2026-12-15T10:40:27.000Z)
+
+## Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [The Block] Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff — https://theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432 (2026-12-15T12:03:46.000Z)
