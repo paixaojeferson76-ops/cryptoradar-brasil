@@ -1,18 +1,12 @@
 # Pauta de notícias
 
-Gerada em 2026-12-17T22:30:45.932Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-18T13:24:10.708Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
 
 - Categoria sugerida: ethereum | Confiança: media | Pontos: 71
 - [Decrypt] Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography — https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin (2026-12-17T16:26:58.000Z)
 - [The Block] Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says — https://theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926 (2026-12-17T13:31:40.000Z)
-
-## Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax
-
-- Categoria sugerida: regulacao | Confiança: media | Pontos: 60
-- [Cointelegraph] Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax — https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax (2026-12-16T18:17:25.000Z)
-- [Bitcoin Magazine] Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 — https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029 (2026-12-16T14:16:01.000Z)
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -28,11 +22,6 @@ Gerada em 2026-12-17T22:30:45.932Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 51
 - [Cointelegraph] Russia, Brazil move to close gaps in crypto regulation — https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation (2026-12-17T18:45:33.000Z)
-
-## Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report — https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report (2026-12-12T09:13:00.000Z)
 
 ## Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections
 
@@ -89,15 +78,25 @@ Gerada em 2026-12-17T22:30:45.932Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Japan’s megabanks near stablecoin trading approval: Report — https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report (2026-12-17T20:55:43.000Z)
 
-## ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says
+## Bitcoin’s year in summary: More pain, less gain
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says — https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says (2026-12-12T06:44:00.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin’s year in summary: More pain, less gain — https://coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain (2026-12-18T12:22:40.000Z)
 
-## Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more
+## Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more — https://theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016 (2026-12-12T05:40:00.000Z)
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum — https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt (2026-12-18T12:00:07.000Z)
+
+## Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Decrypt] Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' — https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend (2026-12-18T12:55:58.000Z)
+
+## Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Decrypt] Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone' — https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone (2026-12-18T11:40:30.000Z)
 
 ## Kalshi asks SCOTUS not to step in yet: State of Crypto
 
