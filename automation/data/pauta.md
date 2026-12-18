@@ -1,12 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-18T13:24:10.708Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography
-
-- Categoria sugerida: ethereum | Confiança: media | Pontos: 71
-- [Decrypt] Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography — https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin (2026-12-17T16:26:58.000Z)
-- [The Block] Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says — https://theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926 (2026-12-17T13:31:40.000Z)
+Gerada em 2026-12-18T22:27:33.576Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -98,6 +92,41 @@ Gerada em 2026-12-18T13:24:10.708Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Decrypt] Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone' — https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone (2026-12-18T11:40:30.000Z)
 
+## Binance restricts KuCoin transactions following EU sanctions
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Binance restricts KuCoin transactions following EU sanctions — https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions (2026-12-18T22:05:48.000Z)
+
+## Texas adopts new power grid fees for Bitcoin miners, AI data centers
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Texas adopts new power grid fees for Bitcoin miners, AI data centers — https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers (2026-12-18T21:09:22.000Z)
+
+## French Parliament passes 2027 budget without stablecoin swap tax
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] French Parliament passes 2027 budget without stablecoin swap tax — https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations (2026-12-18T20:49:01.000Z)
+
+## SEC staff grants relief for Bullish, Equiniti stock tokenization
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] SEC staff grants relief for Bullish, Equiniti stock tokenization — https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization (2026-12-18T20:42:03.000Z)
+
+## Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Decrypt] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea (2026-12-18T21:36:02.000Z)
+
+## SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [The Block] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — https://theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203 (2026-12-18T22:09:09.000Z)
+
+## Marty Bent: The Real Endgame Behind the AI and Quantum Panic
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Bitcoin Magazine] Marty Bent: The Real Endgame Behind the AI and Quantum Panic — https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic (2026-12-18T21:00:02.000Z)
+
 ## Kalshi asks SCOTUS not to step in yet: State of Crypto
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -122,33 +151,3 @@ Gerada em 2026-12-18T13:24:10.708Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)
-
-## Perpetuals targets perps trading losses with mandatory stop-loss contracts
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Perpetuals targets perps trading losses with mandatory stop-loss contracts — https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts (2026-12-15T11:30:00.000Z)
-
-## EU regulator urges crypto users to avoid unauthorized providers
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] EU regulator urges crypto users to avoid unauthorized providers — https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica (2026-12-15T10:57:55.000Z)
-
-## Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [Decrypt] Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms — https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms (2026-12-15T11:50:46.000Z)
-
-## Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
-- [Decrypt] Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims — https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims (2026-12-15T11:11:07.000Z)
-
-## Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto — https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto (2026-12-15T10:40:27.000Z)
-
-## Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [The Block] Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff — https://theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432 (2026-12-15T12:03:46.000Z)
