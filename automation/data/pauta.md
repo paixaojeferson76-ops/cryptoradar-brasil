@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-19T12:47:10.210Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-19T21:42:11.654Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -137,17 +137,17 @@ Gerada em 2026-12-19T12:47:10.210Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [CoinDesk] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts — https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts (2026-12-19T12:39:00.000Z)
 
-## Kalshi asks SCOTUS not to step in yet: State of Crypto
+## Australia sold half its gold, and that makes bitcoin's future at central banks look shakier
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] Kalshi asks SCOTUS not to step in yet: State of Crypto — https://coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto (2026-12-13T19:30:00.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] Australia sold half its gold, and that makes bitcoin's future at central banks look shakier — https://coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier (2026-12-15T12:15:00.000Z)
 
-## Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs
+## Euroclear, French central bank launch tokenized debt in $322B market
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [CoinDesk] Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs — https://coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs (2026-12-13T17:56:09.000Z)
+- [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)
 
-## Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter
+## Perpetuals targets perps trading losses with mandatory stop-loss contracts
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [The Block] Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter — https://theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068 (2026-12-13T19:49:19.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Perpetuals targets perps trading losses with mandatory stop-loss contracts — https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts (2026-12-15T11:30:00.000Z)
