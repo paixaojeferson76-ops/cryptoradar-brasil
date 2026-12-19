@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-18T22:27:33.576Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-19T05:44:49.808Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -127,6 +127,11 @@ Gerada em 2026-12-18T22:27:33.576Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Bitcoin Magazine] Marty Bent: The Real Endgame Behind the AI and Quantum Panic — https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic (2026-12-18T21:00:02.000Z)
 
+## Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [The Block] Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more — https://theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197 (2026-12-19T05:30:00.000Z)
+
 ## Kalshi asks SCOTUS not to step in yet: State of Crypto
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -146,8 +151,3 @@ Gerada em 2026-12-18T22:27:33.576Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [CoinDesk] Australia sold half its gold, and that makes bitcoin's future at central banks look shakier — https://coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier (2026-12-15T12:15:00.000Z)
-
-## Euroclear, French central bank launch tokenized debt in $322B market
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)

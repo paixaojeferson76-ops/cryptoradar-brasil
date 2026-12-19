@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:27:33.576Z",
+  "updatedAt": "2026-12-19T05:44:49.808Z",
   "stories": [
     {
       "id": "chainlink-brings-real-time-nyse-stock-and-etf-data-to-70-blockchains",
@@ -820,6 +820,39 @@
           "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
           "date": "2026-12-18T21:00:02.000Z",
           "summary": "▶ Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. This post Marty Bent: The Real Endgame Behind the AI and Quantum Panic first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-s-waystone-quantum-plan-drops-tripwire-old-btc-wallets-move",
+      "headline": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-19T05:30:00.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+          "url": "https://theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+          "date": "2026-12-19T05:30:00.000Z",
+          "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more."
         }
       ],
       "validation": {
@@ -10483,11 +10516,13 @@
       "status": "pendente"
     },
     {
-      "id": "coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange",
-      "headline": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-18T19:02:37.000Z",
+      "id": "army-sergeant-who-won-400-000-on-polymarket-maduro-trade-convicted-of",
+      "headline": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "category": "mercado",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-18T23:42:28.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -10499,214 +10534,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-          "url": "https://coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-          "date": "2026-12-18T19:02:37.000Z",
-          "summary": "Strijers will report directly to CEO Brian Armstrong as Coinbase moves the exchange out of its institutional division. Two senior executives have also left the company."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "bittensor-upgrades-to-quantum-resistant-signatures-with-emergency",
-      "headline": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "category": "tecnologia",
-      "tags": [],
-      "firstSeen": "2026-12-18T21:31:21.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-          "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
-          "date": "2026-12-18T21:31:21.000Z",
-          "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "world-liberty-financial-agrees-to-pay-36-5k-in-justin-sun-legal-costs",
-      "headline": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-18T13:51:47.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-          "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees",
-          "date": "2026-12-18T13:51:47.000Z",
-          "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "13-years-ago-a-bitcoin-meme-was-born-who-is-still-hodling",
-      "headline": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-18T19:36:02.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-          "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-          "date": "2026-12-18T19:36:02.000Z",
-          "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "binance-adds-usdc-settled-perpetuals-for-chip-stocks-gold-and-silver",
-      "headline": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "category": "altcoins",
-      "tags": [
-        "stablecoins"
-      ],
-      "firstSeen": "2026-12-18T21:16:29.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-          "url": "https://theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-          "date": "2026-12-18T21:16:29.000Z",
-          "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "kalshi-and-five-native-american-tribes-launch-prediction-markets",
-      "headline": "Kalshi and five Native American tribes launch prediction-markets consortium",
-      "category": "mercado",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2026-12-18T20:48:09.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
-          "url": "https://theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-          "date": "2026-12-18T20:48:09.000Z",
-          "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "bittensor-moves-validators-to-post-quantum-signatures-can-activate",
-      "headline": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-18T14:00:00.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-          "url": "https://theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-          "date": "2026-12-18T14:00:00.000Z",
-          "summary": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said."
+          "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+          "url": "https://coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+          "date": "2026-12-18T23:42:28.000Z",
+          "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud."
         }
       ],
       "validation": {
