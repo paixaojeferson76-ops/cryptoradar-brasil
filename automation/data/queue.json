@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:44:49.808Z",
+  "updatedAt": "2026-12-19T12:47:10.210Z",
   "stories": [
     {
       "id": "chainlink-brings-real-time-nyse-stock-and-etf-data-to-70-blockchains",
@@ -853,6 +853,40 @@
           "url": "https://theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
           "date": "2026-12-19T05:30:00.000Z",
           "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-tops-47-000-in-6-jump-as-crypto-rally-wipes-out-313m-in-btc",
+      "headline": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-19T12:39:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+          "url": "https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+          "date": "2026-12-19T12:39:00.000Z",
+          "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
         }
       ],
       "validation": {
@@ -4422,39 +4456,6 @@
       "status": "pendente"
     },
     {
-      "id": "australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
-      "headline": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "category": "seguranca",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-13T10:11:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-          "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
-          "date": "2026-12-13T10:11:00.000Z",
-          "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
       "id": "bank-of-england-lays-out-final-terms-for-sterling-stablecoins",
       "headline": "Bank of England lays out final terms for sterling stablecoins",
       "category": "altcoins",
@@ -4818,40 +4819,6 @@
         "reasons": []
       },
       "score": 34,
-      "status": "pendente"
-    },
-    {
-      "id": "alem-dos-imoveis-aposentadoria-de-empresarios-americanos-abre",
-      "headline": "Além dos imóveis: aposentadoria de empresários americanos abre oportunidades para brasileiros que desejam dolarizar seu patrimônio",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin",
-        "Brasil"
-      ],
-      "firstSeen": "2026-12-13T06:17:36.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Além dos imóveis: aposentadoria de empresários americanos abre oportunidades para brasileiros que desejam dolarizar seu patrimônio",
-          "url": "https://livecoins.com.br/alem-dos-imoveis-aposentadoria-de-empresarios-americanos-abre-oportunidades-para-brasileiros-que-desejam-dolarizar-seu-patrimonio",
-          "date": "2026-12-13T06:17:36.000Z",
-          "summary": "Com milhões de pequenas e médias empresas americanas passando por uma transição geracional nos próximos anos, a aquisição e a modernização de negócios de serviços surgem como alternativas de investimento para brasileiros Fonte: Além dos imóveis: aposentadoria de empresários americanos abre oportunidades para brasileiros que desejam dolarizar seu patrimônio Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 33,
       "status": "pendente"
     },
     {
@@ -8474,6 +8441,41 @@
       "status": "pendente"
     },
     {
+      "id": "ethereum-recebe-nota-1-da-s-e-p-global-e-supera-solana-arbitrum-e",
+      "headline": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
+      "category": "ethereum",
+      "tags": [
+        "Bitcoin",
+        "Ethereum",
+        "Solana"
+      ],
+      "firstSeen": "2026-12-19T09:21:06.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
+          "url": "https://livecoins.com.br/ethereum-recebe-nota-1-da-sp-global-e-supera-solana-arbitrum-e-base-em-teste-de-risco",
+          "date": "2026-12-19T09:21:06.000Z",
+          "summary": "Rede gabaritou as 12 categorias da agência com risco baixo, enquanto Solana recebeu alerta em diversidade de clientes e Base em disponibilidade Fonte: Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
       "id": "justica-decreta-prisao-de-9-por-rede-de-ate-bilhoes-com-apostas",
       "headline": "Justiça decreta prisão de 9 por rede de até bilhões com apostas ilegais e criptomoedas",
       "category": "bitcoin",
@@ -8529,39 +8531,6 @@
           "url": "https://portaldobitcoin.uol.com.br/nvidia-corta-salario-do-ceo-para-us-1-e-alerta-para-risco-de-multas",
           "date": "2026-12-13T15:01:00.000Z",
           "summary": "Relatório trimestral atrasado da Nvidia revela intimação de grande júri sobre a Megaspeed e revisão de entregas de chips a cliente taiwanês O post Nvidia corta salário do CEO para US$ 1 e alerta para risco de multas apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "google-lanca-nano-banana-3-para-rivalizar-com-chatgpt-e-photoshop",
-      "headline": "Google lança Nano Banana 3 para rivalizar com ChatGPT e Photoshop",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-13T12:09:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Google lança Nano Banana 3 para rivalizar com ChatGPT e Photoshop",
-          "url": "https://portaldobitcoin.uol.com.br/google-lanca-nano-banana-3-para-rivalizar-com-chatgpt-e-photoshop",
-          "date": "2026-12-13T12:09:00.000Z",
-          "summary": "O mais recente modelo de imagem do Google introduz camadas editáveis, controles precisos de cores e tipografia e muito mais O post Google lança Nano Banana 3 para rivalizar com ChatGPT e Photoshop apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -10516,35 +10485,36 @@
       "status": "pendente"
     },
     {
-      "id": "army-sergeant-who-won-400-000-on-polymarket-maduro-trade-convicted-of",
-      "headline": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "id": "o-alerta-do-governo-dos-eua-derrubou-o-bitcoin-o-que-a-ia-realmente",
+      "headline": "O alerta do governo dos EUA derrubou o Bitcoin; o que a IA realmente descobriu?",
       "category": "mercado",
       "tags": [
-        "segurança"
+        "Bitcoin",
+        "ETFs"
       ],
-      "firstSeen": "2026-12-18T23:42:28.000Z",
+      "firstSeen": "2026-12-19T12:02:00.000Z",
       "publishers": [
-        "CoinDesk"
+        "Portal do Bitcoin"
       ],
       "official": false,
       "items": [
         {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
           "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-          "url": "https://coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-          "date": "2026-12-18T23:42:28.000Z",
-          "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of \"nonpublic government information\" and commodities fraud."
+          "weight": 1,
+          "lang": "pt",
+          "title": "O alerta do governo dos EUA derrubou o Bitcoin; o que a IA realmente descobriu?",
+          "url": "https://portaldobitcoin.uol.com.br/o-alerta-do-governo-dos-eua-derrubou-o-bitcoin-o-que-a-ia-realmente-descobriu",
+          "date": "2026-12-19T12:02:00.000Z",
+          "summary": "Uma ameaça real, mas sem data, encontrou um mercado já pressionado por juros e saída de ETFs. Separar as duas coisas muda a leitura do risco O post O alerta do governo dos EUA derrubou o Bitcoin; o que a IA realmente descobriu? apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
-          "fora do tema cripto"
+          "parece rumor/especulação"
         ]
       },
       "score": 0,

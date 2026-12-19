@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-19T05:44:49.808Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-19T12:47:10.210Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -132,6 +132,11 @@ Gerada em 2026-12-19T05:44:49.808Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [The Block] Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more — https://theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197 (2026-12-19T05:30:00.000Z)
 
+## Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts — https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts (2026-12-19T12:39:00.000Z)
+
 ## Kalshi asks SCOTUS not to step in yet: State of Crypto
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -146,8 +151,3 @@ Gerada em 2026-12-19T05:44:49.808Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [The Block] Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter — https://theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068 (2026-12-13T19:49:19.000Z)
-
-## Australia sold half its gold, and that makes bitcoin's future at central banks look shakier
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Australia sold half its gold, and that makes bitcoin's future at central banks look shakier — https://coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier (2026-12-15T12:15:00.000Z)
