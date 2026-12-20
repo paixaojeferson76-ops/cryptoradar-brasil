@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-19T21:42:11.654Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-20T05:39:55.186Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 

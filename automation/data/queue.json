@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:42:11.654Z",
+  "updatedAt": "2026-12-20T05:39:55.186Z",
   "stories": [
     {
       "id": "chainlink-brings-real-time-nyse-stock-and-etf-data-to-70-blockchains",
@@ -3912,6 +3912,40 @@
       "status": "pendente"
     },
     {
+      "id": "audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in",
+      "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "category": "seguranca",
+      "tags": [
+        "DeFi",
+        "segurança"
+      ],
+      "firstSeen": "2026-12-19T21:47:34.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+          "url": "https://theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+          "date": "2026-12-19T21:47:34.000Z",
+          "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
       "id": "bitcoin-slips-below-44-000-as-the-dollar-wrecking-ball-rally",
       "headline": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
       "category": "mercado",
@@ -6677,107 +6711,6 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security",
-      "headline": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "regulação"
-      ],
-      "firstSeen": "2026-12-14T05:16:13.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-          "url": "https://coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-          "date": "2026-12-14T05:16:13.000Z",
-          "summary": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 26,
-      "status": "pendente"
-    },
-    {
-      "id": "btg-pactual-reduz-fatia-no-meliuz-para-2-93-e-tem-posicao-vendida-de",
-      "headline": "BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "Brasil"
-      ],
-      "firstSeen": "2026-12-13T22:02:59.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações",
-          "url": "https://livecoins.com.br/btg-pactual-reduz-fatia-no-meliuz-para-293-e-tem-posicao-vendida-de-290-mil-acoes",
-          "date": "2026-12-13T22:02:59.000Z",
-          "summary": "O Méliuz (B3: CASH3 | OTCQX: MLIZY) informou ao mercado que o Banco BTG Pactual reduziu sua participação acionária relevante na companhia para cerca de 2,93% das ações ordinárias, volume próximo de 2,82 milhões de papéis. Além da fatia direta na empresa brasileira com estratégia de tesouraria em Bitcoin (BTC), o banco comunicou exposição vendida […] Fonte: BTG Pactual reduz fatia no Méliuz para 2,93% e tem posição vendida de 290 mil ações Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 25,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a",
-      "headline": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "category": "seguranca",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-14T02:25:13.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-          "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
-          "date": "2026-12-14T02:25:13.000Z",
-          "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 25,
-      "status": "pendente"
-    },
-    {
       "id": "ledger-traces-bitcoin-taproot-flaw-to-random-number-bug-in-its",
       "headline": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
       "category": "bitcoin",
@@ -7345,73 +7278,6 @@
         "reasons": []
       },
       "score": 25,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
-      "headline": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-14T00:02:43.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-          "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
-          "date": "2026-12-14T00:02:43.000Z",
-          "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodler",
-      "headline": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "category": "ethereum",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-13T23:16:27.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
-          "date": "2026-12-13T23:16:27.000Z",
-          "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
       "status": "pendente"
     },
     {
@@ -10489,6 +10355,39 @@
       },
       "score": 18,
       "status": "pendente"
+    },
+    {
+      "id": "canton-network-activates-post-quantum-signatures-11-days-after-fast",
+      "headline": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-19T23:08:53.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+          "url": "https://theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+          "date": "2026-12-19T23:08:53.000Z",
+          "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
     }
   ]
 }
