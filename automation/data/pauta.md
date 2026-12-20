@@ -1,6 +1,12 @@
 # Pauta de notícias
 
-Gerada em 2026-12-20T12:53:34.733Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-20T21:56:19.350Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## v32.2: Bitcoin Core 32.2 final
+
+- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 109
+- [Bitcoin Core (GitHub)] v32.2: Bitcoin Core 32.2 final — https://github.com/bitcoin/bitcoin/releases/tag/v32.2 (2026-12-20T15:20:12.000Z)
+- [Bitcoin Core (GitHub)] v31.4: Bitcoin Core 31.4 final — https://github.com/bitcoin/bitcoin/releases/tag/v31.4 (2026-12-20T15:29:16.000Z)
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -142,12 +148,7 @@ Gerada em 2026-12-20T12:53:34.733Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Microsoft accelerates post-quantum encryption development: Reuters — https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters (2026-12-20T11:53:00.000Z)
 
-## Australia sold half its gold, and that makes bitcoin's future at central banks look shakier
+## ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [CoinDesk] Australia sold half its gold, and that makes bitcoin's future at central banks look shakier — https://coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier (2026-12-15T12:15:00.000Z)
-
-## Euroclear, French central bank launch tokenized debt in $322B market
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [The Block] ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ — https://theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249 (2026-12-20T21:48:21.000Z)

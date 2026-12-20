@@ -1,7 +1,12 @@
 {
-  "at": "2026-12-20T12:53:36.358Z",
+  "at": "2026-12-20T21:57:03.018Z",
   "auto": [],
   "review": [],
-  "skipped": [],
+  "skipped": [
+    {
+      "headline": "v32.2: Bitcoin Core 32.2 final",
+      "reason": "As fontes contêm apenas tags de release com hashes SHA-512, sem notas de versão, changelog ou detalhes sobre o conteúdo das atualizações, tornando as informações insuficientes para redigir uma notícia completa e precisa de 300 a 600 palavras sem invenção de fatos."
+    }
+  ],
   "errors": []
 }
