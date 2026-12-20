@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-20T05:39:55.186Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-20T12:53:34.733Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -137,6 +137,11 @@ Gerada em 2026-12-20T05:39:55.186Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [CoinDesk] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts — https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts (2026-12-19T12:39:00.000Z)
 
+## Microsoft accelerates post-quantum encryption development: Reuters
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Microsoft accelerates post-quantum encryption development: Reuters — https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters (2026-12-20T11:53:00.000Z)
+
 ## Australia sold half its gold, and that makes bitcoin's future at central banks look shakier
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
@@ -146,8 +151,3 @@ Gerada em 2026-12-20T05:39:55.186Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Euroclear, French central bank launch tokenized debt in $322B market — https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt (2026-12-15T11:39:06.000Z)
-
-## Perpetuals targets perps trading losses with mandatory stop-loss contracts
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Perpetuals targets perps trading losses with mandatory stop-loss contracts — https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts (2026-12-15T11:30:00.000Z)

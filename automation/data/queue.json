@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:39:55.186Z",
+  "updatedAt": "2026-12-20T12:53:34.733Z",
   "stories": [
     {
       "id": "chainlink-brings-real-time-nyse-stock-and-etf-data-to-70-blockchains",
@@ -887,6 +887,37 @@
           "url": "https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
           "date": "2026-12-19T12:39:00.000Z",
           "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "microsoft-accelerates-post-quantum-encryption-development-reuters",
+      "headline": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-20T11:53:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
+          "date": "2026-12-20T11:53:00.000Z",
+          "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029."
         }
       ],
       "validation": {
@@ -1876,6 +1907,39 @@
           "url": "https://theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
           "date": "2026-12-19T18:32:21.000Z",
           "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+      "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "category": "ethereum",
+      "tags": [
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-20T09:05:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+          "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+          "date": "2026-12-20T09:05:00.000Z",
+          "summary": "Developers have scheduled two upgrades for the Hegótá fork next year"
         }
       ],
       "validation": {
@@ -2934,6 +2998,37 @@
           "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
           "date": "2026-12-19T16:00:11.000Z",
           "summary": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "korean-crypto-investors-feeling-quantum-anxiety-as-they-near",
+      "headline": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-20T07:43:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+          "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
+          "date": "2026-12-20T07:43:00.000Z",
+          "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea."
         }
       ],
       "validation": {
@@ -6184,39 +6279,6 @@
       "status": "pendente"
     },
     {
-      "id": "vitalik-buterin-floats-2-day-window-to-cancel-crypto-transfers",
-      "headline": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "category": "ethereum",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-14T11:49:54.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-          "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
-          "date": "2026-12-14T11:49:54.000Z",
-          "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 29,
-      "status": "pendente"
-    },
-    {
       "id": "strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
       "headline": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
       "category": "bitcoin",
@@ -6239,104 +6301,6 @@
           "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
           "date": "2026-12-14T13:28:36.000Z",
           "summary": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 29,
-      "status": "pendente"
-    },
-    {
-      "id": "fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-      "headline": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-14T12:20:45.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-          "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-          "date": "2026-12-14T12:20:45.000Z",
-          "summary": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 29,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-      "headline": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "ETFs"
-      ],
-      "firstSeen": "2026-12-14T11:28:37.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-          "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-          "date": "2026-12-14T11:28:37.000Z",
-          "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 29,
-      "status": "pendente"
-    },
-    {
-      "id": "vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-      "headline": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-14T11:08:52.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-          "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-          "date": "2026-12-14T11:08:52.000Z",
-          "summary": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees."
         }
       ],
       "validation": {
@@ -6443,271 +6407,6 @@
         "reasons": []
       },
       "score": 29,
-      "status": "pendente"
-    },
-    {
-      "id": "kremlin-backed-a7-took-in-10-4-billion-of-tether-s-usdt-to-pay-for",
-      "headline": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-      "category": "altcoins",
-      "tags": [
-        "Ethereum",
-        "stablecoins"
-      ],
-      "firstSeen": "2026-12-14T10:54:44.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-          "url": "https://coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-          "date": "2026-12-14T10:54:44.000Z",
-          "summary": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week",
-      "headline": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-14T10:16:02.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-          "url": "https://coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-          "date": "2026-12-14T10:16:02.000Z",
-          "summary": "Your look at what's coming in the week starting Dec. 14."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "bitwise-lines-up-10-crypto-etps-for-italy-s-retail-market",
-      "headline": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-14T10:50:07.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-          "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market",
-          "date": "2026-12-14T10:50:07.000Z",
-          "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "japan-s-sbi-and-upbit-s-banking-partner-eye-cross-border-stablecoin",
-      "headline": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-      "category": "altcoins",
-      "tags": [
-        "stablecoins"
-      ],
-      "firstSeen": "2026-12-14T10:25:49.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-          "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments",
-          "date": "2026-12-14T10:25:49.000Z",
-          "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 28,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates",
-      "headline": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-14T07:54:15.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-          "url": "https://coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-          "date": "2026-12-14T07:54:15.000Z",
-          "summary": "Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 27,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash",
-      "headline": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "ETFs"
-      ],
-      "firstSeen": "2026-12-14T06:29:54.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-          "url": "https://coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-          "date": "2026-12-14T06:29:54.000Z",
-          "summary": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 27,
-      "status": "pendente"
-    },
-    {
-      "id": "worst-december-in-13-years-three-things-to-know-in-bitcoin-this-week",
-      "headline": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-14T08:13:59.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-          "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week",
-          "date": "2026-12-14T08:13:59.000Z",
-          "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 27,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-etfs-draw-571m-in-first-weekly-inflows-in-seven-weeks",
-      "headline": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "ETFs"
-      ],
-      "firstSeen": "2026-12-14T07:36:02.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-          "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
-          "date": "2026-12-14T07:36:02.000Z",
-          "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 27,
       "status": "pendente"
     },
     {
@@ -7270,6 +6969,40 @@
           "url": "https://livecoins.com.br/bee4-ultrapassa-a-marca-de-r-10-bilhoes-em-ativos-depositados-em-2026-e-avanca-na-securitizacao",
           "date": "2026-12-18T21:23:05.000Z",
           "summary": "Ao longo de 2026, estreou em renda fixa, recebeu a IFC como investidora, firmou acordo inédito no país para viabilizar a interoperabilidade entre depositárias e lançou a segunda edição do Rota FÁCIL Fonte: BEE4 ultrapassa a marca de R$ 10 bilhões em ativos depositados em 2026 e avança na securitização Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 25,
+      "status": "pendente"
+    },
+    {
+      "id": "fundacao-ethereum-descobre-novo-ataque-contra-criptografia-que",
+      "headline": "Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin",
+      "category": "ethereum",
+      "tags": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-20T12:06:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin",
+          "url": "https://portaldobitcoin.uol.com.br/fundacao-ethereum-descobre-novo-ataque-contra-criptografia-que-protege-o-bitcoin",
+          "date": "2026-12-20T12:06:00.000Z",
+          "summary": "Pesquisadores avaliam consequências e não revelaram se o método poderia comprometer as chaves privadas de carteiras de Bitcoin e Ethereum O post Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -10289,105 +10022,6 @@
       },
       "score": 19,
       "status": "pendente"
-    },
-    {
-      "id": "receita-federal-publica-regras-para-tributacao-de-servicos-de",
-      "headline": "Receita Federal publica regras para tributação de serviços de criptomoedas; veja o que muda",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-14T12:06:07.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Receita Federal publica regras para tributação de serviços de criptomoedas; veja o que muda",
-          "url": "https://portaldobitcoin.uol.com.br/receita-federal-publica-regras-para-tributacao-de-servicos-de-criptomoedas-veja-o-que-muda",
-          "date": "2026-12-14T12:06:07.000Z",
-          "summary": "Novas normas detalham as obrigações fiscais das corretoras de criptomoedas para a apuração dos impostos previstos na reforma tributária O post Receita Federal publica regras para tributação de serviços de criptomoedas; veja o que muda apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 19,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-hoje-btc-volta-a-cair-abaixo-de-us-47-mil-apos-primeira-alta",
-      "headline": "Bitcoin hoje: BTC volta a cair abaixo de US$ 47 mil após primeira alta semanal em mais de 2 meses",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-14T10:56:24.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Bitcoin hoje: BTC volta a cair abaixo de US$ 47 mil após primeira alta semanal em mais de 2 meses",
-          "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-volta-a-cair-abaixo-de-us-47-mil-apos-primeira-alta-semanal-em-mais-de-2-meses",
-          "date": "2026-12-14T10:56:24.000Z",
-          "summary": "Bitcoin teve a primeira alta semanal desde outubro, mas volta a recuar em meio à expectativa de novas elevações dos juros na Europa e Ásia O post Bitcoin hoje: BTC volta a cair abaixo de US$ 47 mil após primeira alta semanal em mais de 2 meses apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 18,
-      "status": "pendente"
-    },
-    {
-      "id": "canton-network-activates-post-quantum-signatures-11-days-after-fast",
-      "headline": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-19T23:08:53.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-          "url": "https://theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-          "date": "2026-12-19T23:08:53.000Z",
-          "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
     }
   ]
 }
