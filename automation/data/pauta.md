@@ -1,12 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-20T21:56:19.350Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## v32.2: Bitcoin Core 32.2 final
-
-- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 109
-- [Bitcoin Core (GitHub)] v32.2: Bitcoin Core 32.2 final — https://github.com/bitcoin/bitcoin/releases/tag/v32.2 (2026-12-20T15:20:12.000Z)
-- [Bitcoin Core (GitHub)] v31.4: Bitcoin Core 31.4 final — https://github.com/bitcoin/bitcoin/releases/tag/v31.4 (2026-12-20T15:29:16.000Z)
+Gerada em 2026-12-21T06:20:35.962Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains
 
@@ -152,3 +146,8 @@ Gerada em 2026-12-20T21:56:19.350Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [The Block] ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ — https://theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249 (2026-12-20T21:48:21.000Z)
+
+## Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
+- [The Block] Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million — https://theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245 (2026-12-20T21:13:10.000Z)
