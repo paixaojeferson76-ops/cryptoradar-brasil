@@ -1,7 +1,31 @@
 {
-  "at": "2026-12-21T06:20:38.573Z",
+  "at": "2026-12-22T01:06:35.117Z",
   "auto": [],
-  "review": [],
+  "review": [
+    {
+      "slug": "hong-kong-manda-corretoras-suspenderem-saques-cripto-caso-nao-comprovem",
+      "title": "Hong Kong manda corretoras suspenderem saques cripto caso não comprovem proteções",
+      "confidence": "media",
+      "sources": [
+        "Cointelegraph",
+        "The Block"
+      ]
+    },
+    {
+      "slug": "senado-dos-eua-confirma-quatro-novos-comissarios-para-a-sec-e-a-cftc",
+      "title": "Senado dos EUA confirma quatro novos comissários para a SEC e a CFTC",
+      "confidence": "media",
+      "sources": [
+        "Cointelegraph",
+        "Decrypt"
+      ]
+    }
+  ],
   "skipped": [],
-  "errors": []
+  "errors": [
+    {
+      "headline": "v30.6: Bitcoin Core 30.6 final",
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
 }
