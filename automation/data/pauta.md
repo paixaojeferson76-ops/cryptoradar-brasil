@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-22T14:38:40.285Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-22T23:33:37.183Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak
 
@@ -13,12 +13,6 @@ Gerada em 2026-12-22T14:38:40.285Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: alta | Pontos: 67
 - [Bitcoin Core (GitHub)] v30.6: Bitcoin Core 30.6 final — https://github.com/bitcoin/bitcoin/releases/tag/v30.6 (2026-12-21T15:04:32.000Z)
 
-## Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'
-
-- Categoria sugerida: defi | Confiança: media | Pontos: 55
-- [Decrypt] Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation' — https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation (2026-12-21T10:37:09.000Z)
-- [Bitcoin Magazine] Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ — https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin (2026-12-22T00:45:45.000Z)
-
 ## Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 52
@@ -28,11 +22,6 @@ Gerada em 2026-12-22T14:38:40.285Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 51
 - [Cointelegraph] Russia, Brazil move to close gaps in crypto regulation — https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation (2026-12-17T18:45:33.000Z)
-
-## Drift Foundation says recovery efforts will continue despite Velocity closure
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Drift Foundation says recovery efforts will continue despite Velocity closure — https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity (2026-12-16T20:20:56.000Z)
 
 ## UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027
 
@@ -153,3 +142,13 @@ Gerada em 2026-12-22T14:38:40.285Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Bitcoin’s quantum dilemma could split the network in two, Shaulov says — https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov (2026-12-22T13:00:00.000Z)
+
+## Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Decrypt] Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules — https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules (2026-12-22T12:56:57.000Z)
+
+## Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades — https://coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades (2026-12-22T22:04:29.000Z)
