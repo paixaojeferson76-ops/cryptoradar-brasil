@@ -1,28 +1,23 @@
 {
-  "at": "2026-12-22T01:06:35.117Z",
+  "at": "2026-12-22T14:48:00.490Z",
   "auto": [],
   "review": [
     {
-      "slug": "hong-kong-manda-corretoras-suspenderem-saques-cripto-caso-nao-comprovem",
-      "title": "Hong Kong manda corretoras suspenderem saques cripto caso não comprovem proteções",
+      "slug": "brian-armstrong-afirma-que-maioria-dos-tokens-era-ruido-e-destaca-defi-e-bitcoin",
+      "title": "Brian Armstrong afirma que maioria dos tokens era ruído e destaca DeFi e Bitcoin",
       "confidence": "media",
       "sources": [
-        "Cointelegraph",
-        "The Block"
-      ]
-    },
-    {
-      "slug": "senado-dos-eua-confirma-quatro-novos-comissarios-para-a-sec-e-a-cftc",
-      "title": "Senado dos EUA confirma quatro novos comissários para a SEC e a CFTC",
-      "confidence": "media",
-      "sources": [
-        "Cointelegraph",
-        "Decrypt"
+        "Decrypt",
+        "Bitcoin Magazine"
       ]
     }
   ],
   "skipped": [],
   "errors": [
+    {
+      "headline": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "headline": "v30.6: Bitcoin Core 30.6 final",
       "error": "The operation was aborted due to timeout"

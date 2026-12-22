@@ -1,23 +1,17 @@
 # Pauta de notícias
 
-Gerada em 2026-12-22T01:00:49.298Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-22T14:38:40.285Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards
+## U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak
 
-- Categoria sugerida: seguranca | Confiança: media | Pontos: 69
-- [Cointelegraph] Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards — https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards (2026-12-21T12:53:55.000Z)
-- [The Block] Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks — https://theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325 (2026-12-21T16:30:54.000Z)
+- Categoria sugerida: seguranca | Confiança: media | Pontos: 73
+- [CoinDesk] U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak — https://coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak (2026-12-22T08:10:47.000Z)
+- [Decrypt] DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme — https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme (2026-12-22T10:05:07.000Z)
 
 ## v30.6: Bitcoin Core 30.6 final
 
 - Categoria sugerida: bitcoin | Confiança: alta | Pontos: 67
 - [Bitcoin Core (GitHub)] v30.6: Bitcoin Core 30.6 final — https://github.com/bitcoin/bitcoin/releases/tag/v30.6 (2026-12-21T15:04:32.000Z)
-
-## US Senate confirms four new SEC, CFTC commissioners
-
-- Categoria sugerida: regulacao | Confiança: media | Pontos: 67
-- [Cointelegraph] US Senate confirms four new SEC, CFTC commissioners — https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations (2026-12-21T10:32:11.000Z)
-- [Decrypt] Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote — https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote (2026-12-21T12:48:18.000Z)
 
 ## Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'
 
@@ -34,11 +28,6 @@ Gerada em 2026-12-22T01:00:49.298Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 51
 - [Cointelegraph] Russia, Brazil move to close gaps in crypto regulation — https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation (2026-12-17T18:45:33.000Z)
-
-## Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says — https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo (2026-12-16T08:43:09.000Z)
 
 ## Drift Foundation says recovery efforts will continue despite Velocity closure
 
@@ -154,3 +143,13 @@ Gerada em 2026-12-22T01:00:49.298Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Bitcoin wallet provider Casa warns of phishing after customer data breach — https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach (2026-12-22T00:25:54.000Z)
+
+## Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
+- [CoinDesk] Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform — https://coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform (2026-12-22T13:42:49.000Z)
+
+## Bitcoin’s quantum dilemma could split the network in two, Shaulov says
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Bitcoin’s quantum dilemma could split the network in two, Shaulov says — https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov (2026-12-22T13:00:00.000Z)
