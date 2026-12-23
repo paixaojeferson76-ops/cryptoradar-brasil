@@ -1,36 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-23T14:22:33.567Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## v30.6: Bitcoin Core 30.6 final
-
-- Categoria sugerida: bitcoin | Confiança: alta | Pontos: 67
-- [Bitcoin Core (GitHub)] v30.6: Bitcoin Core 30.6 final — https://github.com/bitcoin/bitcoin/releases/tag/v30.6 (2026-12-21T15:04:32.000Z)
-
-## Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 52
-- [Decrypt] Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack — https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack (2026-12-17T20:05:41.000Z)
-
-## Russia, Brazil move to close gaps in crypto regulation
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 51
-- [Cointelegraph] Russia, Brazil move to close gaps in crypto regulation — https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation (2026-12-17T18:45:33.000Z)
-
-## UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
-- [CoinDesk] UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027 — https://coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027 (2026-12-17T20:44:33.000Z)
-
-## Base forms quantum security group with Coinbase, Ledger and Uniswap
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Base forms quantum security group with Coinbase, Ledger and Uniswap — https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap (2026-12-17T21:44:08.000Z)
-
-## Japan’s megabanks near stablecoin trading approval: Report
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Japan’s megabanks near stablecoin trading approval: Report — https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report (2026-12-17T20:55:43.000Z)
+Gerada em 2026-12-23T23:31:46.304Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Bitcoin’s year in summary: More pain, less gain
 
@@ -151,3 +121,33 @@ Gerada em 2026-12-23T14:22:33.567Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Crypto exchange Paribu halts withdrawals after hot wallet incident — https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident (2026-12-22T23:02:28.000Z)
+
+## Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Portal do Bitcoin] Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados — https://portaldobitcoin.uol.com.br/banco-central-e-cvm-vao-atuar-juntos-na-regulacao-de-criptomoedas-e-ativos-tokenizados (2026-12-23T13:53:00.000Z)
+
+## From CZ to Crypto Mom: 10 standout interviews from The Block in 2026
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [The Block] From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 — https://theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017 (2026-12-23T23:31:02.000Z)
+
+## OKX credits regulated derivatives for its European volume surge
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] OKX credits regulated derivatives for its European volume surge — https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026 (2026-12-18T11:03:17.000Z)
+
+## Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft — https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone (2026-12-18T09:54:19.000Z)
+
+## Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation — https://theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092 (2026-12-18T11:17:06.000Z)
+
+## Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [The Block] Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade — https://theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093 (2026-12-18T10:42:08.000Z)
