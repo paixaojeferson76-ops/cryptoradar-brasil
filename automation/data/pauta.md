@@ -1,12 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-22T23:33:37.183Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak
-
-- Categoria sugerida: seguranca | Confiança: media | Pontos: 73
-- [CoinDesk] U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak — https://coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak (2026-12-22T08:10:47.000Z)
-- [Decrypt] DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme — https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme (2026-12-22T10:05:07.000Z)
+Gerada em 2026-12-23T14:22:33.567Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## v30.6: Bitcoin Core 30.6 final
 
@@ -152,3 +146,8 @@ Gerada em 2026-12-22T23:33:37.183Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [CoinDesk] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades — https://coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades (2026-12-22T22:04:29.000Z)
+
+## Crypto exchange Paribu halts withdrawals after hot wallet incident
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Crypto exchange Paribu halts withdrawals after hot wallet incident — https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident (2026-12-22T23:02:28.000Z)

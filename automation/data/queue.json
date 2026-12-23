@@ -1,52 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:33:37.183Z",
+  "updatedAt": "2026-12-23T14:22:33.567Z",
   "stories": [
-    {
-      "id": "u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth",
-      "headline": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "category": "seguranca",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-22T08:10:47.000Z",
-      "publishers": [
-        "CoinDesk",
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-          "url": "https://coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-          "date": "2026-12-22T08:10:47.000Z",
-          "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
-        },
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-          "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-          "date": "2026-12-22T10:05:07.000Z",
-          "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "media",
-        "reasons": []
-      },
-      "score": 73,
-      "status": "gerada",
-      "slug": "doj-dos-eua-apreende-48-dominios-de-esquema-ponzi-com-criptomoedas"
-    },
     {
       "id": "v30-6-bitcoin-core-30-6-final",
       "headline": "v30.6: Bitcoin Core 30.6 final",
@@ -79,7 +33,8 @@
         "reasons": []
       },
       "score": 67,
-      "status": "pendente"
+      "status": "pulada",
+      "note": "A fonte traz apenas a identificação de tag de release (Bitcoin Core 30.6 final) e um hash SHA-512, sem notas de atualização, changelog ou detalhes suficientes para a elaboração de uma notícia completa de 300 a 600 palavras sem invenção de fatos."
     },
     {
       "id": "brazil-s-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after",
@@ -1045,6 +1000,42 @@
       "status": "pendente"
     },
     {
+      "id": "banco-central-e-cvm-vao-atuar-juntos-na-regulacao-de-criptomoedas-e",
+      "headline": "Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin",
+        "regulação",
+        "Banco Central",
+        "tokenização"
+      ],
+      "firstSeen": "2026-12-23T13:53:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados",
+          "url": "https://portaldobitcoin.uol.com.br/banco-central-e-cvm-vao-atuar-juntos-na-regulacao-de-criptomoedas-e-ativos-tokenizados",
+          "date": "2026-12-23T13:53:00.000Z",
+          "summary": "Autoridade monetária acompanhará testes de tokenização da CVM e terá acesso a documentos técnicos dos projetos participantes O post Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
       "id": "s-e-p-ranks-ethereum-lowest-risk-for-defi-lending-ahead-of-solana-and",
       "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
       "category": "defi",
@@ -1936,6 +1927,171 @@
           "url": "https://theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
           "date": "2026-12-22T21:25:07.000Z",
           "summary": "Zcash rallied"
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-traders-cling-to-hedges-down-to-35-000-as-10-6-billion-expiry",
+      "headline": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T11:05:30.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+          "url": "https://coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+          "date": "2026-12-23T11:05:30.000Z",
+          "summary": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "ethereum-devs-back-pq-orbit-for-post-quantum-consensus-upgrade",
+      "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "category": "ethereum",
+      "tags": [
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-23T12:30:44.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+          "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+          "date": "2026-12-23T12:30:44.000Z",
+          "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+      "headline": "How to survive a merry little crypto interrogation this Christmas",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T11:00:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "How to survive a merry little crypto interrogation this Christmas",
+          "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas",
+          "date": "2026-12-23T11:00:00.000Z",
+          "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "french-working-group-wants-paris-to-become-a-tokenized-stock-hub-by",
+      "headline": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "category": "blockchain",
+      "tags": [
+        "tokenização"
+      ],
+      "firstSeen": "2026-12-23T10:44:56.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+          "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+          "date": "2026-12-23T10:44:56.000Z",
+          "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography",
+      "headline": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T10:43:50.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+          "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+          "date": "2026-12-23T10:43:50.000Z",
+          "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed."
         }
       ],
       "validation": {
@@ -3045,81 +3201,13 @@
       "status": "pendente"
     },
     {
-      "id": "kraken-s-parent-bets-on-tokenization-to-help-private-companies-raise",
-      "headline": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "category": "blockchain",
-      "tags": [
-        "tokenização"
-      ],
-      "firstSeen": "2026-12-17T13:00:00.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-          "url": "https://coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-          "date": "2026-12-17T13:00:00.000Z",
-          "summary": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "crypto-theft-hits-record-10b-in-2026-as-ai-reshapes-security-threats",
-      "headline": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "category": "regulacao",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-17T14:00:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-          "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
-          "date": "2026-12-17T14:00:00.000Z",
-          "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "crypto-etfs-face-uncertain-2027-recovery-after-billions-in-us-outflows",
-      "headline": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "id": "bitcoin-pares-gains-after-rallying-to-49k-on-anthropic-quantum-review",
+      "headline": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "category": "mercado",
       "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "ETFs"
+        "Bitcoin"
       ],
-      "firstSeen": "2026-12-17T13:13:17.000Z",
+      "firstSeen": "2026-12-23T09:38:14.000Z",
       "publishers": [
         "Cointelegraph"
       ],
@@ -3131,10 +3219,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-          "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
-          "date": "2026-12-17T13:13:17.000Z",
-          "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
+          "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+          "date": "2026-12-23T09:38:14.000Z",
+          "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
         }
       ],
       "validation": {
@@ -3142,17 +3230,19 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 36,
+      "score": 37,
       "status": "pendente"
     },
     {
-      "id": "tokenized-stocks-find-an-unlikely-growth-engine-in-memecoins",
-      "headline": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "category": "blockchain",
+      "id": "china-takes-another-swing-at-bitcoin-mining-this-time-targets-rig",
+      "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "category": "mineracao",
       "tags": [
-        "tokenização"
+        "Bitcoin",
+        "DeFi",
+        "mineração"
       ],
-      "firstSeen": "2026-12-17T13:00:00.000Z",
+      "firstSeen": "2026-12-23T09:00:17.000Z",
       "publishers": [
         "Cointelegraph"
       ],
@@ -3164,10 +3254,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-          "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
-          "date": "2026-12-17T13:00:00.000Z",
-          "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes."
+          "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+          "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+          "date": "2026-12-23T09:00:17.000Z",
+          "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
         }
       ],
       "validation": {
@@ -3175,7 +3265,40 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 36,
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "no-fail-mission-us-lawmakers-press-financial-and-crypto-firms-on",
+      "headline": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "category": "regulacao",
+      "tags": [
+        "regulação"
+      ],
+      "firstSeen": "2026-12-23T07:31:47.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+          "url": "https://theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+          "date": "2026-12-23T07:31:47.000Z",
+          "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
       "status": "pendente"
     },
     {
@@ -4005,13 +4128,13 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "headline": "Bitcoin's scariest signal is here and it has a bullish history",
+      "id": "inside-claude-s-review-of-bitcoin-s-quantum-defenses-and-the-gaps-it",
+      "headline": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
       "category": "bitcoin",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-17T12:22:17.000Z",
+      "firstSeen": "2026-12-23T06:43:02.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -4023,10 +4146,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Bitcoin's scariest signal is here and it has a bullish history",
-          "url": "https://coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-          "date": "2026-12-17T12:22:17.000Z",
-          "summary": "Your day-ahead look for Dec. 17, 2026"
+          "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+          "url": "https://coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+          "date": "2026-12-23T06:43:02.000Z",
+          "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check."
         }
       ],
       "validation": {
@@ -4034,96 +4157,32 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 35,
+      "score": 36,
       "status": "pendente"
     },
     {
-      "id": "fireblocks-claims-its-security-tool-prevented-500m-in-potential",
-      "headline": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-17T12:30:46.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-          "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft",
-          "date": "2026-12-17T12:30:46.000Z",
-          "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "eu-adopts-22nd-russia-sanctions-package-targeting-crypto-firms",
-      "headline": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-17T10:51:54.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-          "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
-          "date": "2026-12-17T10:51:54.000Z",
-          "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "stablecoin-da-b3-itau-e-outros-grandes-bancos-esta-perto-de-ficar",
-      "headline": "Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta",
-      "category": "altcoins",
+      "id": "ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth",
+      "headline": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "category": "ethereum",
       "tags": [
-        "Bitcoin",
-        "stablecoins",
-        "tokenização"
+        "Ethereum"
       ],
-      "firstSeen": "2026-12-17T12:13:00.000Z",
+      "firstSeen": "2026-12-23T06:02:31.000Z",
       "publishers": [
-        "Portal do Bitcoin"
+        "CoinDesk"
       ],
       "official": false,
       "items": [
         {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
           "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta",
-          "url": "https://portaldobitcoin.uol.com.br/stablecoin-da-b3-itau-e-outros-grandes-bancos-esta-perto-de-ficar-pronta",
-          "date": "2026-12-17T12:13:00.000Z",
-          "summary": "Executivo diz que Open BRL poderá ser utilizada para liquidação de ativos tokenizados, movimentações entre bancos e pagamentos internacionais O post Stablecoin da B3, Itaú e outros grandes bancos está perto de ficar pronta apareceu primeiro em Portal do Bitcoin ."
+          "weight": 2,
+          "lang": "en",
+          "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+          "url": "https://coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+          "date": "2026-12-23T06:02:31.000Z",
+          "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
         }
       ],
       "validation": {
@@ -4131,7 +4190,73 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 35,
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half",
+      "headline": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T05:21:39.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+          "url": "https://coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+          "date": "2026-12-23T05:21:39.000Z",
+          "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "zcash-bitcoin-jump-after-anthropic-publishes-cryptography-research",
+      "headline": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T06:00:00.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+          "url": "https://theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+          "date": "2026-12-23T06:00:00.000Z",
+          "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
       "status": "pendente"
     },
     {
@@ -4463,105 +4588,6 @@
       "status": "pendente"
     },
     {
-      "id": "nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s",
-      "headline": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-17T09:38:54.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-          "url": "https://coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-          "date": "2026-12-17T09:38:54.000Z",
-          "summary": "Bitcoin is down 45% this quarter, yet futures open interest sits near a record high, setting up a collision between costly leverage and active hedging heading into year-end."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-reclaims-45k-as-tech-stocks-rally-on-us-china-chip-optimism",
-      "headline": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-17T08:17:35.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-          "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-          "date": "2026-12-17T08:17:35.000Z",
-          "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
-      "id": "kraken-parent-payward-tokenizes-88-hong-kong-listed-equities-via",
-      "headline": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-      "category": "blockchain",
-      "tags": [
-        "tokenização"
-      ],
-      "firstSeen": "2026-12-17T09:56:37.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-          "url": "https://theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
-          "date": "2026-12-17T09:56:37.000Z",
-          "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
       "id": "block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering",
       "headline": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
       "category": "regulacao",
@@ -4731,28 +4757,28 @@
       "status": "pendente"
     },
     {
-      "id": "solana-s-anatoly-yakovenko-says-q1-target-for-post-quantum-finality",
-      "headline": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-      "category": "altcoins",
+      "id": "us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+      "headline": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "category": "regulacao",
       "tags": [
-        "Solana"
+        "regulação"
       ],
-      "firstSeen": "2026-12-17T07:16:27.000Z",
+      "firstSeen": "2026-12-23T00:55:18.000Z",
       "publishers": [
-        "The Block"
+        "Cointelegraph"
       ],
       "official": false,
       "items": [
         {
-          "feed": "theblock",
-          "publisher": "The Block",
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-          "url": "https://theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-          "date": "2026-12-17T07:16:27.000Z",
-          "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography."
+          "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+          "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
+          "date": "2026-12-23T00:55:18.000Z",
+          "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
         }
       ],
       "validation": {
@@ -4760,7 +4786,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 33,
+      "score": 34,
       "status": "pendente"
     },
     {
@@ -4965,103 +4991,6 @@
       "status": "pendente"
     },
     {
-      "id": "justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
-      "headline": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-17T05:14:29.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-          "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
-          "date": "2026-12-17T05:14:29.000Z",
-          "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 32,
-      "status": "pendente"
-    },
-    {
-      "id": "nebraska-sues-crypto-com-and-underdog-prediction-markets-over-sports",
-      "headline": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-17T05:09:21.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-          "url": "https://theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
-          "date": "2026-12-17T05:09:21.000Z",
-          "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 32,
-      "status": "pendente"
-    },
-    {
-      "id": "btc-holders-are-reducing-their-quantum-exposure-ai-research-claims",
-      "headline": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-17T04:35:00.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-          "url": "https://theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-          "date": "2026-12-17T04:35:00.000Z",
-          "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 32,
-      "status": "pendente"
-    },
-    {
       "id": "south-korea-s-kakao-pay-partners-with-coinbase-on-won-stablecoin-push",
       "headline": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
       "category": "altcoins",
@@ -5092,72 +5021,6 @@
         "reasons": []
       },
       "score": 32,
-      "status": "pendente"
-    },
-    {
-      "id": "sec-staff-says-certain-defi-lending-activities-don-t-require",
-      "headline": "SEC staff says certain DeFi lending activities don’t require registration",
-      "category": "defi",
-      "tags": [
-        "regulação",
-        "SEC",
-        "DeFi"
-      ],
-      "firstSeen": "2026-12-17T00:44:15.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "SEC staff says certain DeFi lending activities don’t require registration",
-          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
-          "date": "2026-12-17T00:44:15.000Z",
-          "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 31,
-      "status": "pendente"
-    },
-    {
-      "id": "robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
-      "headline": "Robinhood joins crypto firms seeking US national bank charters",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-16T23:54:23.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Robinhood joins crypto firms seeking US national bank charters",
-          "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
-          "date": "2026-12-16T23:54:23.000Z",
-          "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 30,
       "status": "pendente"
     },
     {
@@ -5649,6 +5512,73 @@
           "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
           "date": "2026-12-22T21:02:05.000Z",
           "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel. This post Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 25,
+      "status": "pendente"
+    },
+    {
+      "id": "eua-pedem-confisco-de-us-1-milhao-em-usdc-apos-homem-perder-us-576",
+      "headline": "EUA pedem confisco de US$ 1 milhão em USDC após homem perder US$ 576 mil da aposentadoria em corretora falsa",
+      "category": "altcoins",
+      "tags": [
+        "Bitcoin",
+        "stablecoins"
+      ],
+      "firstSeen": "2026-12-23T12:23:06.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "EUA pedem confisco de US$ 1 milhão em USDC após homem perder US$ 576 mil da aposentadoria em corretora falsa",
+          "url": "https://livecoins.com.br/eua-pedem-confisco-de-us-1-milhao-em-usdc-apos-homem-perder-us-576-mil-da-aposentadoria-em-corretora-falsa",
+          "date": "2026-12-23T12:23:06.000Z",
+          "summary": "Emissora do USDC bloqueou mais de US$ 1,05 milhão em criptomoedas ligadas ao esquema que também atingiu outra vítima em Michigan Fonte: EUA pedem confisco de US$ 1 milhão em USDC após homem perder US$ 576 mil da aposentadoria em corretora falsa Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 25,
+      "status": "pendente"
+    },
+    {
+      "id": "entenda-o-que-a-anthropic-revelou-sobre-a-ameaca-quantica-que-esta",
+      "headline": "Entenda o que a Anthropic revelou sobre a ameaça quântica que está fazendo o Bitcoin subir",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T12:03:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Entenda o que a Anthropic revelou sobre a ameaça quântica que está fazendo o Bitcoin subir",
+          "url": "https://portaldobitcoin.uol.com.br/entenda-o-que-a-anthropic-revelou-sobre-a-ameaca-quantica-que-esta-fazendo-o-bitcoin-subir",
+          "date": "2026-12-23T12:03:00.000Z",
+          "summary": "IA Claude analisou propostas para proteger as criptomoedas contra computadores quânticos e trouxe sinais positivos O post Entenda o que a Anthropic revelou sobre a ameaça quântica que está fazendo o Bitcoin subir apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -6658,6 +6588,72 @@
       "status": "pendente"
     },
     {
+      "id": "new-illinois-bitcoin-tax-324-merchants-now-accepting-bitcoin",
+      "headline": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T09:32:00.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+          "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+          "date": "2026-12-23T09:32:00.000Z",
+          "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-hoje-btc-sobe-4-e-bate-us-49-mil-apos-anthropic-dar-boas",
+      "headline": "Bitcoin hoje: BTC sobe 4% e bate US$ 49 mil após Anthropic dar boas notícias sobre ameaça quântica",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T10:36:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Bitcoin hoje: BTC sobe 4% e bate US$ 49 mil após Anthropic dar boas notícias sobre ameaça quântica",
+          "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-4-e-bate-us-49-mil-apos-anthropic-dar-boas-noticias-sobre-ameaca-quantica",
+          "date": "2026-12-23T10:36:00.000Z",
+          "summary": "Zcash dispara 16% após elogios do Claude à sua segurança, enquanto investidores aguardam novos dados de inflação nos EUA O post Bitcoin hoje: BTC sobe 4% e bate US$ 49 mil após Anthropic dar boas notícias sobre ameaça quântica apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
       "id": "sec-staff-says-permissionless-onchain-lending-pools-for-bitcoin-fall",
       "headline": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
       "category": "regulacao",
@@ -6693,72 +6689,6 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-price-rebounds-to-45-800-from-wednesday-s-42-450-low-as-chip",
-      "headline": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-17T14:00:50.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
-          "date": "2026-12-17T14:00:50.000Z",
-          "summary": "Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday’s low of $42,450 as a chip-led stock rally extended into a second day. This post Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "cleanspark-clsk-sells-7-442-bitcoin-for-372-million-to-fund-texas",
-      "headline": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-17T13:53:40.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-          "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-          "date": "2026-12-17T13:53:40.000Z",
-          "summary": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
       "id": "ue-sanciona-kucoin-e-outras-12-plataformas-de-criptomoedas-por",
       "headline": "UE sanciona KuCoin e outras 12 plataformas de criptomoedas por supostas ligações com a Rússia",
       "category": "bitcoin",
@@ -6781,73 +6711,6 @@
           "url": "https://livecoins.com.br/ue-sanciona-kucoin-e-outras-12-plataformas-de-criptomoedas-por-supostas-ligacoes-com-a-russia",
           "date": "2026-12-17T15:04:26.000Z",
           "summary": "KuCoin disse discordar das sanções e que saldos de clientes estão seguros Fonte: UE sanciona KuCoin e outras 12 plataformas de criptomoedas por supostas ligações com a Rússia Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "projeto-que-institui-segregacao-patrimonial-em-corretoras-de",
-      "headline": "Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "regulação"
-      ],
-      "firstSeen": "2026-12-17T14:11:55.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula",
-          "url": "https://livecoins.com.br/projeto-que-institui-segregacao-patrimonial-em-corretoras-de-criptomoedas-vai-para-sancao-de-lula",
-          "date": "2026-12-17T14:11:55.000Z",
-          "summary": "Proposta nascida na CPI das Pirâmides Financeiras obriga contas individualizadas e proíbe derivativos sem aval da CVM Fonte: Projeto que institui segregação patrimonial em corretoras de criptomoedas vai para sanção de Lula Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "justica-do-parana-enquadra-corretoras-de-criptomoedas-no-cdc-apos",
-      "headline": "Justiça do Paraná enquadra corretoras de criptomoedas no CDC após roubo em plataforma",
-      "category": "seguranca",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-17T12:45:02.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Justiça do Paraná enquadra corretoras de criptomoedas no CDC após roubo em plataforma",
-          "url": "https://livecoins.com.br/justica-do-parana-enquadra-corretoras-de-criptomoedas-no-cdc-apos-roubo-em-plataforma",
-          "date": "2026-12-17T12:45:02.000Z",
-          "summary": "Decisão da 9ª Câmara Cível rejeita argumento de risco especulativo em falhas de segurança e inverte o ônus da prova em favor do usuário Fonte: Justiça do Paraná enquadra corretoras de criptomoedas no CDC após roubo em plataforma Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -7589,74 +7452,6 @@
       "status": "pendente"
     },
     {
-      "id": "operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261",
-      "headline": "Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas",
-      "category": "seguranca",
-      "tags": [
-        "Bitcoin",
-        "segurança"
-      ],
-      "firstSeen": "2026-12-17T08:26:58.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas",
-          "url": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas",
-          "date": "2026-12-17T08:26:58.000Z",
-          "summary": "Polícia Civil e Ministério Público cumprem 36 mandados na Grande São Paulo e bloqueiam valores de 46 pessoas e 30 empresas Fonte: Operação Springfield bloqueia bens de 76 alvos por fraudes de R$ 261 milhões ligadas a criptomoedas Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 22,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-hoje-btc-sobe-e-recupera-os-us-45-mil-com-reacao-das-bolsas-e",
-      "headline": "Bitcoin hoje: BTC sobe e recupera os US$ 45 mil com reação das bolsas e expectativa por decisões de juros",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "ETFs"
-      ],
-      "firstSeen": "2026-12-17T10:43:33.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Bitcoin hoje: BTC sobe e recupera os US$ 45 mil com reação das bolsas e expectativa por decisões de juros",
-          "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-e-recupera-os-us-45-mil-com-reacao-das-bolsas-e-expectativa-por-decisoes-de-juros",
-          "date": "2026-12-17T10:43:33.000Z",
-          "summary": "Bitcoin recupera parte das perdas após cair abaixo de US$ 43 mil, mas saídas dos ETFs e perspectiva de altas de juros limitam recuperação O post Bitcoin hoje: BTC sobe e recupera os US$ 45 mil com reação das bolsas e expectativa por decisões de juros apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 22,
-      "status": "pendente"
-    },
-    {
       "id": "governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes",
       "headline": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
       "category": "regulacao",
@@ -7756,28 +7551,96 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-optech-newsletter-436-recap-podcast",
-      "headline": "Bitcoin Optech Newsletter #436 Recap Podcast",
-      "category": "bitcoin",
+      "id": "matt-crosby-s-bitcoin-2027-macro-outlook-new-all-time-high-on-the",
+      "headline": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+      "category": "mercado",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-22T00:00:00.000Z",
+      "firstSeen": "2026-12-22T22:30:34.000Z",
       "publishers": [
-        "Bitcoin Optech"
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+          "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+          "date": "2026-12-22T22:30:34.000Z",
+          "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 21,
+      "status": "pendente"
+    },
+    {
+      "id": "ethbench-how-well-does-ai-understand-ethereum",
+      "headline": "EthBench: how well does AI understand Ethereum?",
+      "category": "ethereum",
+      "tags": [
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-23T00:00:00.000Z",
+      "publishers": [
+        "Ethereum Foundation Blog"
       ],
       "official": true,
       "items": [
         {
-          "feed": "bitcoin-optech",
-          "publisher": "Bitcoin Optech",
+          "feed": "ethereum-blog",
+          "publisher": "Ethereum Foundation Blog",
           "type": "official",
+          "weight": 3,
+          "lang": "en",
+          "title": "EthBench: how well does AI understand Ethereum?",
+          "url": "https://blog.ethereum.org/en/2026/12/23/ethbench",
+          "date": "2026-12-23T00:00:00.000Z",
+          "summary": "Today, we are sharing the first release of EthBench, a research benchmark designed to measure how well AI systems understand Ethereum. The initial suite measures how well coding agents implement new Ethereum protocol specifications in clients. AI is here, and the ability to contribute to and build upon Ethereum..."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "parece rumor/especulação"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "live-updates-bitcoin-trading-near-47-000-as-fresh-inflation-data-will",
+      "headline": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T12:56:21.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Bitcoin Optech Newsletter #436 Recap Podcast",
-          "url": "https://bitcoinops.org/en/podcast/2026/12/22",
-          "date": "2026-12-22T00:00:00.000Z",
-          "summary": "Mark “Murch” Erhardt and Mike Schmidt discuss Newsletter #436: 2026 Year-in-Review Special."
+          "title": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
+          "url": "https://coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+          "date": "2026-12-23T12:56:21.000Z",
+          "summary": "Crypto was holding only part of its late Tuesday surge higher on hopes the AI/quantum threat to cryptography was on its way to being dealt with."
         }
       ],
       "validation": {
@@ -7791,13 +7654,13 @@
       "status": "descartada"
     },
     {
-      "id": "cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of",
-      "headline": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "category": "regulacao",
+      "id": "xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "headline": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "category": "altcoins",
       "tags": [
-        "regulação"
+        "XRP"
       ],
-      "firstSeen": "2026-12-22T16:39:20.000Z",
+      "firstSeen": "2026-12-23T12:09:01.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -7809,10 +7672,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-          "url": "https://coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-          "date": "2026-12-22T16:39:20.000Z",
-          "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets."
+          "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+          "url": "https://coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+          "date": "2026-12-23T12:09:01.000Z",
+          "summary": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
         }
       ],
       "validation": {
@@ -7826,13 +7689,114 @@
       "status": "descartada"
     },
     {
-      "id": "decrypt-s-emerging-tech-trend-of-the-year-2026-agentic-ai",
-      "headline": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+      "id": "uae-investor-exits-49-wlfi-stake-ahead-of-us-probes-report",
+      "headline": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-23T12:54:54.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+          "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes",
+          "date": "2026-12-23T12:54:54.000Z",
+          "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "paribu-puts-hot-wallet-theft-at-13-6m-as-withdrawals-resume",
+      "headline": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "category": "regulacao",
       "tags": [
-        "regulação"
+        "segurança"
       ],
-      "firstSeen": "2026-12-22T17:01:03.000Z",
+      "firstSeen": "2026-12-23T11:46:08.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+          "date": "2026-12-23T11:46:08.000Z",
+          "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "governments-take-services-offline-as-ai-hackers-threaten-christmas",
+      "headline": "Governments take services offline as AI hackers threaten Christmas",
+      "category": "seguranca",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-23T04:07:23.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Governments take services offline as AI hackers threaten Christmas",
+          "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+          "date": "2026-12-23T04:07:23.000Z",
+          "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "headline": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-23T13:16:26.000Z",
       "publishers": [
         "Decrypt"
       ],
@@ -7844,45 +7808,45 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-          "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-          "date": "2026-12-22T17:01:03.000Z",
-          "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money."
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+          "date": "2026-12-23T13:16:26.000Z",
+          "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly)."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
-          "fora do tema cripto"
+          "resumo/boletim, não é notícia"
         ]
       },
       "score": 0,
       "status": "descartada"
     },
     {
-      "id": "cftc-sues-california-and-ag-rob-bonta-warns-kalshi-crackdown-could",
-      "headline": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-      "category": "regulacao",
+      "id": "welcome-to-the-trenches-decrypt-and-phantom-s-new-meme-coin-situation",
+      "headline": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "category": "mercado",
       "tags": [
-        "regulação"
+        "Solana"
       ],
-      "firstSeen": "2026-12-22T16:23:32.000Z",
+      "firstSeen": "2026-12-23T12:40:51.000Z",
       "publishers": [
-        "The Block"
+        "Decrypt"
       ],
       "official": false,
       "items": [
         {
-          "feed": "theblock",
-          "publisher": "The Block",
+          "feed": "decrypt",
+          "publisher": "Decrypt",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-          "url": "https://theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-          "date": "2026-12-22T16:23:32.000Z",
-          "summary": "The CFTC is attempting to block California's lawsuit against Kalshi, warning of a potential liquidity crisis."
+          "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+          "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+          "date": "2026-12-23T12:40:51.000Z",
+          "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom."
         }
       ],
       "validation": {
@@ -7896,26 +7860,26 @@
       "status": "descartada"
     },
     {
-      "id": "circle-backs-variational-with-300-million-as-omni-moves-to-arc",
-      "headline": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "id": "emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty",
+      "headline": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
       "category": "bitcoin",
       "tags": [],
-      "firstSeen": "2026-12-22T15:07:29.000Z",
+      "firstSeen": "2026-12-23T11:38:12.000Z",
       "publishers": [
-        "The Block"
+        "Decrypt"
       ],
       "official": false,
       "items": [
         {
-          "feed": "theblock",
-          "publisher": "The Block",
+          "feed": "decrypt",
+          "publisher": "Decrypt",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Circle backs Variational with $300 million as Omni moves to Arc",
-          "url": "https://theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-          "date": "2026-12-22T15:07:29.000Z",
-          "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round."
+          "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+          "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+          "date": "2026-12-23T11:38:12.000Z",
+          "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets."
         }
       ],
       "validation": {
@@ -7923,43 +7887,6 @@
         "confidence": "baixa",
         "reasons": [
           "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "ceo-da-coinbase-diz-que-fase-de-especulacao-acabou-e-aponta-5-pilares",
-      "headline": "CEO da Coinbase diz que fase de especulação acabou e aponta 5 pilares do futuro das criptomoedas",
-      "category": "defi",
-      "tags": [
-        "Bitcoin",
-        "DeFi",
-        "tokenização"
-      ],
-      "firstSeen": "2026-12-22T22:24:21.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "CEO da Coinbase diz que fase de especulação acabou e aponta 5 pilares do futuro das criptomoedas",
-          "url": "https://livecoins.com.br/ceo-da-coinbase-diz-que-fase-de-especulacao-acabou-e-aponta-5-pilares-do-futuro-das-criptomoedas",
-          "date": "2026-12-22T22:24:21.000Z",
-          "summary": "Brian Armstrong declarou no X que a fase especulativa acabou e apontou Bitcoin, dólares digitais, ações tokenizadas, DeFi e IA como futuro Fonte: CEO da Coinbase diz que fase de especulação acabou e aponta 5 pilares do futuro das criptomoedas Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
         ]
       },
       "score": 0,

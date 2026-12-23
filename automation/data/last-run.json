@@ -1,22 +1,12 @@
 {
-  "at": "2026-12-22T23:38:39.289Z",
+  "at": "2026-12-23T14:23:10.469Z",
   "auto": [],
-  "review": [
-    {
-      "slug": "doj-dos-eua-apreende-48-dominios-de-esquema-ponzi-com-criptomoedas",
-      "title": "DOJ dos EUA apreende 48 domínios de esquema Ponzi com criptomoedas",
-      "confidence": "media",
-      "sources": [
-        "CoinDesk",
-        "Decrypt"
-      ]
-    }
-  ],
-  "skipped": [],
-  "errors": [
+  "review": [],
+  "skipped": [
     {
       "headline": "v30.6: Bitcoin Core 30.6 final",
-      "error": "The operation was aborted due to timeout"
+      "reason": "A fonte traz apenas a identificação de tag de release (Bitcoin Core 30.6 final) e um hash SHA-512, sem notas de atualização, changelog ou detalhes suficientes para a elaboração de uma notícia completa de 300 a 600 palavras sem invenção de fatos."
     }
-  ]
+  ],
+  "errors": []
 }
