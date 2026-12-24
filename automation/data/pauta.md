@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-23T23:31:46.304Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-24T06:45:09.440Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Bitcoin’s year in summary: More pain, less gain
 
@@ -132,22 +132,22 @@ Gerada em 2026-12-23T23:31:46.304Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [The Block] From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 — https://theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017 (2026-12-23T23:31:02.000Z)
 
+## Experimental crypto projects are ditching decimals to let miners train AI
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
+- [CoinDesk] Experimental crypto projects are ditching decimals to let miners train AI — https://coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai (2026-12-24T06:12:18.000Z)
+
+## A proposed bitcoin quantum fix could take more than 1% of small balances in fees
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] A proposed bitcoin quantum fix could take more than 1% of small balances in fees — https://coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees (2026-12-24T05:59:43.000Z)
+
+## SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid
+
+- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
+- [CoinDesk] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid — https://coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid (2026-12-24T05:28:15.000Z)
+
 ## OKX credits regulated derivatives for its European volume surge
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [Cointelegraph] OKX credits regulated derivatives for its European volume surge — https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026 (2026-12-18T11:03:17.000Z)
-
-## Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft — https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone (2026-12-18T09:54:19.000Z)
-
-## Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [The Block] Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation — https://theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092 (2026-12-18T11:17:06.000Z)
-
-## Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade — https://theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093 (2026-12-18T10:42:08.000Z)

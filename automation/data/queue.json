@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:31:46.304Z",
+  "updatedAt": "2026-12-24T06:45:09.440Z",
   "stories": [
     {
       "id": "bitcoin-s-year-in-summary-more-pain-less-gain",
@@ -852,6 +852,107 @@
           "url": "https://theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
           "date": "2026-12-23T23:31:02.000Z",
           "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "experimental-crypto-projects-are-ditching-decimals-to-let-miners",
+      "headline": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "category": "mineracao",
+      "tags": [
+        "Bitcoin",
+        "mineração"
+      ],
+      "firstSeen": "2026-12-24T06:12:18.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+          "url": "https://coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+          "date": "2026-12-24T06:12:18.000Z",
+          "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small",
+      "headline": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-24T05:59:43.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+          "url": "https://coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+          "date": "2026-12-24T05:59:43.000Z",
+          "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to",
+      "headline": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "category": "altcoins",
+      "tags": [
+        "DeFi",
+        "Solana"
+      ],
+      "firstSeen": "2026-12-24T05:28:15.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+          "url": "https://coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+          "date": "2026-12-24T05:28:15.000Z",
+          "summary": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens."
         }
       ],
       "validation": {
@@ -1957,6 +2058,73 @@
       "status": "pendente"
     },
     {
+      "id": "over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+      "headline": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "category": "altcoins",
+      "tags": [
+        "stablecoins"
+      ],
+      "firstSeen": "2026-12-24T04:27:05.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+          "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+          "date": "2026-12-24T04:27:05.000Z",
+          "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "singapore-police-tether-recover-3-8m-in-stolen-crypto-in-6-hours",
+      "headline": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "category": "seguranca",
+      "tags": [
+        "Ethereum",
+        "stablecoins"
+      ],
+      "firstSeen": "2026-12-24T02:53:07.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+          "date": "2026-12-24T02:53:07.000Z",
+          "summary": "Tether froze more than $3.7 billion in illicit assets this year."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
       "id": "bank-of-japan-lifts-rates-to-31-year-high-as-global-tightening-picks",
       "headline": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
       "category": "bitcoin",
@@ -2958,140 +3126,6 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "headline": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-18T05:30:56.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-          "url": "https://coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-          "date": "2026-12-18T05:30:56.000Z",
-          "summary": "The draft pairs a stronger elliptic curve with an optional hash-based backup designed to keep future quantum attacks from breaking signatures."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "crypto-firms-make-case-for-flexibility-in-ethereum-s-quantum-upgrade",
-      "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum",
-        "regulação"
-      ],
-      "firstSeen": "2026-12-18T04:43:46.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-          "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
-          "date": "2026-12-18T04:43:46.000Z",
-          "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "jpmorgan-says-quantum-fears-turn-bitcoin-traders-extremely-bearish",
-      "headline": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "category": "seguranca",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-18T05:40:00.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-          "url": "https://theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-          "date": "2026-12-18T05:40:00.000Z",
-          "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-developers-publish-revised-waystone-quantum-upgrade-proposal",
-      "headline": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-      "category": "tecnologia",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-18T04:44:13.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-          "url": "https://theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-          "date": "2026-12-18T04:44:13.000Z",
-          "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
       "id": "bitget-secures-dubai-license-for-spot-and-margin-crypto-trading",
       "headline": "Bitget secures Dubai license for spot and margin crypto trading",
       "category": "regulacao",
@@ -3952,68 +3986,6 @@
       "status": "pendente"
     },
     {
-      "id": "coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
-      "headline": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-18T01:45:14.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-          "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
-          "date": "2026-12-18T01:45:14.000Z",
-          "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "no-longer-just-a-crypto-company-coinbase-ceo-brian-armstrong-declares",
-      "headline": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-18T02:36:49.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-          "url": "https://theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-          "date": "2026-12-18T02:36:49.000Z",
-          "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
       "id": "bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring",
       "headline": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
       "category": "bitcoin",
@@ -4277,40 +4249,6 @@
         "reasons": []
       },
       "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering",
-      "headline": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "segurança"
-      ],
-      "firstSeen": "2026-12-18T00:18:02.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-          "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
-          "date": "2026-12-18T00:18:02.000Z",
-          "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
       "status": "pendente"
     },
     {
@@ -7080,6 +7018,39 @@
       "status": "pendente"
     },
     {
+      "id": "allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "headline": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-23T23:15:20.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+          "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+          "date": "2026-12-23T23:15:20.000Z",
+          "summary": "▶ Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
       "id": "governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes",
       "headline": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
       "category": "regulacao",
@@ -7212,35 +7183,68 @@
       "status": "pendente"
     },
     {
-      "id": "de-us-98-mil-a-us-41-mil-o-que-aconteceu-com-o-bitcoin-em-2026",
-      "headline": "De US$ 98 mil a US$ 41 mil: o que aconteceu com o Bitcoin em 2026?",
-      "category": "bitcoin",
+      "id": "evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+      "headline": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "category": "seguranca",
       "tags": [
-        "Bitcoin"
+        "segurança"
       ],
-      "firstSeen": "2026-12-23T19:23:00.000Z",
+      "firstSeen": "2026-12-24T01:28:26.000Z",
       "publishers": [
-        "Portal do Bitcoin"
+        "Cointelegraph"
       ],
       "official": false,
       "items": [
         {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
           "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "De US$ 98 mil a US$ 41 mil: o que aconteceu com o Bitcoin em 2026?",
-          "url": "https://portaldobitcoin.uol.com.br/de-us-98-mil-a-us-41-mil-o-que-aconteceu-com-o-bitcoin-em-2026",
-          "date": "2026-12-23T19:23:00.000Z",
-          "summary": "Da guerra no Irã ao temor com a computação quântica, relembre os acontecimentos que levaram o BTC ao seu pior desempenho desde 2022 O post De US$ 98 mil a US$ 41 mil: o que aconteceu com o Bitcoin em 2026? apareceu primeiro em Portal do Bitcoin ."
+          "weight": 2,
+          "lang": "en",
+          "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+          "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+          "date": "2026-12-24T01:28:26.000Z",
+          "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
-          "parece rumor/especulação"
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "5-unsettling-ways-ai-could-change-privacy-forever",
+      "headline": "5 unsettling ways AI could change privacy forever",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-24T00:20:48.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "5 unsettling ways AI could change privacy forever",
+          "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+          "date": "2026-12-24T00:20:48.000Z",
+          "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
         ]
       },
       "score": 0,
