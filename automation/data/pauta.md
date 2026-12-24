@@ -1,26 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-24T06:45:09.440Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Bitcoin’s year in summary: More pain, less gain
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin’s year in summary: More pain, less gain — https://coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain (2026-12-18T12:22:40.000Z)
-
-## Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum
-
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum — https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt (2026-12-18T12:00:07.000Z)
-
-## Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Decrypt] Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' — https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend (2026-12-18T12:55:58.000Z)
-
-## Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Decrypt] Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone' — https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone (2026-12-18T11:40:30.000Z)
+Gerada em 2026-12-24T19:15:57.194Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Binance restricts KuCoin transactions following EU sanctions
 
@@ -147,7 +127,27 @@ Gerada em 2026-12-24T06:45:09.440Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
 - [CoinDesk] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid — https://coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid (2026-12-24T05:28:15.000Z)
 
-## OKX credits regulated derivatives for its European volume surge
+## Butter Network urges users to revoke token approvals as exploit losses top $3 million
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] OKX credits regulated derivatives for its European volume surge — https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026 (2026-12-18T11:03:17.000Z)
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Butter Network urges users to revoke token approvals as exploit losses top $3 million — https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million (2026-12-24T17:31:54.000Z)
+
+## Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [The Block] Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack — https://theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215 (2026-12-19T18:32:21.000Z)
+
+## Ethereum wallets should be quantum-safe without moving funds in 2027
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Ethereum wallets should be quantum-safe without moving funds in 2027 — https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027 (2026-12-20T09:05:00.000Z)
+
+## Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything — https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything (2026-12-20T19:00:00.000Z)
+
+## Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [The Block] Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’ — https://theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236 (2026-12-20T18:12:08.000Z)
