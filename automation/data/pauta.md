@@ -1,11 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-25T06:59:24.941Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts — https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts (2026-12-19T12:39:00.000Z)
+Gerada em 2026-12-25T19:02:00.776Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Microsoft accelerates post-quantum encryption development: Reuters
 
@@ -102,10 +97,15 @@ Gerada em 2026-12-25T06:59:24.941Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [CoinDesk] Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce — https://coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (2026-12-25T06:12:21.000Z)
 
-## Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack
+## The 10 Most-Hyped Crypto Projects of 2026
 
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
-- [The Block] Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack — https://theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215 (2026-12-19T18:32:21.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [Decrypt] The 10 Most-Hyped Crypto Projects of 2026 — https://decrypt.co/385405/10-most-hyped-crypto-projects-2026 (2026-12-25T18:01:02.000Z)
+
+## Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [The Block] Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack — https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061 (2026-12-25T19:01:02.000Z)
 
 ## Ethereum wallets should be quantum-safe without moving funds in 2027
 

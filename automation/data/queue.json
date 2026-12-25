@@ -1,40 +1,6 @@
 {
-  "updatedAt": "2026-12-25T06:59:24.941Z",
+  "updatedAt": "2026-12-25T19:02:00.776Z",
   "stories": [
-    {
-      "id": "bitcoin-tops-47-000-in-6-jump-as-crypto-rally-wipes-out-313m-in-btc",
-      "headline": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-19T12:39:00.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
-          "url": "https://coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-          "date": "2026-12-19T12:39:00.000Z",
-          "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
     {
       "id": "microsoft-accelerates-post-quantum-encryption-development-reuters",
       "headline": "Microsoft accelerates post-quantum encryption development: Reuters",
@@ -668,14 +634,47 @@
       "status": "pendente"
     },
     {
-      "id": "gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links",
-      "headline": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "category": "seguranca",
-      "tags": [
-        "Ethereum",
-        "segurança"
+      "id": "the-10-most-hyped-crypto-projects-of-2026",
+      "headline": "The 10 Most-Hyped Crypto Projects of 2026",
+      "category": "mercado",
+      "tags": [],
+      "firstSeen": "2026-12-25T18:01:02.000Z",
+      "publishers": [
+        "Decrypt"
       ],
-      "firstSeen": "2026-12-19T18:32:21.000Z",
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The 10 Most-Hyped Crypto Projects of 2026",
+          "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+          "date": "2026-12-25T18:01:02.000Z",
+          "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "crypto-s-12-biggest-stories-of-2026-from-bitcoin-s-bear-market-to",
+      "headline": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin",
+        "DeFi",
+        "segurança",
+        "tokenização"
+      ],
+      "firstSeen": "2026-12-25T19:01:02.000Z",
       "publishers": [
         "The Block"
       ],
@@ -687,10 +686,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-          "url": "https://theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-          "date": "2026-12-19T18:32:21.000Z",
-          "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it."
+          "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+          "url": "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+          "date": "2026-12-25T19:01:02.000Z",
+          "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks."
         }
       ],
       "validation": {
@@ -698,7 +697,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 38,
+      "score": 39,
       "status": "pendente"
     },
     {
@@ -1668,14 +1667,13 @@
       "status": "pendente"
     },
     {
-      "id": "auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo",
-      "headline": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "id": "inside-venice-bitcoin-pioneer-erik-voorhees-1-billion-private-ai",
+      "headline": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "category": "regulacao",
       "tags": [
-        "regulação",
-        "segurança"
+        "Bitcoin"
       ],
-      "firstSeen": "2026-12-19T15:00:00.000Z",
+      "firstSeen": "2026-12-25T17:00:00.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -1687,10 +1685,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-          "url": "https://coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-          "date": "2026-12-19T15:00:00.000Z",
-          "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans."
+          "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+          "url": "https://coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+          "date": "2026-12-25T17:00:00.000Z",
+          "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose."
         }
       ],
       "validation": {
@@ -1698,32 +1696,33 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
       "status": "pendente"
     },
     {
-      "id": "base-and-arbitrum-race-to-quantum-proof-your-crypto-wallet-by-2027",
-      "headline": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "category": "ethereum",
+      "id": "it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai",
+      "headline": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "category": "seguranca",
       "tags": [
-        "Ethereum"
+        "DeFi",
+        "segurança"
       ],
-      "firstSeen": "2026-12-19T15:01:03.000Z",
+      "firstSeen": "2026-12-25T15:00:00.000Z",
       "publishers": [
-        "Decrypt"
+        "CoinDesk"
       ],
       "official": false,
       "items": [
         {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-          "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-          "date": "2026-12-19T15:01:03.000Z",
-          "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
+          "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+          "url": "https://coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+          "date": "2026-12-25T15:00:00.000Z",
+          "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks."
         }
       ],
       "validation": {
@@ -1731,32 +1730,32 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
       "status": "pendente"
     },
     {
-      "id": "playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "headline": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+      "id": "bitcoin-taps-50k-but-glassnode-warns-the-market-bottom-may-not-be-in",
+      "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
       "category": "mercado",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-19T16:00:11.000Z",
+      "firstSeen": "2026-12-25T16:04:58.000Z",
       "publishers": [
-        "Bitcoin Magazine"
+        "Cointelegraph"
       ],
       "official": false,
       "items": [
         {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
           "type": "media",
-          "weight": 1,
+          "weight": 2,
           "lang": "en",
-          "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-          "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-          "date": "2026-12-19T16:00:11.000Z",
-          "summary": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appeared on Bitcoin Magazine and is written by Patrick Green ."
+          "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+          "date": "2026-12-25T16:04:58.000Z",
+          "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
         }
       ],
       "validation": {
@@ -1764,7 +1763,38 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models",
+      "headline": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "category": "mercado",
+      "tags": [],
+      "firstSeen": "2026-12-25T15:01:03.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+          "url": "https://theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+          "date": "2026-12-25T15:01:03.000Z",
+          "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
       "status": "pendente"
     },
     {
@@ -2567,15 +2597,15 @@
       "status": "pendente"
     },
     {
-      "id": "tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin",
-      "headline": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "category": "altcoins",
+      "id": "coinbase-exploited-for-more-than-80-million-through-deposit",
+      "headline": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "category": "seguranca",
       "tags": [
         "Bitcoin",
-        "Ethereum",
-        "stablecoins"
+        "stablecoins",
+        "segurança"
       ],
-      "firstSeen": "2026-12-19T13:00:00.000Z",
+      "firstSeen": "2026-12-25T14:24:30.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -2587,10 +2617,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-          "url": "https://coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-          "date": "2026-12-19T13:00:00.000Z",
-          "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT’s backing. Tether pointed to its separate $20 billion portfolio as a potential source."
+          "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+          "url": "https://coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+          "date": "2026-12-25T14:24:30.000Z",
+          "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said."
         }
       ],
       "validation": {
@@ -2598,7 +2628,111 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 36,
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "category": "regulacao",
+      "tags": [
+        "regulação",
+        "SEC"
+      ],
+      "firstSeen": "2026-12-25T13:00:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+          "url": "https://coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+          "date": "2026-12-25T13:00:00.000Z",
+          "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading",
+      "headline": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-25T12:30:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+          "url": "https://coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+          "date": "2026-12-25T12:30:00.000Z",
+          "summary": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "brasil-vence-maior-hackathon-cripto-da-historia-na-solana-e-garante",
+      "headline": "Brasil vence maior hackathon cripto da história na Solana e garante US$ 750 mil para startups",
+      "category": "seguranca",
+      "tags": [
+        "Bitcoin",
+        "segurança",
+        "Solana",
+        "Brasil"
+      ],
+      "firstSeen": "2026-12-25T13:17:02.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Brasil vence maior hackathon cripto da história na Solana e garante US$ 750 mil para startups",
+          "url": "https://livecoins.com.br/brasil-vence-maior-hackathon-cripto-da-historia-na-solana-e-garante-us-750-mil-para-startups",
+          "date": "2026-12-25T13:17:02.000Z",
+          "summary": "País liderou inscrições entre 2.973 projetos, emplacou oito equipes premiadas e somou US$ 90 mil em prêmios na competição Fonte: Brasil vence maior hackathon cripto da história na Solana e garante US$ 750 mil para startups Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
       "status": "pendente"
     },
     {
@@ -3328,6 +3462,39 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-taps-50k-for-first-time-in-2-weeks-as-santa-rally-holds",
+      "headline": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-25T09:42:25.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+          "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+          "date": "2026-12-25T09:42:25.000Z",
+          "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
       "id": "bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring",
       "headline": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
       "category": "bitcoin",
@@ -3717,6 +3884,40 @@
           "url": "https://theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
           "date": "2026-12-24T20:01:02.000Z",
           "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 35,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-etfs-draw-282m-on-christmas-eve-reversing-weekly-outflows",
+      "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin",
+        "ETFs"
+      ],
+      "firstSeen": "2026-12-25T08:44:07.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+          "date": "2026-12-25T08:44:07.000Z",
+          "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
         }
       ],
       "validation": {
@@ -4596,173 +4797,6 @@
       "status": "pendente"
     },
     {
-      "id": "ethereum-recebe-nota-1-da-s-e-p-global-e-supera-solana-arbitrum-e",
-      "headline": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
-      "category": "ethereum",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "Solana"
-      ],
-      "firstSeen": "2026-12-19T09:21:06.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco",
-          "url": "https://livecoins.com.br/ethereum-recebe-nota-1-da-sp-global-e-supera-solana-arbitrum-e-base-em-teste-de-risco",
-          "date": "2026-12-19T09:21:06.000Z",
-          "summary": "Rede gabaritou as 12 categorias da agência com risco baixo, enquanto Solana recebeu alerta em diversidade de clientes e Base em disponibilidade Fonte: Ethereum recebe nota 1 da S&P Global e supera Solana, Arbitrum e Base em teste de risco Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "america-s-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-      "headline": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-19T18:30:04.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-          "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-          "date": "2026-12-19T18:30:04.000Z",
-          "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "justica-da-30-dias-para-esposa-venezuelana-do-farao-dos-bitcoins",
-      "headline": "Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-19T17:25:05.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade",
-          "url": "https://livecoins.com.br/justica-da-30-dias-para-esposa-venezuelana-do-farao-dos-bitcoins-entregar-senhas-de-criptomoedas-em-troca-da-liberdade",
-          "date": "2026-12-19T17:25:05.000Z",
-          "summary": "Intimada na quinta-feira (17) em presídio no Rio, ré no processo com Glaidson Acácio dos Santos só terá prisão trocada após conferência dos dados Fonte: Justiça dá 30 dias para esposa venezuelana do Faraó dos bitcoins entregar senhas de criptomoedas em troca da liberdade Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "conta-cripto-invadida-quem-protege-o-dinheiro-do-investidor-ceo-da",
-      "headline": "Conta cripto invadida: quem protege o dinheiro do investidor? CEO da OKX explica programa de reembolso de até US$ 500 mil",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-19T17:05:43.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Conta cripto invadida: quem protege o dinheiro do investidor? CEO da OKX explica programa de reembolso de até US$ 500 mil",
-          "url": "https://livecoins.com.br/conta-cripto-invadida-quem-protege-o-dinheiro-do-investidor-ceo-da-okx-explica-programa-de-reembolso-de-ate-us-500-mil",
-          "date": "2026-12-19T17:05:43.000Z",
-          "summary": "Guilherme Sacamone explica como funciona o programa OKX Shield, entenda Fonte: Conta cripto invadida: quem protege o dinheiro do investidor? CEO da OKX explica programa de reembolso de até US$ 500 mil Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "congelar-os-bitcoins-de-satoshi-nakamoto-entenda-o-debate-que-divide",
-      "headline": "Congelar os bitcoins de Satoshi Nakamoto? Entenda o debate que divide o mercado de criptomoedas",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-19T18:07:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Congelar os bitcoins de Satoshi Nakamoto? Entenda o debate que divide o mercado de criptomoedas",
-          "url": "https://portaldobitcoin.uol.com.br/congelar-os-bitcoins-de-satoshi-nakamoto-entenda-o-debate-que-divide-o-mercado-de-criptomoedas",
-          "date": "2026-12-19T18:07:00.000Z",
-          "summary": "Avanços da computação quântica reacendem discussão sobre o destino de milhões de bitcoins vulneráveis O post Congelar os bitcoins de Satoshi Nakamoto? Entenda o debate que divide o mercado de criptomoedas apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
       "id": "coinbase-cto-responds-to-bitcoin-ai-e-quantum-threats-rob-witoff",
       "headline": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
       "category": "bitcoin",
@@ -5163,28 +5197,28 @@
       "status": "pendente"
     },
     {
-      "id": "anbima-nove-em-cada-dez-gestoras-estao-nos-mais-altos-niveis-de",
-      "headline": "Anbima: nove em cada dez gestoras estão nos mais altos níveis de maturidade em governança, mostra pesquisa",
-      "category": "bitcoin",
+      "id": "bitcoin-the-fed-stole-christmas",
+      "headline": "Bitcoin: The Fed Stole Christmas",
+      "category": "mercado",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-19T13:12:21.000Z",
+      "firstSeen": "2026-12-25T14:00:05.000Z",
       "publishers": [
-        "Livecoins"
+        "Bitcoin Magazine"
       ],
       "official": false,
       "items": [
         {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
           "type": "media",
           "weight": 1,
-          "lang": "pt",
-          "title": "Anbima: nove em cada dez gestoras estão nos mais altos níveis de maturidade em governança, mostra pesquisa",
-          "url": "https://livecoins.com.br/anbima-nove-em-cada-dez-gestoras-estao-nos-mais-altos-niveis-de-maturidade-em-governanca-mostra-pesquisa",
-          "date": "2026-12-19T13:12:21.000Z",
-          "summary": "Levantamento inédito destaca resultados em conduta, estrutura de governança e governança dos fundos de investimento Fonte: Anbima: nove em cada dez gestoras estão nos mais altos níveis de maturidade em governança, mostra pesquisa Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+          "lang": "en",
+          "title": "Bitcoin: The Fed Stole Christmas",
+          "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+          "date": "2026-12-25T14:00:05.000Z",
+          "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green ."
         }
       ],
       "validation": {
@@ -5192,17 +5226,17 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 23,
+      "score": 24,
       "status": "pendente"
     },
     {
-      "id": "cientista-usa-ia-da-openai-para-desenvolver-ataque-a-criptografia-do",
-      "headline": "Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin",
-      "category": "seguranca",
+      "id": "2026-mostrou-por-que-jensen-huang-e-o-homem-que-a-industria-da-ia-nao",
+      "headline": "2026 mostrou por que Jensen Huang é o homem que a indústria da IA não consegue perder",
+      "category": "bitcoin",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-19T14:54:00.000Z",
+      "firstSeen": "2026-12-25T14:41:00.000Z",
       "publishers": [
         "Portal do Bitcoin"
       ],
@@ -5214,10 +5248,10 @@
           "type": "media",
           "weight": 1,
           "lang": "pt",
-          "title": "Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin",
-          "url": "https://portaldobitcoin.uol.com.br/cientista-usa-ia-da-openai-para-desenvolver-ataque-a-criptografia-do-bitcoin",
-          "date": "2026-12-19T14:54:00.000Z",
-          "summary": "Método desenvolvido com IA ainda é teórico, aguarda validação independente e não representa uma ameaça imediata à segurança da criptomoeda O post Cientista usa IA da OpenAI para desenvolver ataque à criptografia do Bitcoin apareceu primeiro em Portal do Bitcoin ."
+          "title": "2026 mostrou por que Jensen Huang é o homem que a indústria da IA não consegue perder",
+          "url": "https://portaldobitcoin.uol.com.br/2026-mostrou-por-que-jensen-huang-e-o-homem-que-a-industria-da-ia-nao-consegue-perder",
+          "date": "2026-12-25T14:41:00.000Z",
+          "summary": "Em meio a um escândalo, Huang deixou o comando da Nvidia e voltou em duas semanas, acrescentando US$ 1 trilhão ao valor da empresa O post 2026 mostrou por que Jensen Huang é o homem que a indústria da IA não consegue perder apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -5225,7 +5259,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 23,
+      "score": 24,
       "status": "pendente"
     },
     {
@@ -6259,6 +6293,214 @@
       },
       "score": 21,
       "status": "pendente"
+    },
+    {
+      "id": "ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027",
+      "headline": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "category": "altcoins",
+      "tags": [
+        "XRP"
+      ],
+      "firstSeen": "2026-12-25T11:30:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+          "url": "https://coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+          "date": "2026-12-25T11:30:00.000Z",
+          "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major",
+      "headline": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "category": "altcoins",
+      "tags": [],
+      "firstSeen": "2026-12-25T09:37:58.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+          "url": "https://coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+          "date": "2026-12-25T09:37:58.000Z",
+          "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+      "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-25T18:00:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+          "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+          "date": "2026-12-25T18:00:00.000Z",
+          "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "parece rumor/especulação"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "coinbase-confirms-exploit-on-christmas-says-user-funds-safe",
+      "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "category": "seguranca",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-25T13:31:41.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "date": "2026-12-25T13:31:41.000Z",
+          "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "the-year-in-ai-security-2026-the-machines-start-hacking-on-their-own",
+      "headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "category": "regulacao",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-25T16:01:04.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+          "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+          "date": "2026-12-25T16:01:04.000Z",
+          "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "the-year-in-dogecoin-2026-doge-gets-wall-street-s-stamp-and-a-cold",
+      "headline": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "category": "altcoins",
+      "tags": [
+        "regulação"
+      ],
+      "firstSeen": "2026-12-25T14:01:03.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+          "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+          "date": "2026-12-25T14:01:03.000Z",
+          "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
     }
   ]
 }
