@@ -1,46 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-24T19:15:57.194Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Binance restricts KuCoin transactions following EU sanctions
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Binance restricts KuCoin transactions following EU sanctions — https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions (2026-12-18T22:05:48.000Z)
-
-## Texas adopts new power grid fees for Bitcoin miners, AI data centers
-
-- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Texas adopts new power grid fees for Bitcoin miners, AI data centers — https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers (2026-12-18T21:09:22.000Z)
-
-## French Parliament passes 2027 budget without stablecoin swap tax
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] French Parliament passes 2027 budget without stablecoin swap tax — https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations (2026-12-18T20:49:01.000Z)
-
-## SEC staff grants relief for Bullish, Equiniti stock tokenization
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] SEC staff grants relief for Bullish, Equiniti stock tokenization — https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization (2026-12-18T20:42:03.000Z)
-
-## Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Decrypt] Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It — https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea (2026-12-18T21:36:02.000Z)
-
-## SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [The Block] SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens — https://theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203 (2026-12-18T22:09:09.000Z)
-
-## Marty Bent: The Real Endgame Behind the AI and Quantum Panic
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Bitcoin Magazine] Marty Bent: The Real Endgame Behind the AI and Quantum Panic — https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic (2026-12-18T21:00:02.000Z)
-
-## Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [The Block] Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more — https://theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197 (2026-12-19T05:30:00.000Z)
+Gerada em 2026-12-25T06:59:24.941Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts
 
@@ -132,6 +92,16 @@ Gerada em 2026-12-24T19:15:57.194Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Butter Network urges users to revoke token approvals as exploit losses top $3 million — https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million (2026-12-24T17:31:54.000Z)
 
+## China moves to ban building, selling and even storing bitcoin mining machines
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
+- [CoinDesk] China moves to ban building, selling and even storing bitcoin mining machines — https://coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines (2026-12-25T06:45:19.000Z)
+
+## Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce — https://coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (2026-12-25T06:12:21.000Z)
+
 ## Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
@@ -151,3 +121,34 @@ Gerada em 2026-12-24T19:15:57.194Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [The Block] Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’ — https://theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236 (2026-12-20T18:12:08.000Z)
+
+## Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Livecoins] Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain — https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain (2026-12-20T19:45:03.000Z)
+
+## Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate — https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate (2026-12-21T03:52:03.000Z)
+
+## Bank cyber incidents double in Europe as ECB flags AI, crypto risks
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bank cyber incidents double in Europe as ECB flags AI, crypto risks — https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks (2026-12-21T23:08:15.000Z)
+
+## JPMorgan extends blockchain deposit services to Japanese lenders: Report
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [Cointelegraph] JPMorgan extends blockchain deposit services to Japanese lenders: Report — https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders (2026-12-21T20:38:35.000Z)
+
+## Former Bitcoin Core Dev Responds to Google’s Cryptography Warning
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2 (2026-12-21T23:46:24.000Z)
+- [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning (2026-12-21T22:00:12.000Z)
+
+## VanEck targets fintechs, stablecoin firms with new tokenized money market fund
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [CoinDesk] VanEck targets fintechs, stablecoin firms with new tokenized money market fund — https://coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund (2026-12-22T12:23:21.000Z)
