@@ -1,11 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-26T06:41:07.561Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Microsoft accelerates post-quantum encryption development: Reuters
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Microsoft accelerates post-quantum encryption development: Reuters — https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters (2026-12-20T11:53:00.000Z)
+Gerada em 2026-12-26T13:46:52.444Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ
 
@@ -107,10 +102,20 @@ Gerada em 2026-12-26T06:41:07.561Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
 - [The Block] Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack — https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061 (2026-12-25T19:01:02.000Z)
 
-## Ethereum wallets should be quantum-safe without moving funds in 2027
+## AI models built to catch bitcoin criminals look far better on paper than they are
 
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Ethereum wallets should be quantum-safe without moving funds in 2027 — https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027 (2026-12-20T09:05:00.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] AI models built to catch bitcoin criminals look far better on paper than they are — https://coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are (2026-12-26T12:30:00.000Z)
+
+## EU’s MiCA crypto register shows cracks 2 years after rollout
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] EU’s MiCA crypto register shows cracks 2 years after rollout — https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout (2026-12-26T12:00:00.000Z)
+
+## Banco Central aprova a aquisição da Data Rudder pela Núclea
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Livecoins] Banco Central aprova a aquisição da Data Rudder pela Núclea — https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea (2026-12-26T12:27:48.000Z)
 
 ## Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
 
@@ -147,8 +152,3 @@ Gerada em 2026-12-26T06:41:07.561Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2 (2026-12-21T23:46:24.000Z)
 - [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning (2026-12-21T22:00:12.000Z)
-
-## VanEck targets fintechs, stablecoin firms with new tokenized money market fund
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [CoinDesk] VanEck targets fintechs, stablecoin firms with new tokenized money market fund — https://coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund (2026-12-22T12:23:21.000Z)

@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-26T06:41:07.561Z",
+  "updatedAt": "2026-12-26T13:46:52.444Z",
   "stories": [
-    {
-      "id": "microsoft-accelerates-post-quantum-encryption-development-reuters",
-      "headline": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-20T11:53:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-          "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
-          "date": "2026-12-20T11:53:00.000Z",
-          "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
     {
       "id": "ondo-drops-14-as-late-founder-s-mother-wins-delaware-ruling-in-fight",
       "headline": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
@@ -701,13 +670,46 @@
       "status": "pendente"
     },
     {
-      "id": "ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-      "headline": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "category": "ethereum",
+      "id": "ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper",
+      "headline": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "category": "bitcoin",
       "tags": [
-        "Ethereum"
+        "Bitcoin"
       ],
-      "firstSeen": "2026-12-20T09:05:00.000Z",
+      "firstSeen": "2026-12-26T12:30:00.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+          "url": "https://coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+          "date": "2026-12-26T12:30:00.000Z",
+          "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "eu-s-mica-crypto-register-shows-cracks-2-years-after-rollout",
+      "headline": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "category": "regulacao",
+      "tags": [
+        "regulação"
+      ],
+      "firstSeen": "2026-12-26T12:00:00.000Z",
       "publishers": [
         "Cointelegraph"
       ],
@@ -719,10 +721,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-          "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
-          "date": "2026-12-20T09:05:00.000Z",
-          "summary": "Developers have scheduled two upgrades for the Hegótá fork next year"
+          "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+          "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+          "date": "2026-12-26T12:00:00.000Z",
+          "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
         }
       ],
       "validation": {
@@ -730,7 +732,41 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 38,
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea",
+      "headline": "Banco Central aprova a aquisição da Data Rudder pela Núclea",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin",
+        "Banco Central"
+      ],
+      "firstSeen": "2026-12-26T12:27:48.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Banco Central aprova a aquisição da Data Rudder pela Núclea",
+          "url": "https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea",
+          "date": "2026-12-26T12:27:48.000Z",
+          "summary": "Operação reforça a estratégia da companhia em inteligência de dados e segurança digital para o mercado financeiro Fonte: Banco Central aprova a aquisição da Data Rudder pela Núclea Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
       "status": "pendente"
     },
     {
@@ -1795,37 +1831,6 @@
         "reasons": []
       },
       "score": 38,
-      "status": "pendente"
-    },
-    {
-      "id": "korean-crypto-investors-feeling-quantum-anxiety-as-they-near",
-      "headline": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-20T07:43:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-          "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
-          "date": "2026-12-20T07:43:00.000Z",
-          "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 37,
       "status": "pendente"
     },
     {
@@ -4263,40 +4268,6 @@
       "status": "pendente"
     },
     {
-      "id": "fundacao-ethereum-descobre-novo-ataque-contra-criptografia-que",
-      "headline": "Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin",
-      "category": "ethereum",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-20T12:06:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin",
-          "url": "https://portaldobitcoin.uol.com.br/fundacao-ethereum-descobre-novo-ataque-contra-criptografia-que-protege-o-bitcoin",
-          "date": "2026-12-20T12:06:00.000Z",
-          "summary": "Pesquisadores avaliam consequências e não revelaram se o método poderia comprometer as chaves privadas de carteiras de Bitcoin e Ethereum O post Fundação Ethereum descobre novo ataque contra criptografia que protege o Bitcoin apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 25,
-      "status": "pendente"
-    },
-    {
       "id": "bitcoin-price-holds-near-45-000-and-heads-for-worst-quarter-since-2022",
       "headline": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
       "category": "mercado",
@@ -4830,6 +4801,41 @@
       "status": "pendente"
     },
     {
+      "id": "coinbase-sofre-ataque-hacker-no-dia-de-natal-e-perde-mais-de-us-85",
+      "headline": "Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões",
+      "category": "seguranca",
+      "tags": [
+        "Bitcoin",
+        "Ethereum",
+        "segurança"
+      ],
+      "firstSeen": "2026-12-26T13:13:21.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões",
+          "url": "https://livecoins.com.br/coinbase-sofre-ataque-hacker-no-dia-de-natal-e-perde-mais-de-us-85-milhoes",
+          "date": "2026-12-26T13:13:21.000Z",
+          "summary": "Dados da Lookonchain apontam saque de mais de US$ 86 milhões via 40 carteiras e conversão total para 42.454 ETH e 18,68 milhões de DAI Fonte: Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 25,
+      "status": "pendente"
+    },
+    {
       "id": "coinbase-cto-responds-to-bitcoin-ai-e-quantum-threats-rob-witoff",
       "headline": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
       "category": "bitcoin",
@@ -5293,39 +5299,6 @@
         "reasons": []
       },
       "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "binance-research-testa-agentes-de-ia-em-40-reunioes-do-fed-e-mostra",
-      "headline": "Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-20T13:32:56.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor",
-          "url": "https://livecoins.com.br/binance-research-testa-agentes-de-ia-em-40-reunioes-do-fed-e-mostra-quais-sinais-funcionam-melhor",
-          "date": "2026-12-20T13:32:56.000Z",
-          "summary": "No teste com o Astra, disponível no Binance AI Pro, a leitura das projeções de juros rendeu 17,2% em operações simuladas com Bitcoin Fonte: Binance Research testa agentes de IA em 40 reuniões do Fed e mostra quais sinais funcionam melhor Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
       "status": "pendente"
     },
     {
@@ -6326,6 +6299,42 @@
       },
       "score": 21,
       "status": "pendente"
+    },
+    {
+      "id": "acoes-tokenizadas-como-funcionam-e-por-que-os-precos-podem-ser",
+      "headline": "Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa?",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin",
+        "tokenização"
+      ],
+      "firstSeen": "2026-12-26T13:35:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa?",
+          "url": "https://portaldobitcoin.uol.com.br/acoes-tokenizadas-como-funcionam-e-por-que-os-precos-podem-ser-diferentes-dos-da-bolsa",
+          "date": "2026-12-26T13:35:00.000Z",
+          "summary": "Reinvestimento de dividendos, liquidez e horário estão entre os fatores que explicam as diferenças entre ações tradicionais e as tokenizadas O post Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa? apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "parece rumor/especulação"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
     }
   ]
 }
