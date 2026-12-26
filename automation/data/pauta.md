@@ -1,16 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-26T13:46:52.444Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [The Block] ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ — https://theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249 (2026-12-20T21:48:21.000Z)
-
-## Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
-- [The Block] Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million — https://theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245 (2026-12-20T21:13:10.000Z)
+Gerada em 2026-12-26T22:26:53.160Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE
 
@@ -117,21 +107,6 @@ Gerada em 2026-12-26T13:46:52.444Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [Livecoins] Banco Central aprova a aquisição da Data Rudder pela Núclea — https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea (2026-12-26T12:27:48.000Z)
 
-## Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything — https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything (2026-12-20T19:00:00.000Z)
-
-## Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’ — https://theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236 (2026-12-20T18:12:08.000Z)
-
-## Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Livecoins] Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain — https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain (2026-12-20T19:45:03.000Z)
-
 ## Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
@@ -152,3 +127,28 @@ Gerada em 2026-12-26T13:46:52.444Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
 - [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2 (2026-12-21T23:46:24.000Z)
 - [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning (2026-12-21T22:00:12.000Z)
+
+## VanEck targets fintechs, stablecoin firms with new tokenized money market fund
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [CoinDesk] VanEck targets fintechs, stablecoin firms with new tokenized money market fund — https://coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund (2026-12-22T12:23:21.000Z)
+
+## BitGo wins $100 million in lawsuit against Galaxy Digital
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] BitGo wins $100 million in lawsuit against Galaxy Digital — https://coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital (2026-12-22T11:55:12.000Z)
+
+## Russia passes bill with up to 5 years in prison for illegal crypto mining
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Russia passes bill with up to 5 years in prison for illegal crypto mining — https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining (2026-12-22T12:21:50.000Z)
+
+## South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin — https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc (2026-12-22T11:40:44.000Z)
+
+## Gemini expands prediction market business as crypto trading slows
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Gemini expands prediction market business as crypto trading slows — https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows (2026-12-22T20:29:20.000Z)

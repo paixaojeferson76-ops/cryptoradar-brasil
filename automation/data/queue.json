@@ -1,73 +1,6 @@
 {
-  "updatedAt": "2026-12-26T13:46:52.444Z",
+  "updatedAt": "2026-12-26T22:26:53.160Z",
   "stories": [
-    {
-      "id": "ondo-drops-14-as-late-founder-s-mother-wins-delaware-ruling-in-fight",
-      "headline": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-      "category": "regulacao",
-      "tags": [
-        "regulação",
-        "tokenização"
-      ],
-      "firstSeen": "2026-12-20T21:48:21.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-          "url": "https://theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-          "date": "2026-12-20T21:48:21.000Z",
-          "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
-    {
-      "id": "attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off",
-      "headline": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-      "category": "seguranca",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-20T21:13:10.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-          "url": "https://theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-          "date": "2026-12-20T21:13:10.000Z",
-          "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
     {
       "id": "dogecoin-bridge-loses-5-million-after-attacker-mints-2-septillion",
       "headline": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
@@ -767,106 +700,6 @@
         "reasons": []
       },
       "score": 39,
-      "status": "pendente"
-    },
-    {
-      "id": "hodler-s-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump",
-      "headline": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-20T19:00:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-          "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
-          "date": "2026-12-20T19:00:00.000Z",
-          "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 38,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone",
-      "headline": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-20T18:12:08.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-          "url": "https://theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-          "date": "2026-12-20T18:12:08.000Z",
-          "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 38,
-      "status": "pendente"
-    },
-    {
-      "id": "brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em",
-      "headline": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "Brasil"
-      ],
-      "firstSeen": "2026-12-20T19:45:03.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain",
-          "url": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain",
-          "date": "2026-12-20T19:45:03.000Z",
-          "summary": "Ebook anual da Sherlock Communications traz ainda dados atualizados sobre quais as redes mais usadas na região e funções principais Fonte: Brasil e demais países da América Latina ignoram bear market em cripto e expandem uso de blockchain Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 38,
       "status": "pendente"
     },
     {
@@ -1834,28 +1667,30 @@
       "status": "pendente"
     },
     {
-      "id": "north-korea-can-drain-a-crypto-exchange-in-minutes-cashing-out-still",
-      "headline": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "category": "seguranca",
+      "id": "north-korean-hackers-breached-two-binance-executives-computers-before",
+      "headline": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "category": "regulacao",
       "tags": [
-        "stablecoins"
+        "Ethereum",
+        "stablecoins",
+        "segurança"
       ],
-      "firstSeen": "2026-12-20T15:01:04.000Z",
+      "firstSeen": "2026-12-26T19:09:56.000Z",
       "publishers": [
-        "Decrypt"
+        "The Block"
       ],
       "official": false,
       "items": [
         {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
+          "feed": "theblock",
+          "publisher": "The Block",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-          "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-          "date": "2026-12-20T15:01:04.000Z",
-          "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul."
+          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+          "url": "https://theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+          "date": "2026-12-26T19:09:56.000Z",
+          "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
         }
       ],
       "validation": {
@@ -1863,7 +1698,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
       "status": "pendente"
     },
     {
@@ -2775,78 +2610,13 @@
       "status": "pendente"
     },
     {
-      "id": "how-the-fight-against-financial-crime-is-helping-criminals",
-      "headline": "How the fight against financial crime is helping criminals",
-      "category": "regulacao",
+      "id": "bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review",
+      "headline": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "category": "mercado",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-20T14:00:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "How the fight against financial crime is helping criminals",
-          "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
-          "date": "2026-12-20T14:00:00.000Z",
-          "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "senate-confirms-sec-and-cftc-commissioners-as-crypto-prediction",
-      "headline": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-      "category": "regulacao",
-      "tags": [
-        "regulação",
-        "SEC"
-      ],
-      "firstSeen": "2026-12-20T14:53:50.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-          "url": "https://theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-          "date": "2026-12-20T14:53:50.000Z",
-          "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto",
-      "headline": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-20T22:21:27.000Z",
+      "firstSeen": "2026-12-26T17:30:00.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -2858,10 +2628,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-          "url": "https://coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-          "date": "2026-12-20T22:21:27.000Z",
-          "summary": "The two new commissioners for each agency — including one Democrat each — will soon be weighing in on policies for crypto, prediction markets and other sectors."
+          "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+          "url": "https://coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+          "date": "2026-12-26T17:30:00.000Z",
+          "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
         }
       ],
       "validation": {
@@ -2869,7 +2639,41 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 36,
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "us-crypto-regulation-the-year-in-review-and-what-s-at-stake-in-2027",
+      "headline": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "category": "regulacao",
+      "tags": [
+        "stablecoins",
+        "regulação"
+      ],
+      "firstSeen": "2026-12-26T18:00:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+          "date": "2026-12-26T18:00:00.000Z",
+          "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
       "status": "pendente"
     },
     {
@@ -5302,13 +5106,13 @@
       "status": "pendente"
     },
     {
-      "id": "de-leitura-labial-a-senhas-de-celular-novo-chatgpt-esta-cada-vez-mais",
-      "headline": "De leitura labial a senhas de celular: novo ChatGPT está cada vez mais assustador",
-      "category": "bitcoin",
+      "id": "criptomoedas-em-2027-o-que-muda-nos-impostos-e-nas-regras-para",
+      "headline": "Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores",
+      "category": "regulacao",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-20T15:02:00.000Z",
+      "firstSeen": "2026-12-26T17:07:00.000Z",
       "publishers": [
         "Portal do Bitcoin"
       ],
@@ -5320,10 +5124,10 @@
           "type": "media",
           "weight": 1,
           "lang": "pt",
-          "title": "De leitura labial a senhas de celular: novo ChatGPT está cada vez mais assustador",
-          "url": "https://portaldobitcoin.uol.com.br/de-leitura-labial-a-senhas-de-celular-novo-chatgpt-esta-cada-vez-mais-assustador",
-          "date": "2026-12-20T15:02:00.000Z",
-          "summary": "Testes com o GPT-6.3 Astra indicam que a nova IA da OpenAI pode deduzir informações ocultas em vídeos e reconstruir documentos destruídos O post De leitura labial a senhas de celular: novo ChatGPT está cada vez mais assustador apareceu primeiro em Portal do Bitcoin ."
+          "title": "Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores",
+          "url": "https://portaldobitcoin.uol.com.br/criptomoedas-em-2027-o-que-muda-nos-impostos-e-nas-regras-para-investidores",
+          "date": "2026-12-26T17:07:00.000Z",
+          "summary": "Retenção por 24 horas, fiscalização da Receita Federal e mudanças nas corretoras podem alterar a tributação dos investimentos O post Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -5331,7 +5135,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 23,
+      "score": 24,
       "status": "pendente"
     },
     {
@@ -6301,36 +6105,136 @@
       "status": "pendente"
     },
     {
-      "id": "acoes-tokenizadas-como-funcionam-e-por-que-os-precos-podem-ser",
-      "headline": "Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa?",
-      "category": "mercado",
+      "id": "the-year-in-xrp-2026-ripple-becomes-a-bank-as-xrp-breaks-below-1",
+      "headline": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "category": "altcoins",
       "tags": [
-        "Bitcoin",
-        "tokenização"
+        "XRP"
       ],
-      "firstSeen": "2026-12-26T13:35:00.000Z",
+      "firstSeen": "2026-12-26T17:01:03.000Z",
       "publishers": [
-        "Portal do Bitcoin"
+        "Decrypt"
       ],
       "official": false,
       "items": [
         {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
+          "feed": "decrypt",
+          "publisher": "Decrypt",
           "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa?",
-          "url": "https://portaldobitcoin.uol.com.br/acoes-tokenizadas-como-funcionam-e-por-que-os-precos-podem-ser-diferentes-dos-da-bolsa",
-          "date": "2026-12-26T13:35:00.000Z",
-          "summary": "Reinvestimento de dividendos, liquidez e horário estão entre os fatores que explicam as diferenças entre ações tradicionais e as tokenizadas O post Ações tokenizadas: como funcionam e por que os preços podem ser diferentes dos da bolsa? apareceu primeiro em Portal do Bitcoin ."
+          "weight": 2,
+          "lang": "en",
+          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+          "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+          "date": "2026-12-26T17:01:03.000Z",
+          "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
-          "parece rumor/especulação"
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "every-ai-tool-you-need-in-2027",
+      "headline": "Every AI Tool You Need in 2027",
+      "category": "tecnologia",
+      "tags": [],
+      "firstSeen": "2026-12-26T15:01:03.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Every AI Tool You Need in 2027",
+          "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+          "date": "2026-12-26T15:01:03.000Z",
+          "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty",
+      "headline": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-26T21:23:08.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+          "url": "https://theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+          "date": "2026-12-26T21:23:08.000Z",
+          "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "coinbase-loses-86-million-more-than-last-quarter-s-operating-income",
+      "headline": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "category": "seguranca",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-26T18:12:39.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+          "url": "https://theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "date": "2026-12-26T18:12:39.000Z",
+          "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
         ]
       },
       "score": 0,
