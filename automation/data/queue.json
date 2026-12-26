@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:02:00.776Z",
+  "updatedAt": "2026-12-26T06:41:07.561Z",
   "stories": [
     {
       "id": "microsoft-accelerates-post-quantum-encryption-development-reuters",
@@ -2736,29 +2736,29 @@
       "status": "pendente"
     },
     {
-      "id": "audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in",
-      "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-      "category": "seguranca",
+      "id": "japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an",
+      "headline": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "category": "regulacao",
       "tags": [
-        "DeFi",
-        "segurança"
+        "Bitcoin",
+        "mineração"
       ],
-      "firstSeen": "2026-12-19T21:47:34.000Z",
+      "firstSeen": "2026-12-26T02:00:00.000Z",
       "publishers": [
-        "The Block"
+        "CoinDesk"
       ],
       "official": false,
       "items": [
         {
-          "feed": "theblock",
-          "publisher": "The Block",
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-          "url": "https://theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-          "date": "2026-12-19T21:47:34.000Z",
-          "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols."
+          "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+          "url": "https://coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+          "date": "2026-12-26T02:00:00.000Z",
+          "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido."
         }
       ],
       "validation": {
@@ -2766,7 +2766,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 36,
+      "score": 37,
       "status": "pendente"
     },
     {
@@ -3484,6 +3484,39 @@
           "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
           "date": "2026-12-25T09:42:25.000Z",
           "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "lido-operator-launchnodes-to-exit-ethereum-validators-following",
+      "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "category": "ethereum",
+      "tags": [
+        "Ethereum"
+      ],
+      "firstSeen": "2026-12-25T21:50:46.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+          "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+          "date": "2026-12-25T21:50:46.000Z",
+          "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
         }
       ],
       "validation": {
@@ -6293,214 +6326,6 @@
       },
       "score": 21,
       "status": "pendente"
-    },
-    {
-      "id": "ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027",
-      "headline": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-      "category": "altcoins",
-      "tags": [
-        "XRP"
-      ],
-      "firstSeen": "2026-12-25T11:30:00.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-          "url": "https://coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-          "date": "2026-12-25T11:30:00.000Z",
-          "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major",
-      "headline": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "category": "altcoins",
-      "tags": [],
-      "firstSeen": "2026-12-25T09:37:58.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-          "url": "https://coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-          "date": "2026-12-25T09:37:58.000Z",
-          "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "bitcoin-went-mainstream-but-can-it-stay-revolutionary",
-      "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-25T18:00:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-          "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
-          "date": "2026-12-25T18:00:00.000Z",
-          "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "coinbase-confirms-exploit-on-christmas-says-user-funds-safe",
-      "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "category": "seguranca",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-25T13:31:41.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-          "date": "2026-12-25T13:31:41.000Z",
-          "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "the-year-in-ai-security-2026-the-machines-start-hacking-on-their-own",
-      "headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "category": "regulacao",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2026-12-25T16:01:04.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-          "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-          "date": "2026-12-25T16:01:04.000Z",
-          "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "the-year-in-dogecoin-2026-doge-gets-wall-street-s-stamp-and-a-cold",
-      "headline": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-      "category": "altcoins",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2026-12-25T14:01:03.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-          "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-          "date": "2026-12-25T14:01:03.000Z",
-          "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
     }
   ]
 }

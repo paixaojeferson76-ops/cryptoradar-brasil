@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-25T19:02:00.776Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-26T06:41:07.561Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Microsoft accelerates post-quantum encryption development: Reuters
 
