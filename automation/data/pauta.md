@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-27T06:35:49.773Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-27T13:59:37.735Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Bitcoin wallet provider Casa warns of phishing after customer data breach
 
@@ -97,6 +97,11 @@ Gerada em 2026-12-27T06:35:49.773Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [Livecoins] Banco Central aprova a aquisição da Data Rudder pela Núclea — https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea (2026-12-26T12:27:48.000Z)
 
+## Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
+- [Portal do Bitcoin] Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil — https://portaldobitcoin.uol.com.br/anbima-lanca-guia-para-combater-fraudes-e-manipulacao-de-precos-de-criptomoedas-no-brasil (2026-12-27T13:15:00.000Z)
+
 ## Bank cyber incidents double in Europe as ECB flags AI, crypto risks
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -147,8 +152,3 @@ Gerada em 2026-12-27T06:35:49.773Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [Cointelegraph] CoinDesk sale talk surfaces 3 years after Bullish takeover — https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover (2026-12-22T19:22:24.000Z)
-
-## Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes — https://theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611 (2026-12-22T21:25:07.000Z)

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:35:49.773Z",
+  "updatedAt": "2026-12-27T13:59:37.735Z",
   "stories": [
     {
       "id": "bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data",
@@ -626,6 +626,41 @@
           "url": "https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea",
           "date": "2026-12-26T12:27:48.000Z",
           "summary": "Operação reforça a estratégia da companhia em inteligência de dados e segurança digital para o mercado financeiro Fonte: Banco Central aprova a aquisição da Data Rudder pela Núclea Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "anbima-lanca-guia-para-combater-fraudes-e-manipulacao-de-precos-de",
+      "headline": "Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil",
+      "category": "seguranca",
+      "tags": [
+        "Bitcoin",
+        "segurança",
+        "Brasil"
+      ],
+      "firstSeen": "2026-12-27T13:15:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil",
+          "url": "https://portaldobitcoin.uol.com.br/anbima-lanca-guia-para-combater-fraudes-e-manipulacao-de-precos-de-criptomoedas-no-brasil",
+          "date": "2026-12-27T13:15:00.000Z",
+          "summary": "Documento orienta como identificar negociações suspeitas, prevenir insider trading e fiscalizar campanhas com influenciadores digitais O post Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -1592,6 +1627,39 @@
           "url": "https://theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
           "date": "2026-12-26T19:09:56.000Z",
           "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-s-government-adoption-came-with-a-hefty-price-tag-in-2026",
+      "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-27T12:00:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+          "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+          "date": "2026-12-27T12:00:00.000Z",
+          "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
         }
       ],
       "validation": {
@@ -3238,72 +3306,6 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring",
-      "headline": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T13:59:30.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-          "url": "https://coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-          "date": "2026-12-21T13:59:30.000Z",
-          "summary": "A new proposal would allow bitcoin holders to keep using today's cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say could leave funds vulnerable."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "strategy-triples-bitcoin-buying-to-1-500-btc-as-stock-sales-raise-630m",
-      "headline": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T13:28:07.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-          "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
-          "date": "2026-12-21T13:28:07.000Z",
-          "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
       "id": "tom-lee-s-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
       "headline": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
       "category": "ethereum",
@@ -3327,39 +3329,6 @@
           "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
           "date": "2026-12-21T14:28:41.000Z",
           "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with",
-      "headline": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T13:27:48.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-          "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-          "date": "2026-12-21T13:27:48.000Z",
-          "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales."
         }
       ],
       "validation": {
@@ -3426,39 +3395,6 @@
           "url": "https://theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
           "date": "2026-12-21T14:00:00.000Z",
           "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "saylor-says-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes",
-      "headline": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T13:01:10.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-          "url": "https://theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-          "date": "2026-12-21T13:01:10.000Z",
-          "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins."
         }
       ],
       "validation": {
@@ -3672,107 +3608,6 @@
       "status": "pendente"
     },
     {
-      "id": "ethereum-plans-to-suspend-security-penalty-over-quantum-attack",
-      "headline": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-21T12:49:28.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-          "url": "https://coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-          "date": "2026-12-21T12:49:28.000Z",
-          "summary": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
-      "id": "coinbase-kakao-pay-partner-on-korean-won-stablecoin-business",
-      "headline": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "category": "altcoins",
-      "tags": [
-        "stablecoins"
-      ],
-      "firstSeen": "2026-12-21T12:14:52.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-          "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
-          "date": "2026-12-21T12:14:52.000Z",
-          "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
-      "id": "cvm-manda-corretora-de-opcoes-de-bitcoin-suspender-ofertas-a",
-      "headline": "CVM manda corretora de opções de Bitcoin suspender ofertas a investidores brasileiros",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "regulação",
-        "Brasil"
-      ],
-      "firstSeen": "2026-12-21T12:17:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "CVM manda corretora de opções de Bitcoin suspender ofertas a investidores brasileiros",
-          "url": "https://portaldobitcoin.uol.com.br/cvm-manda-corretora-de-opcoes-de-bitcoin-suspender-ofertas-a-investidores-brasileiros",
-          "date": "2026-12-21T12:17:00.000Z",
-          "summary": "Ebinex não possui autorização para captar investidores brasileiros e poderá sofrer multa diária de R$ 1 mil caso descumpra a determinação O post CVM manda corretora de opções de Bitcoin suspender ofertas a investidores brasileiros apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 34,
-      "status": "pendente"
-    },
-    {
       "id": "us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
       "headline": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "category": "regulacao",
@@ -3803,173 +3638,6 @@
         "reasons": []
       },
       "score": 34,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s",
-      "headline": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T09:18:10.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-          "url": "https://coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-          "date": "2026-12-21T09:18:10.000Z",
-          "summary": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 33,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-slips-below-46k-after-900m-in-weekly-etf-outflows",
-      "headline": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "ETFs"
-      ],
-      "firstSeen": "2026-12-21T10:08:20.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-          "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-          "date": "2026-12-21T10:08:20.000Z",
-          "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 33,
-      "status": "pendente"
-    },
-    {
-      "id": "bitget-secures-mica-license-in-austria-eyes-european-expansion",
-      "headline": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "category": "regulacao",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2026-12-21T09:00:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-          "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
-          "date": "2026-12-21T09:00:00.000Z",
-          "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 33,
-      "status": "pendente"
-    },
-    {
-      "id": "ethereum-og-moves-152-million-in-eth-after-six-years-of-dormancy",
-      "headline": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-21T08:26:17.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-          "url": "https://theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-          "date": "2026-12-21T08:26:17.000Z",
-          "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 33,
-      "status": "pendente"
-    },
-    {
-      "id": "south-korea-s-kakao-pay-partners-with-coinbase-on-won-stablecoin-push",
-      "headline": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
-      "category": "altcoins",
-      "tags": [
-        "stablecoins"
-      ],
-      "firstSeen": "2026-12-21T06:59:40.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
-          "url": "https://theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
-          "date": "2026-12-21T06:59:40.000Z",
-          "summary": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 32,
       "status": "pendente"
     },
     {
@@ -4530,6 +4198,40 @@
           "url": "https://livecoins.com.br/coinbase-sofre-ataque-hacker-no-dia-de-natal-e-perde-mais-de-us-85-milhoes",
           "date": "2026-12-26T13:13:21.000Z",
           "summary": "Dados da Lookonchain apontam saque de mais de US$ 86 milhões via 40 carteiras e conversão total para 42.454 ETH e 18,68 milhões de DAI Fonte: Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 25,
+      "status": "pendente"
+    },
+    {
+      "id": "anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos",
+      "headline": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
+      "category": "seguranca",
+      "tags": [
+        "Bitcoin",
+        "segurança"
+      ],
+      "firstSeen": "2026-12-27T13:35:04.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
+          "url": "https://livecoins.com.br/anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos-virtuais",
+          "date": "2026-12-27T13:35:04.000Z",
+          "summary": "Documento orienta prestadoras de serviços na identificação de práticas como pump and dump, wash trading e uso de informação privilegiada Fonte: Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -5838,105 +5540,6 @@
         "reasons": []
       },
       "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes",
-      "headline": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T12:03:34.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações",
-          "url": "https://livecoins.com.br/governadora-do-acre-propoe-reducao-de-imposto-de-ate-6-sobre-doacoes-com-regras-para-criptomoedas-e-acoes",
-          "date": "2026-12-21T12:03:34.000Z",
-          "summary": "Projeto da governadora Mailza Assis reduz teto do ITCMD de 8% para 6% em doações e detalha cobrança sobre criptomoedas, ações e bens no exterior Fonte: Governadora do Acre propõe redução de imposto de até 6% sobre doações com regras para criptomoedas e ações Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 22,
-      "status": "pendente"
-    },
-    {
-      "id": "pf-apreende-ferrari-e-lamborghini-em-sp-de-foragido-suspeito-de-lavar",
-      "headline": "PF apreende Ferrari e Lamborghini em SP de foragido suspeito de lavar milhões com criptomoedas",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T11:20:55.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "PF apreende Ferrari e Lamborghini em SP de foragido suspeito de lavar milhões com criptomoedas",
-          "url": "https://livecoins.com.br/pf-apreende-ferrari-e-lamborghini-em-sp-de-foragido-suspeito-de-lavar-milhoes-com-criptomoedas",
-          "date": "2026-12-21T11:20:55.000Z",
-          "summary": "Investigado na Operação Pleonexia fugiu de prédio em São Paulo ao notar policiais, mas Justiça determinou quebra de carteiras de criptomoedas Fonte: PF apreende Ferrari e Lamborghini em SP de foragido suspeito de lavar milhões com criptomoedas Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 22,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-hoje-btc-cai-para-us-45-mil-e-caminha-para-feito-negativo",
-      "headline": "Bitcoin hoje: BTC cai para US$ 45 mil e caminha para feito negativo inédito em 17 anos",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T10:52:29.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Bitcoin hoje: BTC cai para US$ 45 mil e caminha para feito negativo inédito em 17 anos",
-          "url": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-cai-para-us-45-mil-e-caminha-para-feito-negativo-inedito-em-17-anos",
-          "date": "2026-12-21T10:52:29.000Z",
-          "summary": "Criptomoeda acumula perdas de quase 50% em 2026 e deve registrar dois anos consecutivos de queda pela primeira vez na história O post Bitcoin hoje: BTC cai para US$ 45 mil e caminha para feito negativo inédito em 17 anos apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 22,
       "status": "pendente"
     },
     {
