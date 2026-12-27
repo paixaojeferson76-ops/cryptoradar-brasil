@@ -1,16 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-26T22:26:53.160Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE
-
-- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
-- [CoinDesk] Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE — https://coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge (2026-12-21T05:34:26.000Z)
-
-## Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month — https://coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month (2026-12-21T05:16:41.000Z)
+Gerada em 2026-12-27T06:35:49.773Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Bitcoin wallet provider Casa warns of phishing after customer data breach
 
@@ -107,11 +97,6 @@ Gerada em 2026-12-26T22:26:53.160Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [Livecoins] Banco Central aprova a aquisição da Data Rudder pela Núclea — https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea (2026-12-26T12:27:48.000Z)
 
-## Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate — https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate (2026-12-21T03:52:03.000Z)
-
 ## Bank cyber incidents double in Europe as ECB flags AI, crypto risks
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -152,3 +137,18 @@ Gerada em 2026-12-26T22:26:53.160Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Gemini expands prediction market business as crypto trading slows — https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows (2026-12-22T20:29:20.000Z)
+
+## Nomura’s crypto trading freeze sends staff to padel courts: Report
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Nomura’s crypto trading freeze sends staff to padel courts: Report — https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report (2026-12-22T19:45:13.000Z)
+
+## CoinDesk sale talk surfaces 3 years after Bullish takeover
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Cointelegraph] CoinDesk sale talk surfaces 3 years after Bullish takeover — https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover (2026-12-22T19:22:24.000Z)
+
+## Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [The Block] Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes — https://theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611 (2026-12-22T21:25:07.000Z)
