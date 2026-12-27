@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-27T13:59:37.735Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-27T22:40:04.690Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Bitcoin wallet provider Casa warns of phishing after customer data breach
 
@@ -102,21 +102,15 @@ Gerada em 2026-12-27T13:59:37.735Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
 - [Portal do Bitcoin] Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil — https://portaldobitcoin.uol.com.br/anbima-lanca-guia-para-combater-fraudes-e-manipulacao-de-precos-de-criptomoedas-no-brasil (2026-12-27T13:15:00.000Z)
 
+## Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
+- [The Block] Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever — https://theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880 (2026-12-27T21:20:35.000Z)
+
 ## Bank cyber incidents double in Europe as ECB flags AI, crypto risks
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Bank cyber incidents double in Europe as ECB flags AI, crypto risks — https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks (2026-12-21T23:08:15.000Z)
-
-## JPMorgan extends blockchain deposit services to Japanese lenders: Report
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [Cointelegraph] JPMorgan extends blockchain deposit services to Japanese lenders: Report — https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders (2026-12-21T20:38:35.000Z)
-
-## Former Bitcoin Core Dev Responds to Google’s Cryptography Warning
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2 (2026-12-21T23:46:24.000Z)
-- [Bitcoin Magazine] Former Bitcoin Core Dev Responds to Google’s Cryptography Warning — https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning (2026-12-21T22:00:12.000Z)
 
 ## VanEck targets fintechs, stablecoin firms with new tokenized money market fund
 
@@ -152,3 +146,8 @@ Gerada em 2026-12-27T13:59:37.735Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [Cointelegraph] CoinDesk sale talk surfaces 3 years after Bullish takeover — https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover (2026-12-22T19:22:24.000Z)
+
+## Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [The Block] Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes — https://theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611 (2026-12-22T21:25:07.000Z)

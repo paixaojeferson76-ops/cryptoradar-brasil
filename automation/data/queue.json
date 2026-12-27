@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:59:37.735Z",
+  "updatedAt": "2026-12-27T22:40:04.690Z",
   "stories": [
     {
       "id": "bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data",
@@ -672,6 +672,40 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year",
+      "headline": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "category": "mineracao",
+      "tags": [
+        "Bitcoin",
+        "mineração"
+      ],
+      "firstSeen": "2026-12-27T21:20:35.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+          "url": "https://theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+          "date": "2026-12-27T21:20:35.000Z",
+          "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
+      "status": "pendente"
+    },
+    {
       "id": "bank-cyber-incidents-double-in-europe-as-ecb-flags-ai-crypto-risks",
       "headline": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
       "category": "regulacao",
@@ -692,81 +726,6 @@
           "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
           "date": "2026-12-21T23:08:15.000Z",
           "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 38,
-      "status": "pendente"
-    },
-    {
-      "id": "jpmorgan-extends-blockchain-deposit-services-to-japanese-lenders",
-      "headline": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "category": "blockchain",
-      "tags": [],
-      "firstSeen": "2026-12-21T20:38:35.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-          "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
-          "date": "2026-12-21T20:38:35.000Z",
-          "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 38,
-      "status": "pendente"
-    },
-    {
-      "id": "former-bitcoin-core-dev-responds-to-google-s-cryptography-warning",
-      "headline": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T22:00:12.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-          "date": "2026-12-21T23:46:24.000Z",
-          "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green ."
-        },
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-          "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
-          "date": "2026-12-21T22:00:12.000Z",
-          "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green ."
         }
       ],
       "validation": {
@@ -1671,14 +1630,11 @@
       "status": "pendente"
     },
     {
-      "id": "sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to",
-      "headline": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "category": "mercado",
-      "tags": [
-        "regulação",
-        "SEC"
-      ],
-      "firstSeen": "2026-12-21T20:34:32.000Z",
+      "id": "how-to-talk-to-journalists-state-of-crypto",
+      "headline": "How to talk to journalists: State of Crypto",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-27T19:30:00.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -1690,10 +1646,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-          "url": "https://coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-          "date": "2026-12-21T20:34:32.000Z",
-          "summary": "The SEC's overhaul could make it easier for onchain markets to compete with traditional platforms."
+          "title": "How to talk to journalists: State of Crypto",
+          "url": "https://coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+          "date": "2026-12-27T19:30:00.000Z",
+          "summary": "Happy holidays! Let's do some media training."
         }
       ],
       "validation": {
@@ -1701,33 +1657,34 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
       "status": "pendente"
     },
     {
-      "id": "blackrock-vaneck-funds-rank-highest-in-solana-token-risk-assessment",
-      "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "category": "altcoins",
+      "id": "bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcash-s-fund",
+      "headline": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "category": "mercado",
       "tags": [
-        "tokenização",
-        "Solana"
+        "Bitcoin",
+        "Ethereum",
+        "ETFs"
       ],
-      "firstSeen": "2026-12-21T19:25:26.000Z",
+      "firstSeen": "2026-12-27T18:59:19.000Z",
       "publishers": [
-        "Cointelegraph"
+        "The Block"
       ],
       "official": false,
       "items": [
         {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
+          "feed": "theblock",
+          "publisher": "The Block",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-          "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
-          "date": "2026-12-21T19:25:26.000Z",
-          "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization."
+          "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+          "url": "https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+          "date": "2026-12-27T18:59:19.000Z",
+          "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week."
         }
       ],
       "validation": {
@@ -1735,40 +1692,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
-      "status": "pendente"
-    },
-    {
-      "id": "top-10-best-performing-crypto-assets-of-2026",
-      "headline": "Top 10 Best-Performing Crypto Assets of 2026",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T19:01:03.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Top 10 Best-Performing Crypto Assets of 2026",
-          "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-          "date": "2026-12-21T19:01:03.000Z",
-          "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 37,
+      "score": 38,
       "status": "pendente"
     },
     {
@@ -2646,167 +2570,6 @@
       "status": "pendente"
     },
     {
-      "id": "tom-lee-says-bitmine-is-done-buying-ether-after-amassing-5-of-its",
-      "headline": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-21T16:45:59.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-          "url": "https://coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-          "date": "2026-12-21T16:45:59.000Z",
-          "summary": "The Ethereum treasury's 76-week ether buying spree is over, Lee confirmed to CoinDesk."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
-      "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T17:42:56.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-          "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
-          "date": "2026-12-21T17:42:56.000Z",
-          "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "tac-bridge-suffers-3rd-security-breach-of-2026-as-token-plunges-88",
-      "headline": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-21T16:48:15.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-          "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
-          "date": "2026-12-21T16:48:15.000Z",
-          "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "arch-network-acquires-crypto-quant-trading-firm-velox-for-35-million",
-      "headline": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-21T17:05:02.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-          "url": "https://theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
-          "date": "2026-12-21T17:05:02.000Z",
-          "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "strategy-buys-1-500-btc-lifting-bitcoin-treasury-holdings-to-855-000",
-      "headline": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T15:57:35.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-          "url": "https://theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-          "date": "2026-12-21T15:57:35.000Z",
-          "summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of $75,340. The company also sold […]"
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
       "id": "early-ethereum-buyer-turns-31-600-into-155-million-moves-eth-after",
       "headline": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
       "category": "ethereum",
@@ -3306,29 +3069,28 @@
       "status": "pendente"
     },
     {
-      "id": "tom-lee-s-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "headline": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "category": "ethereum",
+      "id": "the-west-is-building-walls-build-your-plan-b-first",
+      "headline": "The West is building walls. Build your plan B first",
+      "category": "bitcoin",
       "tags": [
-        "Ethereum",
-        "regulação"
+        "Bitcoin"
       ],
-      "firstSeen": "2026-12-21T14:28:41.000Z",
+      "firstSeen": "2026-12-27T14:00:00.000Z",
       "publishers": [
-        "Decrypt"
+        "Cointelegraph"
       ],
       "official": false,
       "items": [
         {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-          "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-          "date": "2026-12-21T14:28:41.000Z",
-          "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
+          "title": "The West is building walls. Build your plan B first",
+          "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+          "date": "2026-12-27T14:00:00.000Z",
+          "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
         }
       ],
       "validation": {
@@ -3336,73 +3098,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "tom-lee-s-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months",
-      "headline": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-21T14:40:32.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-          "url": "https://theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-          "date": "2026-12-21T14:40:32.000Z",
-          "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
-      "status": "pendente"
-    },
-    {
-      "id": "moonpay-to-roll-out-stablecoin-linked-visa-debit-cards-in-january",
-      "headline": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-      "category": "altcoins",
-      "tags": [
-        "stablecoins"
-      ],
-      "firstSeen": "2026-12-21T14:00:00.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
-          "url": "https://theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-          "date": "2026-12-21T14:00:00.000Z",
-          "summary": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
+      "score": 36,
       "status": "pendente"
     },
     {
@@ -4243,138 +3939,6 @@
       "status": "pendente"
     },
     {
-      "id": "coinbase-cto-responds-to-bitcoin-ai-e-quantum-threats-rob-witoff",
-      "headline": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T21:00:24.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-          "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
-          "date": "2026-12-21T21:00:24.000Z",
-          "summary": "▶ Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff first appeared on Bitcoin Magazine and is written by Patrick Green ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "david-zell-anthropic-s-dangerous-power-games-risk-the-world",
-      "headline": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T20:18:06.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
-          "url": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
-          "date": "2026-12-21T20:18:06.000Z",
-          "summary": "▶ Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much power a few AI companies hold over the tools people rely on. This post David Zell: Anthropic’s Dangerous Power Games Risk the World first appeared on Bitcoin Magazine and is written by Patrick Green ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio",
-      "headline": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T19:34:18.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin",
-          "url": "https://livecoins.com.br/esposa-do-farao-dos-bitcoins-e-liberada-da-prisao-pela-justica-do-rio-em-decisao-tomada-em-menos-de-uma-hora-e-nao-precisa-entregar-saldo-de-bitcoin",
-          "date": "2026-12-21T19:34:18.000Z",
-          "summary": "Desembargador Marcello Granado afastou exigência de senhas de carteiras no plantão do TRF2 e substituiu prisão por domiciliar sem internet Fonte: Esposa do Faraó dos Bitcoins é liberada da prisão pela Justiça do Rio em decisão tomada em menos de uma hora e não precisa entregar saldo de bitcoin Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
-      "id": "satoshi-nakamoto-vai-movimentar-us-50-bilhoes-em-bitcoin-adam-back",
-      "headline": "Satoshi Nakamoto vai movimentar US$ 50 bilhões em Bitcoin? Adam Back acredita que sim",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T18:13:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Satoshi Nakamoto vai movimentar US$ 50 bilhões em Bitcoin? Adam Back acredita que sim",
-          "url": "https://portaldobitcoin.uol.com.br/satoshi-nakamoto-vai-movimentar-us-50-bilhoes-em-bitcoin-adam-back-acredita-que-sim",
-          "date": "2026-12-21T18:13:00.000Z",
-          "summary": "Declaração do criptógrafo apontado como possível criador do Bitcoin reacende especulações sobre o destino de 1,1 milhão de BTC O post Satoshi Nakamoto vai movimentar US$ 50 bilhões em Bitcoin? Adam Back acredita que sim apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 24,
-      "status": "pendente"
-    },
-    {
       "id": "bitcoin-hoje-btc-sobe-para-us-45-mil-mas-analistas-alertam-para-risco",
       "headline": "Bitcoin hoje: BTC sobe para US$ 45 mil, mas analistas alertam para risco de nova queda no Natal",
       "category": "bitcoin",
@@ -4742,178 +4306,13 @@
       "status": "pendente"
     },
     {
-      "id": "bitgo-btgo-publishes-post-quantum-roadmap-targets-100-coverage-of",
-      "headline": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+      "id": "deputado-propoe-pena-de-ate-10-anos-para-piramides-com-criptomoedas-e",
+      "headline": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
       "category": "bitcoin",
       "tags": [
         "Bitcoin"
       ],
-      "firstSeen": "2026-12-21T17:51:41.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-          "url": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-          "date": "2026-12-21T17:51:41.000Z",
-          "summary": "Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage. This post BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "bitwise-says-quantum-progress-lifts-odds-of-bitcoin-upgrade-in-2027",
-      "headline": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T15:45:00.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-          "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-          "date": "2026-12-21T15:45:00.000Z",
-          "summary": "Bitcoin Magazine Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% Bitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of 2027 reached a record 60% as of Sunday, up from about one in three the week before. This post Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "strive-asst-buys-40-bitcoin-for-1-8-million-lifting-holdings-to-44",
-      "headline": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T14:55:00.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-          "url": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
-          "date": "2026-12-21T14:55:00.000Z",
-          "summary": "Bitcoin Magazine Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC Strive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between Dec. 12 and Dec. 18, lifting its holdings to 44,350 BTC, which it valued at $2.04 billion. This post Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-price-falls-below-45-000-as-weekend-rally-fades",
-      "headline": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T14:33:30.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
-          "date": "2026-12-21T14:33:30.000Z",
-          "summary": "Bitcoin Magazine Bitcoin Price Falls Below $45,000 as Weekend Rally Fades The bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday night and Monday morning. Bitcoin price traded near $45,100 at 9:23 a.m. ET, down about 2.7% from […] This post Bitcoin Price Falls Below $45,000 as Weekend Rally Fades first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "strategy-mstr-buys-1-500-bitcoin-at-45-551-tripling-last-week-s",
-      "headline": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T14:29:54.000Z",
-      "publishers": [
-        "Bitcoin Magazine"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "bitcoinmagazine",
-          "publisher": "Bitcoin Magazine",
-          "type": "media",
-          "weight": 1,
-          "lang": "en",
-          "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
-          "url": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
-          "date": "2026-12-21T14:29:54.000Z",
-          "summary": "Bitcoin Magazine Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase Strategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC it bought in each of the prior two weeks while spending $328.3 million to buy back shares of its STRC preferred stock. The […] This post Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "exportacoes-avancam-mas-credito-restrito-e-margens-menores-pressionam",
-      "headline": "Exportações avançam, mas crédito restrito e margens menores pressionam o agronegócio em 2027",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T16:41:55.000Z",
+      "firstSeen": "2026-12-27T15:55:14.000Z",
       "publishers": [
         "Livecoins"
       ],
@@ -4925,10 +4324,10 @@
           "type": "media",
           "weight": 1,
           "lang": "pt",
-          "title": "Exportações avançam, mas crédito restrito e margens menores pressionam o agronegócio em 2027",
-          "url": "https://livecoins.com.br/exportacoes-avancam-mas-credito-restrito-e-margens-menores-pressionam-o-agronegocio-em-2027",
-          "date": "2026-12-21T16:41:55.000Z",
-          "summary": "Com inadimplência rural em alta e transição tributária em curso, empresas do setor precisam revisar fluxo de caixa, dívidas, custos e processos fiscais para proteger a rentabilidade Fonte: Exportações avançam, mas crédito restrito e margens menores pressionam o agronegócio em 2027 Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+          "title": "Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios",
+          "url": "https://livecoins.com.br/deputado-propoe-pena-de-ate-10-anos-para-piramides-com-criptomoedas-e-multa-a-corretoras-que-atrasarem-bloqueios",
+          "date": "2026-12-27T15:55:14.000Z",
+          "summary": "Proposta pune divulgadores e influenciadores com até oito anos de prisão e permite venda antecipada de criptomoedas por volatilidade Fonte: Deputado propõe pena de até 10 anos para pirâmides com criptomoedas e multa a corretoras que atrasarem bloqueios Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -4936,73 +4335,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "criptomoeda-ondo-despenca-18-apos-mae-de-fundador-morto-vencer",
-      "headline": "Criptomoeda ONDO despenca 18% após mãe de fundador morto vencer disputa judicial por controle da empresa",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T16:02:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Criptomoeda ONDO despenca 18% após mãe de fundador morto vencer disputa judicial por controle da empresa",
-          "url": "https://portaldobitcoin.uol.com.br/criptomoeda-ondo-despenca-18-apos-mae-de-fundador-morto-vencer-disputa-judicial-por-controle-da-empresa",
-          "date": "2026-12-21T16:02:00.000Z",
-          "summary": "Fundador da Ondo Finance morreu aos 32 anos sem deixar testamento e com uma fortuna estimada em US$ 1,1 bilhão O post Criptomoeda ONDO despenca 18% após mãe de fundador morto vencer disputa judicial por controle da empresa apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
-      "status": "pendente"
-    },
-    {
-      "id": "strategy-triplica-compras-de-bitcoin-e-investe-us-68-milhoes-mesmo",
-      "headline": "Strategy triplica compras de Bitcoin e investe US$ 68 milhões mesmo com prejuízo de US$ 26 bilhões",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-21T14:57:00.000Z",
-      "publishers": [
-        "Portal do Bitcoin"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "portaldobitcoin",
-          "publisher": "Portal do Bitcoin",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Strategy triplica compras de Bitcoin e investe US$ 68 milhões mesmo com prejuízo de US$ 26 bilhões",
-          "url": "https://portaldobitcoin.uol.com.br/strategy-triplica-compras-de-bitcoin-e-investe-us-68-milhoes-mesmo-com-prejuizo-de-us-26-bilhoes",
-          "date": "2026-12-21T14:57:00.000Z",
-          "summary": "Empresa de Michael Saylor chega à marca de 855 mil bitcoins em caixa após acelerar aquisições às vésperas do Natal O post Strategy triplica compras de Bitcoin e investe US$ 68 milhões mesmo com prejuízo de US$ 26 bilhões apareceu primeiro em Portal do Bitcoin ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 23,
+      "score": 24,
       "status": "pendente"
     },
     {
@@ -5607,6 +4940,107 @@
       },
       "score": 21,
       "status": "pendente"
+    },
+    {
+      "id": "the-10b-question-where-is-crypto-safe-after-2026",
+      "headline": "The $10B question: Where is crypto safe after 2026?",
+      "category": "seguranca",
+      "tags": [],
+      "firstSeen": "2026-12-27T18:00:00.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The $10B question: Where is crypto safe after 2026?",
+          "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+          "date": "2026-12-27T18:00:00.000Z",
+          "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "parece rumor/especulação"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "the-year-in-gaming-2026-ai-changes-the-game",
+      "headline": "The Year in Gaming 2026: AI Changes the Game",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2026-12-27T18:01:03.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The Year in Gaming 2026: AI Changes the Game",
+          "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+          "date": "2026-12-27T18:01:03.000Z",
+          "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "the-year-in-prediction-markets-2026-insider-trading-rumbles",
+      "headline": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "category": "regulacao",
+      "tags": [
+        "regulação"
+      ],
+      "firstSeen": "2026-12-27T15:01:03.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+          "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+          "date": "2026-12-27T15:01:03.000Z",
+          "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
     }
   ]
 }
