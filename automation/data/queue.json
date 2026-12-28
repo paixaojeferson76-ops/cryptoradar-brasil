@@ -1,39 +1,6 @@
 {
-  "updatedAt": "2026-12-27T22:40:04.690Z",
+  "updatedAt": "2026-12-28T07:25:34.484Z",
   "stories": [
-    {
-      "id": "bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data",
-      "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "category": "seguranca",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-22T00:25:54.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-          "date": "2026-12-22T00:25:54.000Z",
-          "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
     {
       "id": "kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital",
       "headline": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
@@ -706,26 +673,28 @@
       "status": "pendente"
     },
     {
-      "id": "bank-cyber-incidents-double-in-europe-as-ecb-flags-ai-crypto-risks",
-      "headline": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-21T23:08:15.000Z",
+      "id": "trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one",
+      "headline": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-28T07:07:51.000Z",
       "publishers": [
-        "Cointelegraph"
+        "CoinDesk"
       ],
       "official": false,
       "items": [
         {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-          "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
-          "date": "2026-12-21T23:08:15.000Z",
-          "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority."
+          "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+          "url": "https://coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+          "date": "2026-12-28T07:07:51.000Z",
+          "summary": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight."
         }
       ],
       "validation": {
@@ -733,7 +702,40 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 38,
+      "score": 39,
+      "status": "pendente"
+    },
+    {
+      "id": "mt-gox-moves-1-66-billion-worth-of-bitcoin-to-fresh-wallets-after-six",
+      "headline": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-28T07:01:42.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+          "url": "https://theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+          "date": "2026-12-28T07:01:42.000Z",
+          "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 39,
       "status": "pendente"
     },
     {
@@ -1696,6 +1698,141 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since",
+      "headline": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "category": "mineracao",
+      "tags": [
+        "Bitcoin",
+        "mineração"
+      ],
+      "firstSeen": "2026-12-28T05:08:50.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+          "url": "https://coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+          "date": "2026-12-28T05:08:50.000Z",
+          "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-slips-under-48-500-as-trump-clears-way-for-china-chip-curbs",
+      "headline": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin",
+        "regulação",
+        "XRP"
+      ],
+      "firstSeen": "2026-12-28T04:04:25.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+          "url": "https://coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+          "date": "2026-12-28T04:04:25.000Z",
+          "summary": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+      "headline": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "category": "seguranca",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2026-12-28T04:50:19.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+          "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+          "date": "2026-12-28T04:50:19.000Z",
+          "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-slips-to-48-5k-as-christmas-rally-loses-steam-again",
+      "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-28T03:28:24.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam",
+          "date": "2026-12-28T03:28:24.000Z",
+          "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
       "id": "binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was",
       "headline": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
       "category": "bitcoin",
@@ -2570,62 +2707,30 @@
       "status": "pendente"
     },
     {
-      "id": "early-ethereum-buyer-turns-31-600-into-155-million-moves-eth-after",
-      "headline": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-22T05:28:05.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-          "url": "https://coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-          "date": "2026-12-22T05:28:05.000Z",
-          "summary": "The investor bought 102,000 ETH in Ethereum's 2014 crowdsale and has now distributed nearly the entire holding across twenty fresh addresses, with no indication of a sale yet."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "bitcoin-stalls-near-45-500-as-asian-chip-stocks-slide-on-new-china",
-      "headline": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "category": "bitcoin",
+      "id": "coinbase-s-christmas-exploit-bitcoin-s-santa-rally-hodler-s-digest",
+      "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "category": "seguranca",
       "tags": [
         "Bitcoin",
-        "regulação"
+        "Ethereum",
+        "segurança"
       ],
-      "firstSeen": "2026-12-22T05:21:53.000Z",
+      "firstSeen": "2026-12-28T01:41:23.000Z",
       "publishers": [
-        "CoinDesk"
+        "Cointelegraph"
       ],
       "official": false,
       "items": [
         {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-          "url": "https://coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-          "date": "2026-12-22T05:21:53.000Z",
-          "summary": "Bitcoin barely moved over 24 hours while a gauge of Asian semiconductor shares fell 3% after U.S. lawmakers passed tougher limits on China's access to AI chips. ZEC was the outlier among major tokens with a 7% drop."
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+          "date": "2026-12-28T01:41:23.000Z",
+          "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
         }
       ],
       "validation": {
@@ -2633,7 +2738,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 36,
+      "score": 37,
       "status": "pendente"
     },
     {
@@ -3099,40 +3204,6 @@
         "reasons": []
       },
       "score": 36,
-      "status": "pendente"
-    },
-    {
-      "id": "strategy-s-saylor-warns-against-rushing-bitcoin-s-quantum-upgrade",
-      "headline": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-      "category": "ethereum",
-      "tags": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-22T04:45:00.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-          "url": "https://theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-          "date": "2026-12-22T04:45:00.000Z",
-          "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 35,
       "status": "pendente"
     },
     {
@@ -3928,6 +3999,39 @@
           "url": "https://livecoins.com.br/anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos-virtuais",
           "date": "2026-12-27T13:35:04.000Z",
           "summary": "Documento orienta prestadoras de serviços na identificação de práticas como pump and dump, wash trading e uso de informação privilegiada Fonte: Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 25,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-17-8-e-pico-de",
+      "headline": "Bitcoin tem pior dezembro em três anos com queda de 17,8% e pico de vendas de US$ 137,9 bilhões",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2026-12-28T06:45:12.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Bitcoin tem pior dezembro em três anos com queda de 17,8% e pico de vendas de US$ 137,9 bilhões",
+          "url": "https://livecoins.com.br/bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-178-e-pico-de-vendas-de-us-1379-bilhoes",
+          "date": "2026-12-28T06:45:12.000Z",
+          "summary": "Após mínima de US$ 43 mil em 6 de dezembro, reação de 14,6% não evitou distância de 47,6% frente ao fechamento do fim de 2024 Fonte: Bitcoin tem pior dezembro em três anos com queda de 17,8% e pico de vendas de US$ 137,9 bilhões Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
         }
       ],
       "validation": {
@@ -4909,6 +5013,40 @@
       "status": "pendente"
     },
     {
+      "id": "de-alta-de-1-706-a-ameaca-quantica-as-criptomoedas-que-se-destacaram",
+      "headline": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin",
+        "DeFi"
+      ],
+      "firstSeen": "2026-12-27T17:44:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
+          "url": "https://portaldobitcoin.uol.com.br/de-alta-de-1-706-a-ameaca-quantica-as-criptomoedas-que-se-destacaram-em-2026",
+          "date": "2026-12-27T17:44:00.000Z",
+          "summary": "Enquanto o Bitcoin perdeu quase metade do valor, projetos ligados à IA, privacidade e DeFi conseguiram chamar a atenção O post De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026 apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 22,
+      "status": "pendente"
+    },
+    {
       "id": "matt-crosby-s-bitcoin-2027-macro-outlook-new-all-time-high-on-the",
       "headline": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
       "category": "mercado",
@@ -4942,59 +5080,28 @@
       "status": "pendente"
     },
     {
-      "id": "the-10b-question-where-is-crypto-safe-after-2026",
-      "headline": "The $10B question: Where is crypto safe after 2026?",
-      "category": "seguranca",
-      "tags": [],
-      "firstSeen": "2026-12-27T18:00:00.000Z",
+      "id": "it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "headline": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "category": "altcoins",
+      "tags": [
+        "XRP"
+      ],
+      "firstSeen": "2026-12-28T05:31:28.000Z",
       "publishers": [
-        "Cointelegraph"
+        "CoinDesk"
       ],
       "official": false,
       "items": [
         {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "The $10B question: Where is crypto safe after 2026?",
-          "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-          "date": "2026-12-27T18:00:00.000Z",
-          "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "the-year-in-gaming-2026-ai-changes-the-game",
-      "headline": "The Year in Gaming 2026: AI Changes the Game",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-27T18:01:03.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "The Year in Gaming 2026: AI Changes the Game",
-          "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-          "date": "2026-12-27T18:01:03.000Z",
-          "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't."
+          "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+          "url": "https://coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+          "date": "2026-12-28T05:31:28.000Z",
+          "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
         }
       ],
       "validation": {
@@ -5008,28 +5115,26 @@
       "status": "descartada"
     },
     {
-      "id": "the-year-in-prediction-markets-2026-insider-trading-rumbles",
-      "headline": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "category": "regulacao",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2026-12-27T15:01:03.000Z",
+      "id": "israeli-officer-indicted-for-iran-strike-polymarket-bets-also-wagered",
+      "headline": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "category": "mercado",
+      "tags": [],
+      "firstSeen": "2026-12-28T02:09:09.000Z",
       "publishers": [
-        "Decrypt"
+        "The Block"
       ],
       "official": false,
       "items": [
         {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
+          "feed": "theblock",
+          "publisher": "The Block",
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-          "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-          "date": "2026-12-27T15:01:03.000Z",
-          "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
+          "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+          "url": "https://theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+          "date": "2026-12-28T02:09:09.000Z",
+          "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors."
         }
       ],
       "validation": {

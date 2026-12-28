@@ -1,11 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2026-12-27T22:40:04.690Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Bitcoin wallet provider Casa warns of phishing after customer data breach
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Bitcoin wallet provider Casa warns of phishing after customer data breach — https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach (2026-12-22T00:25:54.000Z)
+Gerada em 2026-12-28T07:25:34.484Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform
 
@@ -107,10 +102,15 @@ Gerada em 2026-12-27T22:40:04.690Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
 - [The Block] Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever — https://theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880 (2026-12-27T21:20:35.000Z)
 
-## Bank cyber incidents double in Europe as ECB flags AI, crypto risks
+## Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Bank cyber incidents double in Europe as ECB flags AI, crypto risks — https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks (2026-12-21T23:08:15.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [CoinDesk] Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought — https://coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought (2026-12-28T07:07:51.000Z)
+
+## Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [The Block] Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause — https://theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896 (2026-12-28T07:01:42.000Z)
 
 ## VanEck targets fintechs, stablecoin firms with new tokenized money market fund
 
