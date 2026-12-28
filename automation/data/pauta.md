@@ -1,26 +1,18 @@
 # Pauta de notícias
 
-Gerada em 2026-12-28T07:25:34.484Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-28T23:00:02.385Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform
+## Vietnam grants first crypto exchange license to SCEX
 
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 39
-- [CoinDesk] Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform — https://coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform (2026-12-22T13:42:49.000Z)
+- Categoria sugerida: mercado | Confiança: media | Pontos: 71
+- [Cointelegraph] Vietnam grants first crypto exchange license to SCEX — https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex (2026-12-28T13:48:41.000Z)
+- [The Block] Vietnam grants SCEX its first crypto exchange license as regulated market takes shape — https://theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936 (2026-12-28T18:45:16.000Z)
 
-## Bitcoin’s quantum dilemma could split the network in two, Shaulov says
+## Nomura agrees to sell crypto subsidiary Laser Digital to Marex
 
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Bitcoin’s quantum dilemma could split the network in two, Shaulov says — https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov (2026-12-22T13:00:00.000Z)
-
-## Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Decrypt] Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules — https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules (2026-12-22T12:56:57.000Z)
-
-## Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades — https://coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades (2026-12-22T22:04:29.000Z)
+- Categoria sugerida: mercado | Confiança: media | Pontos: 68
+- [Cointelegraph] Nomura agrees to sell crypto subsidiary Laser Digital to Marex — https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027 (2026-12-28T11:39:47.000Z)
+- [The Block] Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability — https://theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905 (2026-12-28T09:45:58.000Z)
 
 ## Crypto exchange Paribu halts withdrawals after hot wallet incident
 
@@ -112,42 +104,52 @@ Gerada em 2026-12-28T07:25:34.484Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [The Block] Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause — https://theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896 (2026-12-28T07:01:42.000Z)
 
-## VanEck targets fintechs, stablecoin firms with new tokenized money market fund
+## Bitget Wallet denies breach after discovery of fake AI agent tools
 
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [CoinDesk] VanEck targets fintechs, stablecoin firms with new tokenized money market fund — https://coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund (2026-12-22T12:23:21.000Z)
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Bitget Wallet denies breach after discovery of fake AI agent tools — https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools (2026-12-28T21:14:45.000Z)
 
-## BitGo wins $100 million in lawsuit against Galaxy Digital
+## Google Moves to Stop Gemini From Helping Users Break Encryption
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] BitGo wins $100 million in lawsuit against Galaxy Digital — https://coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital (2026-12-22T11:55:12.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Decrypt] Google Moves to Stop Gemini From Helping Users Break Encryption — https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption (2026-12-28T22:12:01.000Z)
 
-## Russia passes bill with up to 5 years in prison for illegal crypto mining
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Russia passes bill with up to 5 years in prison for illegal crypto mining — https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining (2026-12-22T12:21:50.000Z)
-
-## South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin
+## Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin — https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc (2026-12-22T11:40:44.000Z)
+- [CoinDesk] Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears — https://coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears (2026-12-23T11:05:30.000Z)
 
-## Gemini expands prediction market business as crypto trading slows
+## Ethereum devs back PQ Orbit for post-quantum consensus upgrade
 
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Gemini expands prediction market business as crypto trading slows — https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows (2026-12-22T20:29:20.000Z)
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Ethereum devs back PQ Orbit for post-quantum consensus upgrade — https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade (2026-12-23T12:30:44.000Z)
 
-## Nomura’s crypto trading freeze sends staff to padel courts: Report
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Nomura’s crypto trading freeze sends staff to padel courts: Report — https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report (2026-12-22T19:45:13.000Z)
-
-## CoinDesk sale talk surfaces 3 years after Bullish takeover
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [Cointelegraph] CoinDesk sale talk surfaces 3 years after Bullish takeover — https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover (2026-12-22T19:22:24.000Z)
-
-## Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes
+## How to survive a merry little crypto interrogation this Christmas
 
 - Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [The Block] Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes — https://theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611 (2026-12-22T21:25:07.000Z)
+- [Cointelegraph] How to survive a merry little crypto interrogation this Christmas — https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas (2026-12-23T11:00:00.000Z)
+
+## French working group wants Paris to become a tokenized stock hub by 2030
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [Cointelegraph] French working group wants Paris to become a tokenized stock hub by 2030 — https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group (2026-12-23T10:44:56.000Z)
+
+## Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Decrypt] Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts — https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts (2026-12-23T10:43:50.000Z)
+
+## The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Decrypt] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats — https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats (2026-12-23T21:01:03.000Z)
+
+## The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [Decrypt] The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors — https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors (2026-12-23T20:01:02.000Z)
+
+## Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs — https://theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655 (2026-12-23T21:12:47.000Z)
