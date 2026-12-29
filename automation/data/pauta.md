@@ -1,23 +1,12 @@
 # Pauta de notícias
 
-Gerada em 2026-12-28T23:00:02.385Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-29T07:41:38.262Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Vietnam grants first crypto exchange license to SCEX
 
 - Categoria sugerida: mercado | Confiança: media | Pontos: 71
 - [Cointelegraph] Vietnam grants first crypto exchange license to SCEX — https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex (2026-12-28T13:48:41.000Z)
 - [The Block] Vietnam grants SCEX its first crypto exchange license as regulated market takes shape — https://theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936 (2026-12-28T18:45:16.000Z)
-
-## Nomura agrees to sell crypto subsidiary Laser Digital to Marex
-
-- Categoria sugerida: mercado | Confiança: media | Pontos: 68
-- [Cointelegraph] Nomura agrees to sell crypto subsidiary Laser Digital to Marex — https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027 (2026-12-28T11:39:47.000Z)
-- [The Block] Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability — https://theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905 (2026-12-28T09:45:58.000Z)
-
-## Crypto exchange Paribu halts withdrawals after hot wallet incident
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Crypto exchange Paribu halts withdrawals after hot wallet incident — https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident (2026-12-22T23:02:28.000Z)
 
 ## Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados
 
@@ -114,6 +103,11 @@ Gerada em 2026-12-28T23:00:02.385Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
 - [Decrypt] Google Moves to Stop Gemini From Helping Users Break Encryption — https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption (2026-12-28T22:12:01.000Z)
 
+## Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
+- [CoinDesk] Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins — https://coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins (2026-12-29T07:05:23.000Z)
+
 ## Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -153,3 +147,8 @@ Gerada em 2026-12-28T23:00:02.385Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [The Block] Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs — https://theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655 (2026-12-23T21:12:47.000Z)
+
+## SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation — https://theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028 (2026-12-23T19:31:02.000Z)
