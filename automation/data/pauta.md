@@ -1,17 +1,22 @@
 # Pauta de notícias
 
-Gerada em 2026-12-29T07:41:38.262Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-29T20:29:13.865Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
-## Vietnam grants first crypto exchange license to SCEX
+## Kazakhstan starts adding locally mined bitcoin to state crypto reserve
 
-- Categoria sugerida: mercado | Confiança: media | Pontos: 71
-- [Cointelegraph] Vietnam grants first crypto exchange license to SCEX — https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex (2026-12-28T13:48:41.000Z)
-- [The Block] Vietnam grants SCEX its first crypto exchange license as regulated market takes shape — https://theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936 (2026-12-28T18:45:16.000Z)
+- Categoria sugerida: bitcoin | Confiança: media | Pontos: 72
+- [CoinDesk] Kazakhstan starts adding locally mined bitcoin to state crypto reserve — https://coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve (2026-12-29T12:58:52.000Z)
+- [Cointelegraph] Kazakhstan adds mined Bitcoin to crypto reserve, minister says — https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve (2026-12-29T12:11:54.000Z)
 
-## Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados
+## Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Portal do Bitcoin] Banco Central e CVM vão atuar juntos na regulação de criptomoedas e ativos tokenizados — https://portaldobitcoin.uol.com.br/banco-central-e-cvm-vao-atuar-juntos-na-regulacao-de-criptomoedas-e-ativos-tokenizados (2026-12-23T13:53:00.000Z)
+- Categoria sugerida: ethereum | Confiança: alta | Pontos: 59
+- [Ethereum Foundation Blog] Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings — https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727 (2026-12-29T00:00:00.000Z)
+
+## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 52
+- [Cointelegraph] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack (2026-12-29T17:41:49.000Z)
 
 ## From CZ to Crypto Mom: 10 standout interviews from The Block in 2026
 
@@ -108,47 +113,42 @@ Gerada em 2026-12-29T07:41:38.262Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
 - [CoinDesk] Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins — https://coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins (2026-12-29T07:05:23.000Z)
 
-## Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears
+## Argentina rules out crypto payments for citizenship amid economic recession
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears — https://coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears (2026-12-23T11:05:30.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Argentina rules out crypto payments for citizenship amid economic recession — https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession (2026-12-29T19:07:10.000Z)
 
-## Ethereum devs back PQ Orbit for post-quantum consensus upgrade
+## One of the World's Top Bitcoin Mining Nations Is Now Mining for the State
 
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Ethereum devs back PQ Orbit for post-quantum consensus upgrade — https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade (2026-12-23T12:30:44.000Z)
-
-## How to survive a merry little crypto interrogation this Christmas
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Cointelegraph] How to survive a merry little crypto interrogation this Christmas — https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas (2026-12-23T11:00:00.000Z)
-
-## French working group wants Paris to become a tokenized stock hub by 2030
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [Cointelegraph] French working group wants Paris to become a tokenized stock hub by 2030 — https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group (2026-12-23T10:44:56.000Z)
-
-## Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts — https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts (2026-12-23T10:43:50.000Z)
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
+- [Decrypt] One of the World's Top Bitcoin Mining Nations Is Now Mining for the State — https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve (2026-12-29T19:16:03.000Z)
 
 ## The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats
 
 - Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
 - [Decrypt] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats — https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats (2026-12-23T21:01:03.000Z)
 
-## The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
-- [Decrypt] The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors — https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors (2026-12-23T20:01:02.000Z)
-
 ## Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [The Block] Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs — https://theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655 (2026-12-23T21:12:47.000Z)
 
-## SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation
+## Over 70% of surveyed Korean banks, brokers eye stablecoin deals
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [The Block] SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation — https://theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028 (2026-12-23T19:31:02.000Z)
+- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Over 70% of surveyed Korean banks, brokers eye stablecoin deals — https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals (2026-12-24T04:27:05.000Z)
+
+## Singapore police, Tether recover $3.8M in stolen crypto in 6 hours
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Singapore police, Tether recover $3.8M in stolen crypto in 6 hours — https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours (2026-12-24T02:53:07.000Z)
+
+## Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks — https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks (2026-12-24T16:26:00.000Z)
+
+## One Token Is a Third of Tokenized Commodities
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [The Block] One Token Is a Third of Tokenized Commodities — https://theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598 (2026-12-24T17:00:00.000Z)
