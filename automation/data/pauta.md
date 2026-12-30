@@ -1,42 +1,11 @@
 # Pauta de notícias
 
-Gerada em 2026-12-29T20:29:13.865Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## Kazakhstan starts adding locally mined bitcoin to state crypto reserve
-
-- Categoria sugerida: bitcoin | Confiança: media | Pontos: 72
-- [CoinDesk] Kazakhstan starts adding locally mined bitcoin to state crypto reserve — https://coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve (2026-12-29T12:58:52.000Z)
-- [Cointelegraph] Kazakhstan adds mined Bitcoin to crypto reserve, minister says — https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve (2026-12-29T12:11:54.000Z)
-
-## Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings
-
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 59
-- [Ethereum Foundation Blog] Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings — https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727 (2026-12-29T00:00:00.000Z)
+Gerada em 2026-12-30T07:19:15.042Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 52
 - [Cointelegraph] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack (2026-12-29T17:41:49.000Z)
-
-## From CZ to Crypto Mom: 10 standout interviews from The Block in 2026
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [The Block] From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 — https://theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017 (2026-12-23T23:31:02.000Z)
-
-## Experimental crypto projects are ditching decimals to let miners train AI
-
-- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
-- [CoinDesk] Experimental crypto projects are ditching decimals to let miners train AI — https://coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai (2026-12-24T06:12:18.000Z)
-
-## A proposed bitcoin quantum fix could take more than 1% of small balances in fees
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] A proposed bitcoin quantum fix could take more than 1% of small balances in fees — https://coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees (2026-12-24T05:59:43.000Z)
-
-## SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid
-
-- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 39
-- [CoinDesk] SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid — https://coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid (2026-12-24T05:28:15.000Z)
 
 ## Butter Network urges users to revoke token approvals as exploit losses top $3 million
 
@@ -123,25 +92,15 @@ Gerada em 2026-12-29T20:29:13.865Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
 - [Decrypt] One of the World's Top Bitcoin Mining Nations Is Now Mining for the State — https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve (2026-12-29T19:16:03.000Z)
 
-## The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats
+## India names CoinSwitch in $5 billion crypto foreign exchange investigation
 
-- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
-- [Decrypt] The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats — https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats (2026-12-23T21:01:03.000Z)
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
+- [CoinDesk] India names CoinSwitch in $5 billion crypto foreign exchange investigation — https://coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation (2026-12-30T06:01:00.000Z)
 
-## Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs
+## Here's how bitcoin and XRP bear markets keep getting deeper
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [The Block] Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs — https://theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655 (2026-12-23T21:12:47.000Z)
-
-## Over 70% of surveyed Korean banks, brokers eye stablecoin deals
-
-- Categoria sugerida: altcoins | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Over 70% of surveyed Korean banks, brokers eye stablecoin deals — https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals (2026-12-24T04:27:05.000Z)
-
-## Singapore police, Tether recover $3.8M in stolen crypto in 6 hours
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Singapore police, Tether recover $3.8M in stolen crypto in 6 hours — https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours (2026-12-24T02:53:07.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [CoinDesk] Here's how bitcoin and XRP bear markets keep getting deeper — https://coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse (2026-12-30T05:47:16.000Z)
 
 ## Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
 
@@ -152,3 +111,43 @@ Gerada em 2026-12-29T20:29:13.865Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
 - [The Block] One Token Is a Third of Tokenized Commodities — https://theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598 (2026-12-24T17:00:00.000Z)
+
+## Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company — https://coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company (2026-12-25T17:00:00.000Z)
+
+## It’s time to update the store-of-value definition in the age of AI and hacking
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [CoinDesk] It’s time to update the store-of-value definition in the age of AI and hacking — https://coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking (2026-12-25T15:00:00.000Z)
+
+## Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in — https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in (2026-12-25T16:04:58.000Z)
+
+## Crypto DATs in 2026: A year of reckoning and changing business models
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [The Block] Crypto DATs in 2026: A year of reckoning and changing business models — https://theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765 (2026-12-25T15:01:03.000Z)
+
+## North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ — https://theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856 (2026-12-26T19:09:56.000Z)
+
+## Bitcoin’s government adoption came with a hefty price tag in 2026
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bitcoin’s government adoption came with a hefty price tag in 2026 — https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026 (2026-12-27T12:00:00.000Z)
+
+## How to talk to journalists: State of Crypto
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] How to talk to journalists: State of Crypto — https://coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto (2026-12-27T19:30:00.000Z)
+
+## Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [The Block] Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown — https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874 (2026-12-27T18:59:19.000Z)
