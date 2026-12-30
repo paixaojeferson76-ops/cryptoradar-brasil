@@ -1,16 +1,17 @@
 # Pauta de notícias
 
-Gerada em 2026-12-30T07:19:15.042Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2026-12-30T19:55:17.909Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+
+## New York overhauls stablecoin rules ahead of GENIUS Act rollout
+
+- Categoria sugerida: altcoins | Confiança: media | Pontos: 76
+- [Cointelegraph] New York overhauls stablecoin rules ahead of GENIUS Act rollout — https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout (2026-12-30T19:38:27.000Z)
+- [The Block] New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout — https://theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052 (2026-12-30T17:22:18.000Z)
 
 ## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 52
 - [Cointelegraph] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack (2026-12-29T17:41:49.000Z)
-
-## Butter Network urges users to revoke token approvals as exploit losses top $3 million
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 39
-- [Cointelegraph] Butter Network urges users to revoke token approvals as exploit losses top $3 million — https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million (2026-12-24T17:31:54.000Z)
 
 ## China moves to ban building, selling and even storing bitcoin mining machines
 
@@ -102,15 +103,10 @@ Gerada em 2026-12-30T07:19:15.042Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
 - [CoinDesk] Here's how bitcoin and XRP bear markets keep getting deeper — https://coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse (2026-12-30T05:47:16.000Z)
 
-## Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks
+## Ethereum researcher claims AI advance that could weaken crypto wallet security
 
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks — https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks (2026-12-24T16:26:00.000Z)
-
-## One Token Is a Third of Tokenized Commodities
-
-- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
-- [The Block] One Token Is a Third of Tokenized Commodities — https://theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598 (2026-12-24T17:00:00.000Z)
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
+- [Cointelegraph] Ethereum researcher claims AI advance that could weaken crypto wallet security — https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography (2026-12-30T19:09:45.000Z)
 
 ## Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company
 
@@ -151,3 +147,8 @@ Gerada em 2026-12-30T07:19:15.042Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
 - [The Block] Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown — https://theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874 (2026-12-27T18:59:19.000Z)
+
+## Bitcoin mining difficulty heads for its first annual decline since its 2009 launch
+
+- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 38
+- [CoinDesk] Bitcoin mining difficulty heads for its first annual decline since its 2009 launch — https://coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch (2026-12-28T05:08:50.000Z)
