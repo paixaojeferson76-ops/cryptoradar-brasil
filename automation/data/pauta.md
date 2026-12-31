@@ -1,27 +1,11 @@
 # Pauta de notícias
 
-Gerada em 2026-12-30T19:55:17.909Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
-
-## New York overhauls stablecoin rules ahead of GENIUS Act rollout
-
-- Categoria sugerida: altcoins | Confiança: media | Pontos: 76
-- [Cointelegraph] New York overhauls stablecoin rules ahead of GENIUS Act rollout — https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout (2026-12-30T19:38:27.000Z)
-- [The Block] New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout — https://theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052 (2026-12-30T17:22:18.000Z)
+Gerada em 2026-12-31T07:23:48.669Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 52
 - [Cointelegraph] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack (2026-12-29T17:41:49.000Z)
-
-## China moves to ban building, selling and even storing bitcoin mining machines
-
-- Categoria sugerida: mineracao | Confiança: baixa | Pontos: 39
-- [CoinDesk] China moves to ban building, selling and even storing bitcoin mining machines — https://coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines (2026-12-25T06:45:19.000Z)
-
-## Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce — https://coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce (2026-12-25T06:12:21.000Z)
 
 ## The 10 Most-Hyped Crypto Projects of 2026
 
@@ -152,3 +136,18 @@ Gerada em 2026-12-30T19:55:17.909Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: mineracao | Confiança: baixa | Pontos: 38
 - [CoinDesk] Bitcoin mining difficulty heads for its first annual decline since its 2009 launch — https://coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch (2026-12-28T05:08:50.000Z)
+
+## Bitcoin slips under $48,500 as Trump clears way for China chip curbs
+
+- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 38
+- [CoinDesk] Bitcoin slips under $48,500 as Trump clears way for China chip curbs — https://coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs (2026-12-28T04:04:25.000Z)
+
+## No ‘Merry Christmas’ for crypto as holiday hacks hit record high
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [Cointelegraph] No ‘Merry Christmas’ for crypto as holiday hacks hit record high — https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high (2026-12-28T04:50:19.000Z)
+
+## Bitcoin slips to $48.5K as Christmas rally loses steam again
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Bitcoin slips to $48.5K as Christmas rally loses steam again — https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam (2026-12-28T03:28:24.000Z)
