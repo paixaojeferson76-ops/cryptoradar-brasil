@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:39:58.860Z",
+  "updatedAt": "2027-01-01T20:30:49.543Z",
   "stories": [
     {
       "id": "crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-6-7m",
@@ -34,140 +34,6 @@
         "reasons": []
       },
       "score": 52,
-      "status": "pendente"
-    },
-    {
-      "id": "0x00-validators-are-going-away-starting-with-heze",
-      "headline": "0x00 Validators Are Going Away, Starting with Heze",
-      "category": "ethereum",
-      "tags": [
-        "Ethereum"
-      ],
-      "firstSeen": "2026-12-31T00:00:00.000Z",
-      "publishers": [
-        "Ethereum Foundation Blog"
-      ],
-      "official": true,
-      "items": [
-        {
-          "feed": "ethereum-blog",
-          "publisher": "Ethereum Foundation Blog",
-          "type": "official",
-          "weight": 3,
-          "lang": "en",
-          "title": "0x00 Validators Are Going Away, Starting with Heze",
-          "url": "https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators",
-          "date": "2026-12-31T00:00:00.000Z",
-          "summary": "Ethereum is retiring 0x00 (BLS) withdrawal credentials. Starting with the Heze network upgrade on the consensus layer, expected in 2027, Ethereum will no longer create validators with 0x00 credentials. A deposit that tries to create one will be skipped, and the deposited ETH will not be recoverable. Existing 0x00 validators..."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "alta",
-        "reasons": []
-      },
-      "score": 51,
-      "status": "gerada",
-      "slug": "ethereum-vai-desativar-validadores-com-credenciais-antigas-na-atualizacao-heze"
-    },
-    {
-      "id": "ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper",
-      "headline": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "category": "bitcoin",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-26T12:30:00.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-          "url": "https://coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-          "date": "2026-12-26T12:30:00.000Z",
-          "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
-    {
-      "id": "eu-s-mica-crypto-register-shows-cracks-2-years-after-rollout",
-      "headline": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "category": "regulacao",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2026-12-26T12:00:00.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-          "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
-          "date": "2026-12-26T12:00:00.000Z",
-          "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
-      "status": "pendente"
-    },
-    {
-      "id": "banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea",
-      "headline": "Banco Central aprova a aquisição da Data Rudder pela Núclea",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "Banco Central"
-      ],
-      "firstSeen": "2026-12-26T12:27:48.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Banco Central aprova a aquisição da Data Rudder pela Núclea",
-          "url": "https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea",
-          "date": "2026-12-26T12:27:48.000Z",
-          "summary": "Operação reforça a estratégia da companhia em inteligência de dados e segurança digital para o mercado financeiro Fonte: Banco Central aprova a aquisição da Data Rudder pela Núclea Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 39,
       "status": "pendente"
     },
     {
@@ -570,15 +436,11 @@
       "status": "pendente"
     },
     {
-      "id": "north-korean-hackers-breached-two-binance-executives-computers-before",
-      "headline": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "category": "regulacao",
-      "tags": [
-        "Ethereum",
-        "stablecoins",
-        "segurança"
-      ],
-      "firstSeen": "2026-12-26T19:09:56.000Z",
+      "id": "how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear",
+      "headline": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "category": "mercado",
+      "tags": [],
+      "firstSeen": "2027-01-01T20:04:02.000Z",
       "publishers": [
         "The Block"
       ],
@@ -590,10 +452,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-          "url": "https://theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-          "date": "2026-12-26T19:09:56.000Z",
-          "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+          "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+          "url": "https://theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+          "date": "2027-01-01T20:04:02.000Z",
+          "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter."
         }
       ],
       "validation": {
@@ -601,7 +463,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 38,
+      "score": 39,
       "status": "pendente"
     },
     {
@@ -1583,13 +1445,11 @@
       "status": "pendente"
     },
     {
-      "id": "bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review",
-      "headline": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin"
-      ],
-      "firstSeen": "2026-12-26T17:30:00.000Z",
+      "id": "if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who",
+      "headline": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2027-01-01T16:13:16.000Z",
       "publishers": [
         "CoinDesk"
       ],
@@ -1601,10 +1461,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-          "url": "https://coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-          "date": "2026-12-26T17:30:00.000Z",
-          "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
+          "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+          "url": "https://coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+          "date": "2027-01-01T16:13:16.000Z",
+          "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period."
         }
       ],
       "validation": {
@@ -1612,18 +1472,15 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
       "status": "pendente"
     },
     {
-      "id": "us-crypto-regulation-the-year-in-review-and-what-s-at-stake-in-2027",
-      "headline": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "id": "where-crypto-s-biggest-predictions-went-wrong-in-2026",
+      "headline": "Where crypto’s biggest predictions went wrong in 2026",
       "category": "regulacao",
-      "tags": [
-        "stablecoins",
-        "regulação"
-      ],
-      "firstSeen": "2026-12-26T18:00:00.000Z",
+      "tags": [],
+      "firstSeen": "2027-01-01T17:13:39.000Z",
       "publishers": [
         "Cointelegraph"
       ],
@@ -1635,10 +1492,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-          "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-          "date": "2026-12-26T18:00:00.000Z",
-          "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+          "title": "Where crypto’s biggest predictions went wrong in 2026",
+          "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+          "date": "2027-01-01T17:13:39.000Z",
+          "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts."
         }
       ],
       "validation": {
@@ -1646,7 +1503,109 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 37,
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-mining-difficulty-posts-first-annual-decline-as-ai-reshapes",
+      "headline": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "category": "mineracao",
+      "tags": [
+        "Bitcoin",
+        "mineração"
+      ],
+      "firstSeen": "2027-01-01T16:14:13.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+          "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+          "date": "2027-01-01T16:14:13.000Z",
+          "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "satoshi-era-wallets-keep-waking-up-here-s-who-moved-their-bitcoin-in",
+      "headline": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin",
+        "segurança",
+        "mineração"
+      ],
+      "firstSeen": "2027-01-01T18:01:03.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+          "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+          "date": "2027-01-01T18:01:03.000Z",
+          "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
+      "status": "pendente"
+    },
+    {
+      "id": "new-year-new-congress-poised-to-crash-crypto-s-party-as-warren-waters",
+      "headline": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "category": "regulacao",
+      "tags": [
+        "regulação"
+      ],
+      "firstSeen": "2027-01-01T18:01:02.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+          "url": "https://theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+          "date": "2027-01-01T18:01:02.000Z",
+          "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 38,
       "status": "pendente"
     },
     {
@@ -2107,6 +2066,39 @@
           "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
           "date": "2026-12-31T02:14:05.000Z",
           "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
+      "id": "is-your-bitcoin-exposed-to-quantum-computers-here-s-how-to-check",
+      "headline": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2027-01-01T16:01:04.000Z",
+      "publishers": [
+        "Decrypt"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "decrypt",
+          "publisher": "Decrypt",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+          "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+          "date": "2027-01-01T16:01:04.000Z",
+          "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free."
         }
       ],
       "validation": {
@@ -2938,6 +2930,73 @@
           "url": "https://theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
           "date": "2026-12-31T22:32:13.000Z",
           "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "us-bitcoin-etfs-post-first-annual-net-outflows-as-investors-pull-7-3b",
+      "headline": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin",
+        "ETFs"
+      ],
+      "firstSeen": "2027-01-01T13:33:03.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+          "date": "2027-01-01T13:33:03.000Z",
+          "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "bitcoin-starts-2027-below-50k-as-economist-warns-of-familiar-risks",
+      "headline": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2027-01-01T12:20:41.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+          "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+          "date": "2027-01-01T12:20:41.000Z",
+          "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
         }
       ],
       "validation": {
@@ -4295,41 +4354,6 @@
       "status": "pendente"
     },
     {
-      "id": "coinbase-sofre-ataque-hacker-no-dia-de-natal-e-perde-mais-de-us-85",
-      "headline": "Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões",
-      "category": "seguranca",
-      "tags": [
-        "Bitcoin",
-        "Ethereum",
-        "segurança"
-      ],
-      "firstSeen": "2026-12-26T13:13:21.000Z",
-      "publishers": [
-        "Livecoins"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "livecoins",
-          "publisher": "Livecoins",
-          "type": "media",
-          "weight": 1,
-          "lang": "pt",
-          "title": "Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões",
-          "url": "https://livecoins.com.br/coinbase-sofre-ataque-hacker-no-dia-de-natal-e-perde-mais-de-us-85-milhoes",
-          "date": "2026-12-26T13:13:21.000Z",
-          "summary": "Dados da Lookonchain apontam saque de mais de US$ 86 milhões via 40 carteiras e conversão total para 42.454 ETH e 18,68 milhões de DAI Fonte: Coinbase sofre ataque hacker no dia de Natal e perde mais de US$ 85 milhões Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
-        }
-      ],
-      "validation": {
-        "ok": true,
-        "confidence": "baixa",
-        "reasons": []
-      },
-      "score": 25,
-      "status": "pendente"
-    },
-    {
       "id": "anbima-lanca-guia-para-prevencao-de-fraudes-no-mercado-de-ativos",
       "headline": "Anbima lança guia para prevenção de fraudes no mercado de ativos virtuais",
       "category": "seguranca",
@@ -4565,13 +4589,14 @@
       "status": "pendente"
     },
     {
-      "id": "criptomoedas-em-2027-o-que-muda-nos-impostos-e-nas-regras-para",
-      "headline": "Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores",
-      "category": "regulacao",
+      "id": "cazaquistao-passa-a-reter-parte-do-bitcoin-minerado-no-pais-para",
+      "headline": "Cazaquistão passa a reter parte do Bitcoin minerado no país para reserva estatal",
+      "category": "mineracao",
       "tags": [
-        "Bitcoin"
+        "Bitcoin",
+        "mineração"
       ],
-      "firstSeen": "2026-12-26T17:07:00.000Z",
+      "firstSeen": "2027-01-01T18:17:00.000Z",
       "publishers": [
         "Portal do Bitcoin"
       ],
@@ -4583,10 +4608,10 @@
           "type": "media",
           "weight": 1,
           "lang": "pt",
-          "title": "Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores",
-          "url": "https://portaldobitcoin.uol.com.br/criptomoedas-em-2027-o-que-muda-nos-impostos-e-nas-regras-para-investidores",
-          "date": "2026-12-26T17:07:00.000Z",
-          "summary": "Retenção por 24 horas, fiscalização da Receita Federal e mudanças nas corretoras podem alterar a tributação dos investimentos O post Criptomoedas em 2027: o que muda nos impostos e nas regras para investidores apareceu primeiro em Portal do Bitcoin ."
+          "title": "Cazaquistão passa a reter parte do Bitcoin minerado no país para reserva estatal",
+          "url": "https://portaldobitcoin.uol.com.br/cazaquistao-passa-a-reter-parte-do-bitcoin-minerado-no-pais-para-reserva-estatal",
+          "date": "2027-01-01T18:17:00.000Z",
+          "summary": "Sob o novo programa de “mineração estratégica” do Cazaquistão, data centers repassam 10% do Bitcoin minerado ao Estado O post Cazaquistão passa a reter parte do Bitcoin minerado no país para reserva estatal apareceu primeiro em Portal do Bitcoin ."
         }
       ],
       "validation": {
@@ -4594,7 +4619,7 @@
         "confidence": "baixa",
         "reasons": []
       },
-      "score": 24,
+      "score": 25,
       "status": "pendente"
     },
     {
@@ -5103,6 +5128,42 @@
       "status": "pendente"
     },
     {
+      "id": "21shares-encerra-seus-etfs-de-ethereum-solana-e-dogecoin",
+      "headline": "21Shares encerra seus ETFs de Ethereum, Solana e Dogecoin",
+      "category": "ethereum",
+      "tags": [
+        "Bitcoin",
+        "Ethereum",
+        "ETFs",
+        "Solana"
+      ],
+      "firstSeen": "2027-01-01T14:47:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "21Shares encerra seus ETFs de Ethereum, Solana e Dogecoin",
+          "url": "https://portaldobitcoin.uol.com.br/21shares-encerra-seus-etfs-de-ethereum-solana-e-dogecoin",
+          "date": "2027-01-01T14:47:00.000Z",
+          "summary": "A emissora suíça liquidará seus fundos de Dogecoin (TDOG), Ethereum Staking (TETH) e Solana Staking (TSOL) até o início de fevereiro O post 21Shares encerra seus ETFs de Ethereum, Solana e Dogecoin apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
       "id": "coinbase-coin-confirms-christmas-day-exploit-of-its-corporate-cash",
       "headline": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
       "category": "seguranca",
@@ -5570,6 +5631,73 @@
       "status": "pendente"
     },
     {
+      "id": "atualizacoes-do-ethereum-podem-travar-317-mil-eth-de-validadores",
+      "headline": "Atualizações do Ethereum podem travar 317 mil ETH de validadores antigos em preparo contra risco quântico",
+      "category": "ethereum",
+      "tags": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "firstSeen": "2027-01-01T13:04:10.000Z",
+      "publishers": [
+        "Livecoins"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "livecoins",
+          "publisher": "Livecoins",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Atualizações do Ethereum podem travar 317 mil ETH de validadores antigos em preparo contra risco quântico",
+          "url": "https://livecoins.com.br/atualizacoes-do-ethereum-podem-travar-317-mil-eth-de-validadores-antigos-em-preparo-contra-risco-quantico",
+          "date": "2027-01-01T13:04:10.000Z",
+          "summary": "Atualização Hegotá em 2027 encerra novos depósitos no formato 0x00, e o fork Izar vai travar saldos sem migração na troca para chaves pós-quânticas Fonte: Atualizações do Ethereum podem travar 317 mil ETH de validadores antigos em preparo contra risco quântico Veja mais notícias sobre Bitcoin. Siga o Livecoins no Facebook , Twitter , Instagram e YouTube ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
+      "id": "voce-deixaria-uma-ia-investir-seu-dinheiro-sem-pedir-permissao-1-em",
+      "headline": "Você deixaria uma IA investir seu dinheiro sem pedir permissão? 1 em cada 8 pessoas diz que sim",
+      "category": "bitcoin",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2027-01-01T12:45:00.000Z",
+      "publishers": [
+        "Portal do Bitcoin"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "portaldobitcoin",
+          "publisher": "Portal do Bitcoin",
+          "type": "media",
+          "weight": 1,
+          "lang": "pt",
+          "title": "Você deixaria uma IA investir seu dinheiro sem pedir permissão? 1 em cada 8 pessoas diz que sim",
+          "url": "https://portaldobitcoin.uol.com.br/voce-deixaria-uma-ia-investir-seu-dinheiro-sem-pedir-permissao-1-em-cada-8-pessoas-diz-que-sim",
+          "date": "2027-01-01T12:45:00.000Z",
+          "summary": "Uma pesquisa da Financial Conduct Authority mostra que alguns investidores estão prontos para transferir decisões de investimento para agentes de IA O post Você deixaria uma IA investir seu dinheiro sem pedir permissão? 1 em cada 8 pessoas diz que sim apareceu primeiro em Portal do Bitcoin ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 23,
+      "status": "pendente"
+    },
+    {
       "id": "de-alta-de-1-706-a-ameaca-quantica-as-criptomoedas-que-se-destacaram",
       "headline": "De alta de 1.706% à ameaça quântica: as criptomoedas que se destacaram em 2026",
       "category": "mercado",
@@ -5839,13 +5967,85 @@
       "status": "pendente"
     },
     {
-      "id": "a-serial-hacker-bittensor-attacker-s-wallets-linked-to-19-incidents",
-      "headline": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-      "category": "seguranca",
+      "id": "bitcoin-optech-newsletter-437",
+      "headline": "Bitcoin Optech Newsletter #437",
+      "category": "tecnologia",
       "tags": [
-        "segurança"
+        "Bitcoin",
+        "regulação"
       ],
-      "firstSeen": "2026-12-31T12:40:29.000Z",
+      "firstSeen": "2027-01-01T00:00:00.000Z",
+      "publishers": [
+        "Bitcoin Optech"
+      ],
+      "official": true,
+      "items": [
+        {
+          "feed": "bitcoin-optech",
+          "publisher": "Bitcoin Optech",
+          "type": "official",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin Optech Newsletter #437",
+          "url": "https://bitcoinops.org/en/newsletters/2027/01/01",
+          "date": "2027-01-01T00:00:00.000Z",
+          "summary": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a transaction and its witness are in a block. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "resumo/boletim, não é notícia"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "10-outrageous-forecasts-for-2027",
+      "headline": "10 outrageous forecasts for 2027",
+      "category": "bitcoin",
+      "tags": [],
+      "firstSeen": "2027-01-01T15:46:53.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "10 outrageous forecasts for 2027",
+          "url": "https://coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+          "date": "2027-01-01T15:46:53.000Z",
+          "summary": "CoinDesk’s Omkar Goldbole offers ten outrageous scenarios meant to test the consensus for this year."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "fora do tema cripto"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "here-s-what-happened-in-crypto-today",
+      "headline": "Here’s what happened in crypto today",
+      "category": "regulacao",
+      "tags": [
+        "Bitcoin",
+        "regulação",
+        "DeFi",
+        "Brasil"
+      ],
+      "firstSeen": "2027-01-01T13:31:03.000Z",
       "publishers": [
         "Cointelegraph"
       ],
@@ -5857,10 +6057,45 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-          "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
-          "date": "2026-12-31T12:40:29.000Z",
-          "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks."
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+          "date": "2027-01-01T13:31:03.000Z",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+        }
+      ],
+      "validation": {
+        "ok": false,
+        "confidence": "baixa",
+        "reasons": [
+          "resumo/boletim, não é notícia"
+        ]
+      },
+      "score": 0,
+      "status": "descartada"
+    },
+    {
+      "id": "relay-halts-services-as-2027-kicks-off-with-suspected-11m-exploit",
+      "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "category": "seguranca",
+      "tags": [
+        "segurança"
+      ],
+      "firstSeen": "2027-01-01T11:43:13.000Z",
+      "publishers": [
+        "Cointelegraph"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "cointelegraph",
+          "publisher": "Cointelegraph",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+          "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+          "date": "2027-01-01T11:43:13.000Z",
+          "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident."
         }
       ],
       "validation": {
@@ -5874,11 +6109,14 @@
       "status": "descartada"
     },
     {
-      "id": "crypto-crystal-ball-2027-will-congress-ever-pass-the-clarity-act",
-      "headline": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-      "category": "regulacao",
-      "tags": [],
-      "firstSeen": "2026-12-31T14:01:02.000Z",
+      "id": "crypto-crystal-ball-2027-can-crypto-make-a-comeback",
+      "headline": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin",
+        "DeFi"
+      ],
+      "firstSeen": "2027-01-01T14:01:03.000Z",
       "publishers": [
         "Decrypt"
       ],
@@ -5890,10 +6128,10 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-          "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-          "date": "2026-12-31T14:01:02.000Z",
-          "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
+          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+          "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+          "date": "2027-01-01T14:01:03.000Z",
+          "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback."
         }
       ],
       "validation": {
@@ -5907,13 +6145,13 @@
       "status": "descartada"
     },
     {
-      "id": "cryptoquant-says-bitcoin-price-could-hit-99-000-in-2027-depending-on",
-      "headline": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "id": "prediction-market-mania-where-do-they-go-from-here",
+      "headline": "Prediction market mania: Where do they go from here?",
       "category": "mercado",
       "tags": [
-        "Bitcoin"
+        "regulação"
       ],
-      "firstSeen": "2026-12-31T19:01:38.000Z",
+      "firstSeen": "2027-01-01T15:01:02.000Z",
       "publishers": [
         "The Block"
       ],
@@ -5925,119 +6163,18 @@
           "type": "media",
           "weight": 2,
           "lang": "en",
-          "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-          "url": "https://theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
-          "date": "2026-12-31T19:01:38.000Z",
-          "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000."
+          "title": "Prediction market mania: Where do they go from here?",
+          "url": "https://theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+          "date": "2027-01-01T15:01:02.000Z",
+          "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027."
         }
       ],
       "validation": {
         "ok": false,
         "confidence": "baixa",
         "reasons": [
+          "fora do tema cripto",
           "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of",
-      "headline": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
-      "category": "mercado",
-      "tags": [],
-      "firstSeen": "2026-12-31T17:41:02.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
-          "url": "https://theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
-          "date": "2026-12-31T17:41:02.000Z",
-          "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "bittensor-developers-failed-to-apply-security-fix-before-229-000-tao",
-      "headline": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-      "category": "regulacao",
-      "tags": [
-        "regulação",
-        "segurança"
-      ],
-      "firstSeen": "2026-12-31T14:37:52.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-          "url": "https://theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-          "date": "2026-12-31T14:37:52.000Z",
-          "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "nsa-issues-follow-up-notice-flagging-elliptic-curve-algorithms-for",
-      "headline": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2026-12-31T07:42:59.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
-          "url": "https://theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
-          "date": "2026-12-31T07:42:59.000Z",
-          "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\""
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
         ]
       },
       "score": 0,

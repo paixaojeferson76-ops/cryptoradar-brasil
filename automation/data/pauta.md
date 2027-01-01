@@ -1,31 +1,11 @@
 # Pauta de notícias
 
-Gerada em 2027-01-01T07:39:58.860Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2027-01-01T20:30:49.543Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 52
 - [Cointelegraph] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack (2026-12-29T17:41:49.000Z)
-
-## 0x00 Validators Are Going Away, Starting with Heze
-
-- Categoria sugerida: ethereum | Confiança: alta | Pontos: 51
-- [Ethereum Foundation Blog] 0x00 Validators Are Going Away, Starting with Heze — https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators (2026-12-31T00:00:00.000Z)
-
-## AI models built to catch bitcoin criminals look far better on paper than they are
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [CoinDesk] AI models built to catch bitcoin criminals look far better on paper than they are — https://coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are (2026-12-26T12:30:00.000Z)
-
-## EU’s MiCA crypto register shows cracks 2 years after rollout
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Cointelegraph] EU’s MiCA crypto register shows cracks 2 years after rollout — https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout (2026-12-26T12:00:00.000Z)
-
-## Banco Central aprova a aquisição da Data Rudder pela Núclea
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 39
-- [Livecoins] Banco Central aprova a aquisição da Data Rudder pela Núclea — https://livecoins.com.br/banco-central-aprova-a-aquisicao-da-data-rudder-pela-nuclea (2026-12-26T12:27:48.000Z)
 
 ## Anbima lança guia para combater fraudes e manipulação de preços de criptomoedas no Brasil
 
@@ -87,10 +67,10 @@ Gerada em 2027-01-01T07:39:58.860Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Ethereum researcher claims AI advance that could weaken crypto wallet security — https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography (2026-12-30T19:09:45.000Z)
 
-## North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ
+## How crypto VC changed in 2026 and how liquid funds traded in a bear market
 
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [The Block] North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ — https://theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856 (2026-12-26T19:09:56.000Z)
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
+- [The Block] How crypto VC changed in 2026 and how liquid funds traded in a bear market — https://theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126 (2027-01-01T20:04:02.000Z)
 
 ## Bitcoin’s government adoption came with a hefty price tag in 2026
 
@@ -151,3 +131,23 @@ Gerada em 2027-01-01T07:39:58.860Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
 - [Portal do Bitcoin] Regulação das criptomoedas no Brasil: o que mudou em 2026 e o que esperar para 2027 — https://portaldobitcoin.uol.com.br/regulacao-das-criptomoedas-no-brasil-o-que-mudou-em-2026-e-o-que-esperar-para-2027 (2026-12-28T18:46:00.000Z)
+
+## Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [CoinDesk] Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks — https://coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks (2026-12-29T05:10:02.000Z)
+
+## Bitcoin's quantum upgrade needs wallet rules, and now it has a draft
+
+- Categoria sugerida: tecnologia | Confiança: baixa | Pontos: 38
+- [CoinDesk] Bitcoin's quantum upgrade needs wallet rules, and now it has a draft — https://coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft (2026-12-29T04:52:00.000Z)
+
+## Coinbase hacker began prepping 19 months before attack: BitOK
+
+- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Coinbase hacker began prepping 19 months before attack: BitOK — https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack (2026-12-29T04:57:30.000Z)
+
+## Putin signs law imposing up to five years in prison for illegal crypto mining
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [The Block] Putin signs law imposing up to five years in prison for illegal crypto mining — https://theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944 (2026-12-29T04:36:52.000Z)
