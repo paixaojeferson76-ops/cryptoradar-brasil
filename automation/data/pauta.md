@@ -1,21 +1,16 @@
 # Pauta de notícias
 
-Gerada em 2026-12-31T07:23:48.669Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2027-01-01T07:39:58.860Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 
 - Categoria sugerida: seguranca | Confiança: baixa | Pontos: 52
 - [Cointelegraph] Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack — https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack (2026-12-29T17:41:49.000Z)
 
-## The 10 Most-Hyped Crypto Projects of 2026
+## 0x00 Validators Are Going Away, Starting with Heze
 
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 39
-- [Decrypt] The 10 Most-Hyped Crypto Projects of 2026 — https://decrypt.co/385405/10-most-hyped-crypto-projects-2026 (2026-12-25T18:01:02.000Z)
-
-## Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack
-
-- Categoria sugerida: bitcoin | Confiança: baixa | Pontos: 39
-- [The Block] Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack — https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061 (2026-12-25T19:01:02.000Z)
+- Categoria sugerida: ethereum | Confiança: alta | Pontos: 51
+- [Ethereum Foundation Blog] 0x00 Validators Are Going Away, Starting with Heze — https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators (2026-12-31T00:00:00.000Z)
 
 ## AI models built to catch bitcoin criminals look far better on paper than they are
 
@@ -92,26 +87,6 @@ Gerada em 2026-12-31T07:23:48.669Z. Fontes servem só para descobrir o fato: esc
 - Categoria sugerida: ethereum | Confiança: baixa | Pontos: 39
 - [Cointelegraph] Ethereum researcher claims AI advance that could weaken crypto wallet security — https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography (2026-12-30T19:09:45.000Z)
 
-## Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company
-
-- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
-- [CoinDesk] Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company — https://coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company (2026-12-25T17:00:00.000Z)
-
-## It’s time to update the store-of-value definition in the age of AI and hacking
-
-- Categoria sugerida: seguranca | Confiança: baixa | Pontos: 38
-- [CoinDesk] It’s time to update the store-of-value definition in the age of AI and hacking — https://coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking (2026-12-25T15:00:00.000Z)
-
-## Bitcoin taps $50K, but Glassnode warns the market bottom may not be in
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [Cointelegraph] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in — https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in (2026-12-25T16:04:58.000Z)
-
-## Crypto DATs in 2026: A year of reckoning and changing business models
-
-- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
-- [The Block] Crypto DATs in 2026: A year of reckoning and changing business models — https://theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765 (2026-12-25T15:01:03.000Z)
-
 ## North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ
 
 - Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
@@ -151,3 +126,28 @@ Gerada em 2026-12-31T07:23:48.669Z. Fontes servem só para descobrir o fato: esc
 
 - Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
 - [Cointelegraph] Bitcoin slips to $48.5K as Christmas rally loses steam again — https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam (2026-12-28T03:28:24.000Z)
+
+## Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal
+
+- Categoria sugerida: blockchain | Confiança: baixa | Pontos: 38
+- [CoinDesk] Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal — https://coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal (2026-12-28T20:34:24.000Z)
+
+## Aave approves up to $63M to settle Kelp exploit debt on Ethereum
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Aave approves up to $63M to settle Kelp exploit debt on Ethereum — https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum (2026-12-28T20:56:12.000Z)
+
+## Ethereum L2 HPP to shut down mainnet, migrate to Base
+
+- Categoria sugerida: ethereum | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Ethereum L2 HPP to shut down mainnet, migrate to Base — https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base (2026-12-28T19:40:06.000Z)
+
+## Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses
+
+- Categoria sugerida: mercado | Confiança: baixa | Pontos: 38
+- [Cointelegraph] Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses — https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses (2026-12-28T19:17:10.000Z)
+
+## Regulação das criptomoedas no Brasil: o que mudou em 2026 e o que esperar para 2027
+
+- Categoria sugerida: regulacao | Confiança: baixa | Pontos: 38
+- [Portal do Bitcoin] Regulação das criptomoedas no Brasil: o que mudou em 2026 e o que esperar para 2027 — https://portaldobitcoin.uol.com.br/regulacao-das-criptomoedas-no-brasil-o-que-mudou-em-2026-e-o-que-esperar-para-2027 (2026-12-28T18:46:00.000Z)
