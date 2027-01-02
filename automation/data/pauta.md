@@ -1,6 +1,6 @@
 # Pauta de notícias
 
-Gerada em 2027-01-01T20:30:49.543Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
+Gerada em 2027-01-02T07:10:04.031Z. Fontes servem só para descobrir o fato: escreva texto original e cite todas.
 
 ## Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack
 

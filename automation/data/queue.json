@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:30:49.543Z",
+  "updatedAt": "2027-01-02T07:10:04.031Z",
   "stories": [
     {
       "id": "crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-6-7m",
@@ -2110,6 +2110,39 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-sinks-to-47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "headline": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "category": "seguranca",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2027-01-02T02:25:08.000Z",
+      "publishers": [
+        "CoinDesk"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "coindesk",
+          "publisher": "CoinDesk",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+          "url": "https://coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+          "date": "2027-01-02T02:25:08.000Z",
+          "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 37,
+      "status": "pendente"
+    },
+    {
       "id": "the-west-is-building-walls-build-your-plan-b-first",
       "headline": "The West is building walls. Build your plan B first",
       "category": "bitcoin",
@@ -2997,6 +3030,37 @@
           "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
           "date": "2027-01-01T12:20:41.000Z",
           "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 36,
+      "status": "pendente"
+    },
+    {
+      "id": "south-korea-s-landmark-crypto-bill-stuck-in-limbo-over-two-major",
+      "headline": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "category": "regulacao",
+      "tags": [],
+      "firstSeen": "2027-01-01T23:01:02.000Z",
+      "publishers": [
+        "The Block"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "theblock",
+          "publisher": "The Block",
+          "type": "media",
+          "weight": 2,
+          "lang": "en",
+          "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+          "url": "https://theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+          "date": "2027-01-01T23:01:02.000Z",
+          "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027."
         }
       ],
       "validation": {
@@ -5164,6 +5228,39 @@
       "status": "pendente"
     },
     {
+      "id": "bitcoin-price-falls-to-47-000-after-u-s-and-israel-strike-iran",
+      "headline": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "category": "mercado",
+      "tags": [
+        "Bitcoin"
+      ],
+      "firstSeen": "2027-01-02T01:56:51.000Z",
+      "publishers": [
+        "Bitcoin Magazine"
+      ],
+      "official": false,
+      "items": [
+        {
+          "feed": "bitcoinmagazine",
+          "publisher": "Bitcoin Magazine",
+          "type": "media",
+          "weight": 1,
+          "lang": "en",
+          "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+          "date": "2027-01-02T01:56:51.000Z",
+          "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+        }
+      ],
+      "validation": {
+        "ok": true,
+        "confidence": "baixa",
+        "reasons": []
+      },
+      "score": 24,
+      "status": "pendente"
+    },
+    {
       "id": "coinbase-coin-confirms-christmas-day-exploit-of-its-corporate-cash",
       "headline": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
       "category": "seguranca",
@@ -5965,220 +6062,6 @@
       },
       "score": 17,
       "status": "pendente"
-    },
-    {
-      "id": "bitcoin-optech-newsletter-437",
-      "headline": "Bitcoin Optech Newsletter #437",
-      "category": "tecnologia",
-      "tags": [
-        "Bitcoin",
-        "regulação"
-      ],
-      "firstSeen": "2027-01-01T00:00:00.000Z",
-      "publishers": [
-        "Bitcoin Optech"
-      ],
-      "official": true,
-      "items": [
-        {
-          "feed": "bitcoin-optech",
-          "publisher": "Bitcoin Optech",
-          "type": "official",
-          "weight": 2,
-          "lang": "en",
-          "title": "Bitcoin Optech Newsletter #437",
-          "url": "https://bitcoinops.org/en/newsletters/2027/01/01",
-          "date": "2027-01-01T00:00:00.000Z",
-          "summary": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a transaction and its witness are in a block. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "resumo/boletim, não é notícia"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "10-outrageous-forecasts-for-2027",
-      "headline": "10 outrageous forecasts for 2027",
-      "category": "bitcoin",
-      "tags": [],
-      "firstSeen": "2027-01-01T15:46:53.000Z",
-      "publishers": [
-        "CoinDesk"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "coindesk",
-          "publisher": "CoinDesk",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "10 outrageous forecasts for 2027",
-          "url": "https://coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
-          "date": "2027-01-01T15:46:53.000Z",
-          "summary": "CoinDesk’s Omkar Goldbole offers ten outrageous scenarios meant to test the consensus for this year."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "here-s-what-happened-in-crypto-today",
-      "headline": "Here’s what happened in crypto today",
-      "category": "regulacao",
-      "tags": [
-        "Bitcoin",
-        "regulação",
-        "DeFi",
-        "Brasil"
-      ],
-      "firstSeen": "2027-01-01T13:31:03.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Here’s what happened in crypto today",
-          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-          "date": "2027-01-01T13:31:03.000Z",
-          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "resumo/boletim, não é notícia"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "relay-halts-services-as-2027-kicks-off-with-suspected-11m-exploit",
-      "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "category": "seguranca",
-      "tags": [
-        "segurança"
-      ],
-      "firstSeen": "2027-01-01T11:43:13.000Z",
-      "publishers": [
-        "Cointelegraph"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "cointelegraph",
-          "publisher": "Cointelegraph",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-          "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
-          "date": "2027-01-01T11:43:13.000Z",
-          "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "crypto-crystal-ball-2027-can-crypto-make-a-comeback",
-      "headline": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-      "category": "mercado",
-      "tags": [
-        "Bitcoin",
-        "DeFi"
-      ],
-      "firstSeen": "2027-01-01T14:01:03.000Z",
-      "publishers": [
-        "Decrypt"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "decrypt",
-          "publisher": "Decrypt",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-          "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-          "date": "2027-01-01T14:01:03.000Z",
-          "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
-    },
-    {
-      "id": "prediction-market-mania-where-do-they-go-from-here",
-      "headline": "Prediction market mania: Where do they go from here?",
-      "category": "mercado",
-      "tags": [
-        "regulação"
-      ],
-      "firstSeen": "2027-01-01T15:01:02.000Z",
-      "publishers": [
-        "The Block"
-      ],
-      "official": false,
-      "items": [
-        {
-          "feed": "theblock",
-          "publisher": "The Block",
-          "type": "media",
-          "weight": 2,
-          "lang": "en",
-          "title": "Prediction market mania: Where do they go from here?",
-          "url": "https://theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-          "date": "2027-01-01T15:01:02.000Z",
-          "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027."
-        }
-      ],
-      "validation": {
-        "ok": false,
-        "confidence": "baixa",
-        "reasons": [
-          "fora do tema cripto",
-          "parece rumor/especulação"
-        ]
-      },
-      "score": 0,
-      "status": "descartada"
     }
   ]
 }
